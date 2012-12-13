@@ -10,4 +10,4 @@ To assemble the genome using long read correction and hybrid assembly, see the R
 
 ### Files
 * [_E coli_ K12 _De Novo_ README](http://www.pacificbiosciences.com/devnet/files/datasets/secondary-analysis/e-coli-k12-de-novo/1.3.0/README.txt)
-* [_E. coli_ K12 _De Novo_ FASTQ and Scripts](http://www.pacificbiosciences.com/devnet/files/datasets/secondary-analysis/e-coli-k12-de-novo/1.3.0/Ecoli_MG1655_pacBioToCA.tgz) 300 MB [MDF](http://www.pacificbiosciences.com/devnet/files/datasets/secondary-analysis/e-coli-k12-de-novo/1.3.0/Ecoli_MG1655_pacBioToCA.tgz.md5)
+* [_E. coli_ K12 _De Novo_ FASTQ and Scripts](http://www.pacificbiosciences.com/devnet/files/datasets/secondary-analysis/e-coli-k12-de-novo/1.3.0/Ecoli_MG1655_pacBioToCA.tgz) 300 MB 
