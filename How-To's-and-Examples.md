@@ -8,3 +8,5 @@ Learn how to:
 * Write a custom SMRT Pipe module
 * _De novo_ assemble a genome: _E. coli_ O104:H4
 * Identify minor species: BCR-ABL fusion protein
+
+See also: [Datasets](Datasets).
