@@ -17,4 +17,4 @@ C1 chemistry:
 * [Haitian V. cholerae Assembly](Haitian V cholerae Assembly)
 * [R. sphaeroides Resequencing](R. sphaeroides)
 
-See the How To's for examples of downstream data analysis as well as more experimental data and protocols that may be available in future releases.
+See also: [Examples](How To's and Examples)
