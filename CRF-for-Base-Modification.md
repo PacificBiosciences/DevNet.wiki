@@ -1,4 +1,4 @@
-Supplemental data for the paper, [Modeling Kinetic Rate Variation in Third Generation DNA Sequencing Data to Detect Putative Modifications to DNA Bases](http://genome.cshlp.org/content/early/2012/11/14/gr.136739.111)
+Data for the paper, [Modeling Kinetic Rate Variation in Third Generation DNA Sequencing Data to Detect Putative Modifications to DNA Bases](http://genome.cshlp.org/content/early/2012/11/14/gr.136739.111)
 
 Data files from SMRT&reg; Analysis v1.3.3 data.
 
