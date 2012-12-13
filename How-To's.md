@@ -1,0 +1,10 @@
+How To's are real-world examples of downstream analysis of PacBio&reg; datasets or working the SMRT&reg; Analysis software. Each example shows how you can take output from the PacBio RS and perform biologically meaningful analysis or integrate with the software with a script or tool. How To's may come with downloadable scripts and data files, sometimes available as a dataset, and sometimes more ad hoc. Some push the boundaries into new application areas, whereas others address more routine questions you may encounter.
+
+Learn how to:
+* Find Barcodes in CCS Reads
+* Detect Base Modifications with SMRT Sequencing
+* Detect Variants with Targeted Resequencing: EGFR-MET
+* Utilize Single Molecule Accuracy
+* Write a custom SMRT Pipe module
+* _De novo_ assemble a genome: _E. coli_ O104:H4
+* Identify minor species: BCR-ABL fusion protein
