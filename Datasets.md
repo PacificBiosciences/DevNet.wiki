@@ -2,19 +2,19 @@ Here are some sample datasets so that you can explore PacBio&reg; sequence data 
 
 C2 chemistry:
 
-* Statistical Modeling of Enzyme Kinetics for Base Modification Detection
-* E. coli K12 MG1655 Base Modifications
-* FLT3 Internal Tandem Duplication
-* E. coli K12 MG1655 Hybrid De Novo Assembly with Celera Assembler and error correction
-* E. coli K12 MG1655 Resequencing with C2 chemistry
+* [Statistical Modeling of Enzyme Kinetics for Base Modification Detection](CRF for Base Modification)
+* [_E. coli_ K12 MG1655 Methylome](E coli K12 MG1655 Methylome)
+* [FLT3 Internal Tandem Duplication (ITD)](FLT3 Internal Tandem Duplication)
+* [_E. coli_ K12 MG1655 Hybrid Assembly](E coli K12 MG1655 Hybrid Assembly) with Celera Assembler and error correction
+* [_E. coli K12_ MG1655 Resequencing](E coli K12 MG1655)
 
 C1 chemistry:
 
-* Human HapMap Data from the Broad
-* Human EGFR-MET Variant Detection
-* Parrot Genome for the Assemblathon 2
-* E. coli O104:H4 Outbreak Assembly and Alignments
-* Haitian V. cholerae Assembly
-* R. sphaeroides Resequencing
+* [Human HapMap Data](Human HapMap Data) from the Broad
+* [Human EGFR-MET Variant Detection](Human EGFR-MET Variants)
+* [Parrot Genome for the Assemblathon 2](Parrot Genome for the Assemblathon 2)
+* [_E. coli_ O104:H4 Outbreak Assembly](E coli O104 H4 Outbreak Assembly) and Alignments
+* [Haitian V. cholerae Assembly](Haitian V cholerae Assembly)
+* [R. sphaeroides Resequencing](R. sphaeroides)
 
 See the How To's for examples of downstream data analysis as well as more experimental data and protocols that may be available in future releases.
