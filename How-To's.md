@@ -1,4 +1,4 @@
-How To's are real-world examples of downstream analysis of PacBio&reg; datasets or working the SMRT&reg; Analysis software. Each example shows how you can take output from the PacBio RS and perform biologically meaningful analysis or integrate with the software with a script or tool. How To's may come with downloadable scripts and data files, sometimes available as a dataset, and sometimes more ad hoc. Some push the boundaries into new application areas, whereas others address more routine questions you may encounter.
+How To's are real-world examples of downstream analysis of PacBio&reg; datasets or working the SMRT&reg; Analysis software. Each example shows how you can take output from the PacBio _RS_ and perform biologically meaningful analysis or integrate with the software with a script or tool. How To's may come with downloadable scripts and data files, sometimes available as a dataset, and sometimes more ad hoc. Some push the boundaries into new application areas, whereas others address more routine questions you may encounter.
 
 Learn how to:
 * Find Barcodes in CCS Reads
