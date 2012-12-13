@@ -66,3 +66,8 @@ HGAp consists of a series of well-defined steps:
 * Take a consensus of the pre-assembled reads using a partial order alignment or other highly accurate method.
 * Feed the pre-assembled reads into an overlap-layout-consensus assembler that can handle very long reads.
 * Take the output of the assembler, and treat it as a reference genome. Map all raw data against it using BLASR. Trim at the contig boundaries and take the consensus using Quiver to "polish" the assembly and remove errors.
+
+## Downloads
+* [HGAp index of files](http://www.pacificbiosciences.com/devnet/files/software/hgap/index.html)
+* HGAp README.rst
+* HGAP Starcluster Instructions.rst
