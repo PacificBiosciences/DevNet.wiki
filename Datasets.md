@@ -5,7 +5,7 @@ C2 chemistry:
 * [Statistical Modeling of Enzyme Kinetics for Base Modification Detection](CRF for Base Modification)
 * [_E. coli_ K12 MG1655 Methylome](E coli K12 MG1655 Methylome)
 * [FLT3 Internal Tandem Duplication (ITD)](FLT3 Internal Tandem Duplication)
-* [_E. coli_ K12 MG1655 Hybrid Assembly](E coli K12 MG1655 Hybrid Assembly) with Celera Assembler and error correction
+* [_E. coli_ K12 MG1655 Hybrid Assembly](E coli K12 MG1655 Hybrid Assembly) with Celera Assembler pacBioToCA
 * [_E. coli K12_ MG1655 Resequencing](E coli K12 MG1655)
 
 C1 chemistry:
