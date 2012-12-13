@@ -4,8 +4,8 @@ Learn how to:
 * [Find Barcodes in CCS Reads](Find Barcodes in CCS Reads)
 * [Detect Base Modifications with SMRT Sequencing](Detect Base Modifications with SMRT Sequencing)
 * [Detect Variants with Targeted Resequencing: EGFR-MET](EGFR-MET Amplicons)
-* [Write a custom SMRT Pipe module](Write a custom SMRT Pipe module)
-* [_De novo_ assemble a genome: _E. coli_ O104:H4](E coli O104 H4 Assembly)
+* [Write a custom SMRT Pipe module](Write a Custom SMRT Pipe module)
+* [_De novo_ assemble a genome](De Novo Assembly Methods)
 * [Identify minor species: BCR-ABL fusion protein](BCR-ABL Fusion Protein)
 
 See also: [Datasets](Datasets).
