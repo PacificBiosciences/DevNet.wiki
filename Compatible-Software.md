@@ -1,7 +1,7 @@
 The following software packages are known to be compatible with PacBio&reg; data. They're all open source or freely available for non-commercial use. A separate page lists [commercial software](http://pacb.com/products/partner_products/).
 
 ### _De novo_ assembly
-* [HGAp reference implementation](https://github.com/PacificBiosciences/DevNet/wiki/Hierarchical-Genome-Assembly-Process-(HGAp\)): hierarchical genome assembler for PacBio long reads only
+* [HGAP reference implementation](https://github.com/PacificBiosciences/DevNet/wiki/Hierarchical-Genome-Assembly-Process-(HGAP\)): hierarchical genome assembler for PacBio long reads only
 * [PBJelly](http://sourceforge.net/projects/pb-jelly/): gap filling for large genomes
 * [pacBioToCA + Celera Assembler](http://sourceforge.net/apps/mediawiki/wgs-assembler/index.php?title=PacBioToCA): scalable hybrid assembly to combine PacBio long reads with Illumina&reg;, 454, Sanger, Ion Torrent or CCS. Bundled in SMRT Analysis from v1.3.3
 * [MIRA](http://sourceforge.net/apps/mediawiki/mira-assembler/index.php?title=Main_Page): _de novo_ assembler
