@@ -1,8 +1,8 @@
 ## Summary
-The hierarchical genome assembly process (HGAp) performs de novo assembly using data from a single PacBio® long insert library, potentially achieving greater than 99.999% (Q50) finished accuracy. 
+The hierarchical genome assembly process (HGAP) performs de novo assembly using data from a single PacBio® long insert library, potentially achieving greater than 99.999% (Q50) finished accuracy. 
 
 ## Results
-Table 1. Example results from assembling bacteria with HGAp and only PacBio long reads from a single library preparation. M. ruber and P. heparinus samples were provided by the Joint Genome Institute. All sequencing was performed at PacBio.
+Table 1. Example results from assembling bacteria with HGAP and only PacBio long reads from a single library preparation. M. ruber and P. heparinus samples were provided by the Joint Genome Institute. All sequencing was performed at PacBio.
 
 <table>
   <thead>
@@ -54,10 +54,10 @@ Table 1. Example results from assembling bacteria with HGAp and only PacBio long
 ## Background
 Previous approaches for pure PacBio de novo assembly, like pacBioToCA and RS_Allora_Assembly_EC, require two libraries: typically one 10 kb library for continuous long reads (CLR), and one 1 kb library for circular consensus sequencing (CCS) reads. The CCS reads are aligned against the long reads in order to take a consensus and generate very long, highly accurate reads. In addition to requiring two library preps, the CLR plus CCS approach can require many SMRT® Cells to generate sufficient coverage of CCS data.
  
-HGAp simplifies the sample preparation process by requiring only a single library prep, which reduces by half the input DNA required. HGAp also reduces the number of SMRT Cells required by using single-pass reads rather than CCS. For example, assemblies using HGAp may use 1/4 to 1/2 as many SMRT Cells as assemblies using CCS. As a result, microbial genome assembly can be performed with less input DNA, with less sample preparation, at lower cost, and in less time. Larger genomes become more feasible because the useful throughput increases.
+HGAP simplifies the sample preparation process by requiring only a single library prep, which reduces by half the input DNA required. HGAP also reduces the number of SMRT Cells required by using single-pass reads rather than CCS. For example, assemblies using HGAP may use 1/4 to 1/2 as many SMRT Cells as assemblies using CCS. As a result, microbial genome assembly can be performed with less input DNA, with less sample preparation, at lower cost, and in less time. Larger genomes become more feasible because the useful throughput increases.
  
 ## Methods
-HGAp consists of a series of well-defined steps:
+HGAP consists of a series of well-defined steps:
 * Generate at least 60x coverage (ideally at least 100x coverage) of your target genome using a long insert library with 90 or 120 minute movies
 * Choose a subread length threshold such that subreads above the threshold provide about 20x coverage of the genome.
 * Filter the base files using the subread length threshold. The file of long subreads constitutes the "seeding reads".
@@ -68,6 +68,6 @@ HGAp consists of a series of well-defined steps:
 * Take the output of the assembler, and treat it as a reference genome. Map all raw data against it using BLASR. Trim at the contig boundaries and take the consensus using Quiver to "polish" the assembly and remove errors.
 
 ## Downloads
-* [HGAp code and data](http://www.pacificbiosciences.com/devnet/files/software/hgap/index.html)
-* HGAp README.rst
+* [HGAP code and data](http://www.pacificbiosciences.com/devnet/files/software/hgap/index.html)
+* HGAP README.rst
 * HGAP Starcluster Instructions.rst
