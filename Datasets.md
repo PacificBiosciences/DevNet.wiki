@@ -6,7 +6,7 @@ C2 chemistry:
 * [_E. coli_ K12 MG1655 Methylome](E coli K12 MG1655 Methylome)
 * [FLT3 Internal Tandem Duplication (ITD)](FLT3 Internal Tandem Duplication)
 * [_E. coli_ K12 MG1655 Hybrid Assembly](E coli K12 MG1655 Hybrid Assembly) with Celera Assembler pacBioToCA
-* [_E. coli K12_ MG1655 Resequencing](E coli K12 MG1655)
+* [_E. coli K12_ MG1655 Resequencing](E coli K12 MG1655 Resequencing)
 
 C1 chemistry:
 
