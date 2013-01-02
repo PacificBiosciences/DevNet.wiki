@@ -15,4 +15,4 @@ This How To show how to create and modify the basic set of files to:
 It is by no means is inclusive of all possible SMRT Pipe and SMRT Portal functionality, nor does it show the full breadth of file operations on SMRT Analysis data. The SMRT Portal Filtering module is detailed and a new module that generates a read length vs. accuracy plot was shown as a demonstration case.
 
 ## Downloads
-* [smrtpipe_docs.tgz]()
+* [smrtpipe_docs.tgz](http://www.pacificbiosciences.com/devnet/files/software/smrtpipe/1.3.1/smrtpipe-docs.tgz)
