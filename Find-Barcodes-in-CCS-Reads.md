@@ -3,7 +3,7 @@ GOAL: Provide R+D code for identifying barcodes in PacBio&reg; CCS sequencing re
 This code, along with proper flanking-insert barcoded sample products and PacBio CCS sequencing data, will label each read with the most-likely barcode, give the barcode score, and show where in the read the barcode occurred (so you might trim it out if desired in downstream analysis).
 
 ### Downloads
-[PacBioBarcodeCCSDist.zip](): contains the barcode sequences, Python scripts and examples
+[PacBioBarcodeCCSDist.zip](http://www.pacificbiosciences.com/devnet/files/software/PacBioBarcodeCCS/PacBioBarcodeCCSDist.zip): contains the barcode sequences, Python scripts and examples
 
 ### Workflow Overview
 This software is executed using the calling sequence:
