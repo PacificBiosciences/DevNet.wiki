@@ -9,7 +9,7 @@ The following software packages are known to be compatible with PacBio&reg; data
 
 ### Reference-based alignment
 * [BLASR](https://github.com/PacificBiosciences/blasr): bundled in SMRT Analysis from v1.0
-* [bwa-sw](http://bio-bwa.sourceforge.net/): Burroughs-Wheeler plus Smith-Waterman aligner
+* [bwa-sw](http://bio-bwa.sourceforge.net/): Burroughs-Wheeler aligner with Smith-Waterman 
 
 ### Consensus and variant calling
 * [Quiver](https://github.com/PacificBiosciences/GenomicConsensus): bundled in SMRT Analysis from v1.4
