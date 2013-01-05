@@ -6,6 +6,8 @@ The following software packages are known to be compatible with PacBio&reg; data
 * [pacBioToCA + Celera Assembler](http://sourceforge.net/apps/mediawiki/wgs-assembler/index.php?title=PacBioToCA): scalable hybrid assembly to combine PacBio long reads with Illumina&reg;, 454, Sanger, Ion Torrent or CCS. Bundled in SMRT Analysis from v1.3.3
 * [MIRA](http://sourceforge.net/apps/mediawiki/mira-assembler/index.php?title=Main_Page): _de novo_ assembler
 * [ALLPATHS-LG](http://www.broadinstitute.org/software/allpaths-lg/blog/): hybrid assembler for PacBio long reads plus Illumina mate pairs plus Illumina jumping libraries
+* AHA: a hybrid assembler to scaffold existing contigs and fill gaps. Available only in SMRT Analysis. Since v1.0
+* ALLORA: a long read assembler for PacBio long reads alone. Available only in SMRT Analysis. Since v1.0.
 
 ### Reference-based alignment
 * [BLASR](https://github.com/PacificBiosciences/blasr): bundled in SMRT Analysis from v1.0
