@@ -13,7 +13,7 @@ The following software packages are known to be compatible with PacBio&reg; data
 
 ### Consensus and variant calling
 * [Quiver](https://github.com/PacificBiosciences/GenomicConsensus): bundled in SMRT Analysis from v1.4
-* [GATK Haplotype Caller](http://www.broadinstitute.org/gatk/gatkdocs/org_broadinstitute_sting_gatk_walkers_haplotypecaller_HaplotypeCaller.html)
+* [GATK Haplotype Caller](http://www.broadinstitute.org/gatk/gatkdocs/org_broadinstitute_sting_gatk_walkers_haplotypecaller_HaplotypeCaller.html): may require some parameter tweaking
 * [GATK Unified Genotyper](http://www.broadinstitute.org/gatk/gatkdocs/org_broadinstitute_sting_gatk_walkers_genotyper_UnifiedGenotyper.html): bundled in SMRT Analysis since v1.3.0
 
 ### Epigenetic base modifications and methylation
