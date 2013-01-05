@@ -18,12 +18,12 @@ The following software packages are known to be compatible with PacBio&reg; data
 
 ### Epigenetic base modifications and methylation
 * [R-kinetics](https://github.com/PacificBiosciences/R-kinetics): R package for kinetic analysis
-* [MotifMaker](https://github.com/PacificBiosciences/MotifMaker): bundled in SMRT Analysis since v1.3.3
+* [MotifMaker](https://github.com/PacificBiosciences/MotifMaker): functionality was implemented in SMRT Analysis as of v1.3.3
 * [motif-finding](https://github.com/PacificBiosciences/motif-finding): R code for motif analysis
 * [kineticsTools](https://github.com/PacificBiosciences/kineticsTools): Python code for kinetic analysis
 
 ### Barcoding
-* [PBBarcode](https://github.com/PacificBiosciences/DevNet/wiki/Find-Barcodes-in-CCS-Reads): Barcode sequences and scripts. Replaced by barcode scripts in SMRT Analysis v1.4.
+* [PBBarcode](https://github.com/PacificBiosciences/DevNet/wiki/Find-Barcodes-in-CCS-Reads): Barcode sequences and Python scripts. Replaced by barcode scripts in SMRT Analysis v1.4.
 
 ### Run QC
 * [PacBioEDA](https://github.com/TomSkelly/PacBioEDA): QC tools and scripts
@@ -31,6 +31,6 @@ The following software packages are known to be compatible with PacBio&reg; data
 * [stsPlots.R](http://www.smrtcommunity.com/Share/Code?id=a1q70000000GrODAA0&strRecordTypeName=Code): R package to generate plots for troubleshooting
 
 ### Frameworks and APIs
-* [pbh5tools](https://github.com/PacificBiosciences/PacBioFx/tree/master/tools/pbh5tools): file APIs and scripts for accessing PacBio base files (bas.h5) and alignment files (cmp.h5)
+* [pbh5tools](https://github.com/PacificBiosciences/PacBioFx/tree/master/tools/pbh5tools): Python file APIs and scripts for accessing PacBio base files (bas.h5) and alignment files (cmp.h5)
 * [R-pbh5](https://github.com/PacificBiosciences/R-pbh5): R API for accessing PacBio alignment files (cmp.h5)
 * [bas.h5 Java API](http://pacificbiosciences.com/devnet/files/software/hdf-java-api/1.2.2.1/com.pacbio.hdf5api-1.2.2.1.zip) ([user guide](http://pacificbiosciences.com/devnet/files/software/hdf-java-api/1.2.2.1/HDF5%20Java%20API%20User%20Guide.pdf)): Java file API for accessing base files (bas.h5); not maintained recently
