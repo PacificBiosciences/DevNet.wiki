@@ -1,4 +1,4 @@
-The following software packages are known to be compatible with PacBio&reg; data. They're all open source or freely available for non-commercial use. A separate page lists [commercial software](http://pacb.com/products/partner_products/).
+The following software packages are known to be compatible with PacBio&reg; data. They're all believed to be open source or freely available for non-commercial use. See the individual project sites for up-to-date license information. A separate page lists [commercial software](http://pacb.com/products/partner_products/).
 
 ### _De novo_ assembly
 * [HGAP reference implementation](https://github.com/PacificBiosciences/DevNet/wiki/Hierarchical-Genome-Assembly-Process-(HGAP\)): hierarchical genome assembler for PacBio long reads only
