@@ -23,7 +23,7 @@ The following software packages are known to be compatible with PacBio&reg; data
 * [kineticsTools](https://github.com/PacificBiosciences/kineticsTools)
 
 ### Barcoding
-* PBBarcode
+* [PBBarcode](https://github.com/PacificBiosciences/DevNet/wiki/Find-Barcodes-in-CCS-Reads): Barcode sequences and scripts. Replaced by barcode scripts in SMRT Analysis v1.4.
 
 ### Run QC
 * [PacBioEDA](https://github.com/TomSkelly/PacBioEDA)
@@ -33,4 +33,4 @@ The following software packages are known to be compatible with PacBio&reg; data
 ### Frameworks and APIs
 * [pbh5tools](https://github.com/PacificBiosciences/PacBioFx/tree/master/tools/pbh5tools)
 * [R-pbh5](https://github.com/PacificBiosciences/R-pbh5)
-* bas.h5 Java API
+* [bas.h5 Java API](http://pacificbiosciences.com/devnet/files/software/hdf-java-api/1.2.2.1/com.pacbio.hdf5api-1.2.2.1.zip) ([user guide](http://pacificbiosciences.com/devnet/files/software/hdf-java-api/1.2.2.1/HDF5%20Java%20API%20User%20Guide.pdf))
