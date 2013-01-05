@@ -18,7 +18,7 @@ The following software packages are known to be compatible with PacBio&reg; data
 
 ### Epigenetic base modifications and methylation
 * [R-kinetics](https://github.com/PacificBiosciences/R-kinetics): R package for kinetic analysis
-* [MotifMaker](https://github.com/PacificBiosciences/MotifMaker): functionality was implemented in SMRT Analysis as of v1.3.3
+* [MotifMaker](https://github.com/PacificBiosciences/MotifMaker): bundled in SMRT Analysis since v1.3.3
 * [motif-finding](https://github.com/PacificBiosciences/motif-finding): R code for motif analysis
 * [kineticsTools](https://github.com/PacificBiosciences/kineticsTools): Python code for kinetic analysis
 
