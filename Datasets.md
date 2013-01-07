@@ -2,7 +2,7 @@ Here are some sample datasets so that you can explore PacBio&reg; sequence data 
 
 C2 chemistry:
 
-* [Six bacterial methylomes](NAR Six Methylomes)
+* [The Methylomes of Six Bacteria](The Methylomes of Six Bacteria)
 * [Statistical Modeling of Enzyme Kinetics for Base Modification Detection](CRF for Base Modification)
 * [_E. coli_ K12 MG1655 Methylome](E coli K12 MG1655 Methylome)
 * [FLT3 Internal Tandem Duplication (ITD)](FLT3 Internal Tandem Duplication)
