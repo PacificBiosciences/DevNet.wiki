@@ -1,4 +1,0 @@
-
-## Downloads
-
-* [Some file](url)
