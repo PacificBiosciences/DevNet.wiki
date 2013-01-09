@@ -2,6 +2,8 @@ A growing number of datasets and software tools showcase the capability of SMRT&
 
 For more base modification content, see the [PacBio basemod application page](http://www.pacb.com/basemod).
 
+See also the full [Datasets](Datasets), [Examples](How To's and Examples) and [Compatible Software](Compatible Software) pages.
+
 ### Datasets
 
 * [The Methylomes of Six Bacteria](The Methylomes of Six Bacteria)
@@ -18,4 +20,3 @@ For more base modification content, see the [PacBio basemod application page](ht
 * [MotifMaker](https://github.com/PacificBiosciences/MotifMaker): bundled in SMRT Analysis since v1.3.3
 * [motif-finding](https://github.com/PacificBiosciences/motif-finding): R code for motif analysis
 * [kineticsTools](https://github.com/PacificBiosciences/kineticsTools): Python code for kinetic analysis
-
