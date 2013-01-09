@@ -16,7 +16,8 @@ See also the full [Datasets](Datasets), [Examples](How To's and Examples) and [C
 
 ### Software Tools
 
+* [kineticsTools](https://github.com/PacificBiosciences/kineticsTools): Python code for kinetic analysis
 * [R-kinetics](https://github.com/PacificBiosciences/R-kinetics): R package for kinetic analysis
 * [MotifMaker](https://github.com/PacificBiosciences/MotifMaker): bundled in SMRT Analysis since v1.3.3
 * [motif-finding](https://github.com/PacificBiosciences/motif-finding): R code for motif analysis
-* [kineticsTools](https://github.com/PacificBiosciences/kineticsTools): Python code for kinetic analysis
+
