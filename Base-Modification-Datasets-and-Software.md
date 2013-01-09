@@ -1,4 +1,4 @@
-A growing number of datasets and software tools showcase the capability of SMRT&reg; Sequencing to detect DNA base modifications, including methylation. Are we missing any? Please email devnet at pacificbiosciences dot com so we can update the list.
+A growing number of datasets and software tools showcase the capability of SMRT&reg; Sequencing to detect DNA base modifications, including methylation. 
 
 For more base modification content, see the [PacBio basemod application page](http://www.pacb.com/basemod).
 
