@@ -6,5 +6,7 @@ Top pages in the wiki to help you navigate:
 
 * [[News and Features]]
 * [[Datasets]]
-* [Examples](How-To's-and-Examples)
 * [[Compatible Software]]
+* [Examples](How-To's-and-Examples)
+* [Troubleshooting](https://github.com/PacificBiosciences/SMRT-Analysis/wiki/Troubleshooting)
+* [Bioinformatics Training](https://github.com/PacificBiosciences.com/Bioinformatics-Training/wiki)
