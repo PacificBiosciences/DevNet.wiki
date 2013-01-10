@@ -2,4 +2,9 @@ The DevNet project on github stores the PacBio® DevNet website. To visit the si
 
 http://pacificbiosciences.github.com/DevNet/
 
-There you'll find convenient links to all of the content.
+Top pages in the wiki to help you navigate:
+
+* [[News and Features]]
+* [[Datasets]]
+* [Examples](How To's and Examples)
+* [[Compatible Software]]
