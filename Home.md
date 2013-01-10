@@ -1,8 +1,4 @@
-The DevNet project on github stores the PacBio® DevNet website. To visit the site, go to:
-
-http://pacificbiosciences.github.com/DevNet/
-
-Top pages in the wiki to help you navigate:
+This wiki contains:
 
 * [[News and Features]]
 * [[Datasets]]
@@ -10,3 +6,8 @@ Top pages in the wiki to help you navigate:
 * [Examples](How-To's-and-Examples)
 * [Troubleshooting](https://github.com/PacificBiosciences/SMRT-Analysis/wiki/Troubleshooting)
 * [Bioinformatics Training](https://github.com/PacificBiosciences.com/Bioinformatics-Training/wiki)
+
+The DevNet project on github stores the [PacBio® DevNet website](http://www.pacbiodevnet.com). 
+
+
+
