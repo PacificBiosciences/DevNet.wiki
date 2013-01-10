@@ -7,7 +7,6 @@ This wiki contains:
 * [Troubleshooting](https://github.com/PacificBiosciences/SMRT-Analysis/wiki/Troubleshooting)
 * [Bioinformatics Training](https://github.com/PacificBiosciences.com/Bioinformatics-Training/wiki)
 
-The DevNet project on github stores the [PacBio® DevNet website](http://www.pacbiodevnet.com). 
-
+The DevNet project on github stores the [PacBio® DevNet](http://pacificbiosciences.github.com/DevNet/). 
 
 
