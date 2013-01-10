@@ -6,5 +6,5 @@ Top pages in the wiki to help you navigate:
 
 * [[News and Features]]
 * [[Datasets]]
-* [Examples](How To's and Examples)
+* [Examples](How-To's-and-Examples)
 * [[Compatible Software]]
