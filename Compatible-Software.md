@@ -2,7 +2,21 @@ The following software packages are known to be compatible with PacBio&reg; data
 
 Know of any other open source software for PacBio data? [Email us](mailto:devnet@pacificbiosciences.com).
 
-### _De novo_ assembly
+* [Run QC](#qc)
+* [De novo assembly](#denovo)
+* [Reference-based alignment](#aligners)
+* [Barcoding](#barcoding)
+* [Consensus and variant calling](#variants)
+* [Epigenetic base modifications and methylation](#basemods)
+* [Genome browsers](#browsers)
+* [Frameworks and APIs](#frameworks)
+
+### <a name="qc"></a> Run QC
+* [PacBioEDA](https://github.com/TomSkelly/PacBioEDA): QC tools and scripts
+* [FastQC](http://www.bioinformatics.bbsrc.ac.uk/projects/fastqc/): from the Celera Assembler team
+* [stsPlots.R](http://www.smrtcommunity.com/Share/Code?id=a1q70000000GrODAA0&strRecordTypeName=Code): R package to generate plots for troubleshooting
+
+### <a name="denovo"></a> _De novo_ assembly
 * [HGAP reference implementation](https://github.com/PacificBiosciences/DevNet/wiki/Hierarchical-Genome-Assembly-Process-(HGAP\)): hierarchical genome assembler for PacBio long reads only
 * [PBJelly](http://sourceforge.net/projects/pb-jelly/): gap filling for large genomes
 * [pacBioToCA + Celera Assembler](http://sourceforge.net/apps/mediawiki/wgs-assembler/index.php?title=PacBioToCA): scalable hybrid assembly to combine PacBio long reads with Illumina&reg;, 454, Sanger, Ion Torrent or CCS. Bundled in SMRT Analysis from v1.3.3
@@ -11,35 +25,30 @@ Know of any other open source software for PacBio data? [Email us](mailto:devnet
 * AHA: a hybrid assembler to scaffold existing contigs and fill gaps. Available only in SMRT Analysis. Since v1.0
 * ALLORA: a long read assembler for PacBio long reads alone. Available only in SMRT Analysis. Since v1.0.
 
-### Reference-based alignment
+### <a name="aligners"></a> Reference-based alignment
 * [BLASR](https://github.com/PacificBiosciences/blasr): bundled in SMRT Analysis from v1.0
 * [bwa-sw](http://bio-bwa.sourceforge.net/): Burroughs-Wheeler aligner with Smith-Waterman 
 
-### Consensus and variant calling
+### <a name="barcoding"></a> Barcoding
+* [PBBarcode](https://github.com/PacificBiosciences/DevNet/wiki/Find-Barcodes-in-CCS-Reads): Barcode sequences and Python scripts. Replaced by barcode scripts in SMRT Analysis v1.4.
+
+### <a name="variants"></a> Consensus and variant calling
 * [Quiver](https://github.com/PacificBiosciences/GenomicConsensus): bundled in SMRT Analysis from v1.4
 * [GATK Haplotype Caller](http://www.broadinstitute.org/gatk/gatkdocs/org_broadinstitute_sting_gatk_walkers_haplotypecaller_HaplotypeCaller.html): may require some parameter tweaking
 * [GATK Unified Genotyper](http://www.broadinstitute.org/gatk/gatkdocs/org_broadinstitute_sting_gatk_walkers_genotyper_UnifiedGenotyper.html): bundled in SMRT Analysis since v1.3.0
 
-### Epigenetic base modifications and methylation
+### <a name="basemods"></a> Epigenetic base modifications and methylation
 * [R-kinetics](https://github.com/PacificBiosciences/R-kinetics): R package for kinetic analysis
 * [MotifMaker](https://github.com/PacificBiosciences/MotifMaker): bundled in SMRT Analysis since v1.3.3
 * [motif-finding](https://github.com/PacificBiosciences/motif-finding): R code for motif analysis
 * [kineticsTools](https://github.com/PacificBiosciences/kineticsTools): Python code for kinetic analysis
 
-### Barcoding
-* [PBBarcode](https://github.com/PacificBiosciences/DevNet/wiki/Find-Barcodes-in-CCS-Reads): Barcode sequences and Python scripts. Replaced by barcode scripts in SMRT Analysis v1.4.
-
-### Run QC
-* [PacBioEDA](https://github.com/TomSkelly/PacBioEDA): QC tools and scripts
-* [FastQC](http://www.bioinformatics.bbsrc.ac.uk/projects/fastqc/): from the Celera Assembler team
-* [stsPlots.R](http://www.smrtcommunity.com/Share/Code?id=a1q70000000GrODAA0&strRecordTypeName=Code): R package to generate plots for troubleshooting
-
-### Genome browsers
+### <a name="browsers"></a> Genome browsers
 * [IGV](http://www.broadinstitute.org/igv/): Integrative Genome Viewer from the Broad Institute
 * [SMRT&reg; View](SMRT-View): PacBio's genome browser for SMRT Sequencing data
 * [Tablet](http://bioinf.scri.ac.uk/tablet/): Next Generation Sequence Assembly Visualization
 
-### Frameworks and APIs
+### <a name="frameworks"></a> Frameworks and APIs
 * [pbh5tools](https://github.com/PacificBiosciences/PacBioFx/tree/master/tools/pbh5tools): Python file APIs and scripts for accessing PacBio base files (bas.h5) and alignment files (cmp.h5)
 * [R-pbh5](https://github.com/PacificBiosciences/R-pbh5): R API for accessing PacBio alignment files (cmp.h5)
 * [bas.h5 Java API](http://pacificbiosciences.com/devnet/files/software/hdf-java-api/1.2.2.1/com.pacbio.hdf5api-1.2.2.1.zip) ([user guide](http://pacificbiosciences.com/devnet/files/software/hdf-java-api/1.2.2.1/HDF5%20Java%20API%20User%20Guide.pdf)): Java file API for accessing base files (bas.h5); not maintained recently
