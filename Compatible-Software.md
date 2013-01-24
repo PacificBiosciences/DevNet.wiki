@@ -2,11 +2,6 @@ The following software packages are known to be compatible with PacBio&reg; data
 
 Know of any other open source software for PacBio data? [Email us](mailto:devnet@pacificbiosciences.com).
 
-### Genome browsers
-* [IGV](http://www.broadinstitute.org/igv/): Integrative Genome Viewer from the Broad Institute
-* [SMRT&reg; View](SMRT-View): PacBio's genome browser for SMRT Sequencing data
-* [Tablet](http://bioinf.scri.ac.uk/tablet/): Next Generation Sequence Assembly Visualization
-
 ### _De novo_ assembly
 * [HGAP reference implementation](https://github.com/PacificBiosciences/DevNet/wiki/Hierarchical-Genome-Assembly-Process-(HGAP\)): hierarchical genome assembler for PacBio long reads only
 * [PBJelly](http://sourceforge.net/projects/pb-jelly/): gap filling for large genomes
@@ -38,6 +33,11 @@ Know of any other open source software for PacBio data? [Email us](mailto:devnet
 * [PacBioEDA](https://github.com/TomSkelly/PacBioEDA): QC tools and scripts
 * [FastQC](http://www.bioinformatics.bbsrc.ac.uk/projects/fastqc/): from the Celera Assembler team
 * [stsPlots.R](http://www.smrtcommunity.com/Share/Code?id=a1q70000000GrODAA0&strRecordTypeName=Code): R package to generate plots for troubleshooting
+
+### Genome browsers
+* [IGV](http://www.broadinstitute.org/igv/): Integrative Genome Viewer from the Broad Institute
+* [SMRT&reg; View](SMRT-View): PacBio's genome browser for SMRT Sequencing data
+* [Tablet](http://bioinf.scri.ac.uk/tablet/): Next Generation Sequence Assembly Visualization
 
 ### Frameworks and APIs
 * [pbh5tools](https://github.com/PacificBiosciences/PacBioFx/tree/master/tools/pbh5tools): Python file APIs and scripts for accessing PacBio base files (bas.h5) and alignment files (cmp.h5)
