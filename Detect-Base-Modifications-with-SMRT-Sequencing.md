@@ -3,6 +3,7 @@ _Base modification detection and motif analysis are included in SMRT&reg; Analys
 PacBio&reg; has developed some pre-release tools to look at DNA modification patterns. The initial tools support analysis of changes in single molecule kinetics between a case and a control:
 
 **R-kinetics** project provides an R vignette that describes how to perform basic kinetic analyses using the R suite of tools provided by Pacific Biosciences.
+
 GitHub project: [R-Kinetics](https://github.com/PacificBiosciences/R-kinetics)
 Documentation: [R-Kinetics documentation (PDF)](https://github.com/PacificBiosciences/R-kinetics/blob/master/analysis.pdf?raw=true)
 
