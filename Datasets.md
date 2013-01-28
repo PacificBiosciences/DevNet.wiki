@@ -2,16 +2,16 @@ Here are some sample datasets so that you can explore PacBio&reg; sequence data 
 
 ## C2 chemistry:
 
-Data supporting publications:  
-* Murray et al, [The Methylomes of Six Bacteria](The Methylomes of Six Bacteria) Nucleic Acids Res. 2012 Dec
-* Schadt et al, [Modeling kinetic rate variation in third generation DNA sequencing data to detect putative modifications to DNA bases](CRF for Base Modification) Genome Res. 2012
-
-Additional data sets:  
+Sample data sets:  
 * [_E. coli_, _M. ruber_ and _P. heparinus_](http://www.pacificbiosciences.com/devnet/files/software/hgap/index.html) with assemblies using [HGAP](Hierarchical-Genome-Assembly-Process-(HGAP\))
 * [_E. coli_ K12 MG1655 Methylome](E coli K12 MG1655 Methylome)
 * [FLT3 Internal Tandem Duplication (ITD)](FLT3 Internal Tandem Duplication)
 * [_E. coli_ K12 MG1655 Hybrid Assembly](E coli K12 MG1655 Hybrid Assembly) with Celera Assembler pacBioToCA
 * [_E. coli K12_ MG1655 Resequencing](E coli K12 MG1655 Resequencing)
+
+Data supporting publications:  
+* Murray et al, [The Methylomes of Six Bacteria](The Methylomes of Six Bacteria) Nucleic Acids Res. 2012 Dec
+* Schadt et al, [Modeling kinetic rate variation in third generation DNA sequencing data to detect putative modifications to DNA bases](CRF for Base Modification) Genome Res. 2012
 
 ## C1 chemistry:
 
