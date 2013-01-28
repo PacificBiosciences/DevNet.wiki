@@ -4,7 +4,7 @@ January 31
 SMRT Analysis gets smarter! Announcing [SMRT Analysis v1.4](http://pacbiodevnet.com), an update that achieves:
 
 * 99.999% accurate sequencing results
-* Improved de novo assemblies from a single library prep
+* _De novo_ assemblies from a single library prep
 * Full-length cDNA transcript analysis
 * Barcoding support
 
