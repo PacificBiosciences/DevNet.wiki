@@ -4,9 +4,9 @@ Data include three example base modification analysis jobs, SMRT&reg; Cell seque
 
 The examples include:
 * The appropriate reference sequence FASTA file
-* Five SMRT Cells of native E. coli data with an analysis result comparing to the in silico control
-* Six SMRT Cells of whole genome amplified data aligned to the appropriate reference
-* An analysis of the native sequence data using the WGA as an amplified control
+* Five SMRT Cells of native E. coli data (Native Raw Reads HDF) with an analysis result comparing to the in silico control (Native Analysis)
+* Six SMRT Cells of whole genome amplified data (WGA Raw Reads HDF) aligned to the appropriate reference
+* An analysis of the native sequence data using the WGA as an amplified control (Native vs WGA Analysis)
 
 Data files:
 * [E coli K12 MG1655 Mutated FASTA](http://www.pacificbiosciences.com/devnet/files/datasets/reference-sequences/e-coli-k12-mutated/1.3.1/ecoli_mutated.fasta.gz) 1.4 MB	
