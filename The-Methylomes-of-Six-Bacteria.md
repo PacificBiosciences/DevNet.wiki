@@ -1,4 +1,4 @@
-Data for the paper, [The Methylomes of Six Bacteria](http://www.ncbi.nlm.nih.gov/pubmed/23034806).
+Data for the paper, Murray et al.,  [The Methylomes of Six Bacteria](http://www.ncbi.nlm.nih.gov/pubmed/23034806) Nucleic Acids Res. 2012 Dec.
 
 Data from SMRT&reg; Analysis v1.3.3
 
