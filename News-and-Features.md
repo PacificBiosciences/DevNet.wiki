@@ -1,3 +1,17 @@
+## SMRT&reg; Analysis Gets Smarter with v1.4 Update
+January 31
+
+SMRT Analysis gets smarter! Announcing [SMRT Analysis v1.4](http://pacbiodevnet.com), an update that achieves:
+
+* 99.999% accurate sequencing results
+* Improved de novo assemblies from a single library prep
+* Full-length cDNA transcript analysis
+* Barcoding support
+
+Watch the [webinar](http://pacb.com/Tutorials/SMRT_Analysis_v14/story_html5.html) for an overview.
+
+Download the software and read the documentation on [PacBio DevNet](http://pacbiodevnet.com).
+
 ## XL Chemistry and Instrument Software v1.3.3
 Nov. 5, 2012
 
