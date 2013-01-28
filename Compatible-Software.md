@@ -2,7 +2,7 @@ The following software packages are known to be compatible with PacBio&reg; data
 
 Know of any other open source software for PacBio data? [Email us](mailto:devnet@pacificbiosciences.com).
 
-### Software categories
+Software categories
 * [Run QC](#qc)
 * [De novo assembly](#denovo)
 * [Reference-based alignment](#aligners)
