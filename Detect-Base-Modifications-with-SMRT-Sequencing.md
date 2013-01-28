@@ -1,4 +1,4 @@
-_Base modification detection and motif analysis are included in SMRT&reg; Analysis v1.3.3 as fully automated data analysis workflows. The pre-release tools described on this page can still be used, but they are no longer necessary for standard analyses._
+_Base modification detection and motif analysis are included in SMRT&reg; Analysis v1.3.3 (and higher) as fully automated data analysis workflows. The pre-release tools described on this page can still be used, but they are **no longer necessary for standard analyses**._
 
 PacBio&reg; has developed some pre-release tools to look at DNA modification patterns. The initial tools support analysis of changes in single molecule kinetics between a case and a control:
 
