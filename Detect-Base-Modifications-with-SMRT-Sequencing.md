@@ -10,7 +10,7 @@ Documentation: [R-Kinetics documentation (PDF)](https://github.com/PacificBiosci
 GitHub project: [kineticsTools](https://github.com/PacificBiosciences/kineticsTools)  
 Documentation: [kineticsTools documentation](https://github.com/PacificBiosciences/kineticsTools/blob/master/doc/manual.rst)
 
-**MotifMaker** is a command-line Java program that will analysis your FASTA file and the modifications.gff file output by kineticsTools or SMRT Portal to find methylated motifs within a genome. It is designed for bacterial methylome analysis. This program runs quickly and is also a good way to iterate on methylome analysis with different thresholds than used by default in SMRT Portal.  
+**MotifMaker** is a command-line Java program that will analyze your FASTA file and the `modifications.gff` file output by kineticsTools or SMRT Portal to find methylated motifs within a genome. It is designed for bacterial methylome analysis. This program runs quickly and is also a good way to iterate on methylome analysis with different thresholds than used by default in SMRT Portal.  
 GitHub project: [MotifMaker](https://github.com/PacificBiosciences/MotifMaker)  
 Documentation found on the project home page.
 
