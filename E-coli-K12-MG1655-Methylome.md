@@ -3,6 +3,7 @@ These data are intended for use with the Technical Note, [Detecting DNA Base Mod
 Data include three example base modification analysis jobs, SMRT&reg; Cell sequence data, and reference sequences.
 
 The examples include:
+* The appropriate reference sequence FASTA file
 * Five SMRT Cells of native E. coli data with an analysis result comparing to the in silico control
 * Six SMRT Cells of whole genome amplified data aligned to the appropriate reference
 * An analysis of the native sequence data using the WGA as an amplified control
