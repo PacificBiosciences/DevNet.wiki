@@ -16,9 +16,9 @@ Installing SMRT View on Windows
 -----------------------------------------------------------------
 
 Note: SMRT View *requires* the following:
-a) Windows 64-bit operating system. 
-b) A minimum of 4 GB of RAM
-c) Approximately 350 MB of disk space, which includes around 250 MB for Java 7. 
+* Windows 64-bit operating system. 
+* A minimum of 4 GB of RAM
+* Approximately 350 MB of disk space, which includes around 250 MB for Java 7. 
 
 1) Extract the contents of the compressed distribution archive:
 
@@ -60,22 +60,22 @@ Installing SMRT View on Mac OS
 -----------------------------------------------------------------
 
 Note: SMRT View Desktop *requires* the following:
-a) Mac OS 10.5 or later
-b) A minimum of 4 GB of RAM
-c) Approximately 350 MB of disk space, which includes around 250 MB for Java 7. 
+* Mac OS 10.5 or later
+* A minimum of 4 GB of RAM
+* Approximately 350 MB of disk space, which includes around 250 MB for Java 7. 
 
 1) Extract the contents of the compressed distribution archive:
 
-a) Unzip smrtview-1.4.0_macos.tgz to the Applications folder on your system. 
-   Note: SMRT View will work *only* from the Applications folder.
+* Unzip smrtview-1.4.0_macos.tgz to the Applications folder on your system. 
+Note: SMRT View will work *only* from the Applications folder.
  
-3) Start SMRT View and view data:
+2) Start SMRT View and view data:
 
-a) Double-click the SMRT View application.
-b) Choose File > Open Data From Server and navigate to the location of your data.
-c) Select the metadata.rdf file associated with the SMRT Portal job to visualize.
-d) Click OK. SMRT View displays a message with the name of the reference file for this data.
-e) Select the reference.info.xml file for the reference to use and click OK. SMRT View displays your data.
+* Double-click the SMRT View application.
+* Choose File > Open Data From Server and navigate to the location of your data.
+* Select the metadata.rdf file associated with the SMRT Portal job to visualize.
+* Click OK. SMRT View displays a message with the name of the reference file for this data.
+* Select the reference.info.xml file for the reference to use and click OK. SMRT View displays your data.
 
 Customization:
 
@@ -95,9 +95,9 @@ Installing SMRT View Desktop on Linux
 -----------------------------------------------------------------
 
 Note: SMRT View Desktop *requires* the following:
-a) **Minimum Linux Version**. 
-b) A minimum of 4 GB of RAM
-c) Approximately 350 MB of disk space, which includes around 250 MB for Java 7. 
+* **Minimum Linux Version**. 
+* A minimum of 4 GB of RAM
+* Approximately 350 MB of disk space, which includes around 250 MB for Java 7. 
 
 
 1) Extract the content of the tarball 
