@@ -20,26 +20,26 @@ a) Windows 64-bit operating system.
 b) A minimum of 4 GB of RAM
 c) Approximately 350 MB of disk space, which includes around 250 MB for Java 7. 
 
-1) Extract the contents of the compressed distribution archive:
+1. Extract the contents of the compressed distribution archive:
 
-a) Unzip smrtview-1.4.0_windows.zip to a directory on your system. 
+* Unzip smrtview-1.4.0_windows.zip to a directory on your system. 
 
 NOTE: The full path of the destination directory *cannot* contain spaces. 
 Example: "c:\program files\pacbio" will *not* work. 
 
-2) Configure the application: 
+2. Configure the application: 
 
-a) Using Windows Explorer or a command prompt window, navigate to \smrtview-1.4.0\bin.
-b) Start "win_configure.bat" and follow the instructions to configure SMRT View. This may take a few minutes. 
+* Using Windows Explorer or a command prompt window, navigate to \smrtview-1.4.0\bin.
+* Start "win_configure.bat" and follow the instructions to configure SMRT View. This may take a few minutes. 
    Rerun this .bat file if you move or rename the install directory, or if you change the computer name. 
  
-3) Start SMRT View and view data:
+3. Start SMRT View and view data:
 
-a) Double-click the SMRT View Desktop 1.4.0 shortcut to start SMRT View.
-b) Choose File > Open Data From Server and navigate to the location of your data.
-c) Select the metadata.rdf file associated with the SMRT Portal job to visualize.
-d) Click OK. SMRT View displays a message with the name of the reference file for this data.
-e) Select the reference.info.xml file for the reference to use and click OK. SMRT View displays your data.
+* Double-click the SMRT View Desktop 1.4.0 shortcut to start SMRT View.
+* Choose File > Open Data From Server and navigate to the location of your data.
+* Select the metadata.rdf file associated with the SMRT Portal job to visualize.
+* Click OK. SMRT View displays a message with the name of the reference file for this data.
+* Select the reference.info.xml file for the reference to use and click OK. SMRT View displays your data.
  
 Notes: 
  Starting and stopping the Server: 
