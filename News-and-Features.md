@@ -7,6 +7,8 @@ SMRT Analysis gets smarter! Announcing [SMRT Analysis v1.4](http://pacbiodevnet.
 * _De novo_ assemblies from a single library prep
 * Full-length cDNA transcript analysis
 * Barcoding support
+* Improvements to base modification analysis for bacterial methylomes
+* [Stand-alone SMRT View](SMRT-View) for Mac, Windows and Linux
 
 Watch the [webinar](http://pacb.com/Tutorials/SMRT_Analysis_v14/story_html5.html) for an overview.
 
