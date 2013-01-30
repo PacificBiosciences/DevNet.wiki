@@ -69,5 +69,5 @@ HGAP consists of a series of well-defined steps:
 
 ## Downloads
 * [HGAP code and data](http://www.pacificbiosciences.com/devnet/files/software/hgap/index.html)
-* HGAP README.rst
-* HGAP Starcluster Instructions.rst
+* [HGAP_README.rst](hgap/HGAP_README.rst)
+* [Starcluster_Instructions.rst](hgap/Starcluster_Instructions.rst)
