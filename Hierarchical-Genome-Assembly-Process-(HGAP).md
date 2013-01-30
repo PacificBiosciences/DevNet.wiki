@@ -68,6 +68,6 @@ HGAP consists of a series of well-defined steps:
 * Take the output of the assembler, and treat it as a reference genome. Map all raw data against it using BLASR. Trim at the contig boundaries and take the consensus using Quiver to "polish" the assembly and remove errors.
 
 ## Downloads
-* [HGAP code and data](http://www.pacificbiosciences.com/devnet/files/software/hgap/index.html)
-* [HGAP_README.rst](hgap/HGAP_README.rst)
-* [Starcluster_Instructions.rst](hgap/Starcluster_Instructions.rst)
+* [HGAP code and data](http://pacb.com/devnet/files/software/hgap/index.html)
+* [HGAP_README.rst](http://pacb.com/devnet/files/software/hgap/HGAP_README.rst)
+* [Starcluster_instruction.rst](http://pacb.com/devnet/files/software/hgap/Starcluster_instruction.rst)
