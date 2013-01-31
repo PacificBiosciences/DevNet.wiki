@@ -1,8 +1,8 @@
-The following software packages are known to be compatible with PacBio&reg; data. They're all believed to be open source or freely available for non-commercial use. See the individual project sites for up-to-date license information. A separate page lists [commercial software](http://pacb.com/products/partner_products/).
+The following software packages are known to be compatible with PacBio&reg; data, in addition to PacBio's own SMRT&reg; Analysis suite. All packages are believed to be open source or freely available for non-commercial use. See the individual project sites for up-to-date license information. A separate page lists [commercial software](http://pacb.com/products/partner_products/).
 
 Know of any other open source software for PacBio data? [Email us](mailto:devnet@pacificbiosciences.com).
 
-Software categories
+Software categories:
 * [Run QC](#qc)
 * [De novo assembly](#denovo)
 * [Reference-based alignment](#aligners)
@@ -20,7 +20,7 @@ Software categories
 ### <a name="denovo"></a> _De novo_ assembly
 * [HGAP reference implementation](Hierarchical-Genome-Assembly-Process-(HGAP\)): hierarchical genome assembler for PacBio long reads only
 * [PBJelly](http://sourceforge.net/projects/pb-jelly/): gap filling for large genomes
-* [pacBioToCA + Celera Assembler](http://sourceforge.net/apps/mediawiki/wgs-assembler/index.php?title=PacBioToCA): scalable hybrid assembly to combine PacBio long reads with Illumina&reg;, 454, Sanger, Ion Torrent or CCS. Bundled in SMRT Analysis from v1.3.3
+* [pacBioToCA + Celera&reg; Assembler](http://sourceforge.net/apps/mediawiki/wgs-assembler/index.php?title=PacBioToCA): scalable hybrid assembly to combine PacBio long reads with Illumina&reg;, 454, Sanger, Ion Torrent or CCS. Bundled in SMRT Analysis from v1.3.3
 * [MIRA](http://sourceforge.net/apps/mediawiki/mira-assembler/index.php?title=Main_Page): _de novo_ assembler
 * [ALLPATHS-LG](http://www.broadinstitute.org/software/allpaths-lg/blog/): hybrid assembler for PacBio long reads plus Illumina mate pairs plus Illumina jumping libraries
 * AHA: a hybrid assembler to scaffold existing contigs and fill gaps. Available only in SMRT Analysis. Since v1.0
@@ -46,7 +46,7 @@ Software categories
 
 ### <a name="browsers"></a> Genome browsers
 * [IGV](http://www.broadinstitute.org/igv/): Integrative Genome Viewer from the Broad Institute
-* [SMRT&reg; View](SMRT-View): PacBio's genome browser for SMRT Sequencing data
+* [SMRT View](SMRT-View): PacBio's genome browser for SMRT Sequencing data
 * [Tablet](http://bioinf.scri.ac.uk/tablet/): Next Generation Sequence Assembly Visualization
 
 ### <a name="frameworks"></a> Frameworks and APIs
