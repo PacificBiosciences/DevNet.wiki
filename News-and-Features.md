@@ -1,7 +1,7 @@
-## SMRT&reg; Analysis Gets Smarter with v1.4 Update
+## SMRT&reg; Analysis Gets Smarter with v1.4.0 Update
 January 31
 
-SMRT Analysis gets smarter! Announcing [SMRT Analysis v1.4](http://pacbiodevnet.com), an update that achieves:
+SMRT Analysis gets smarter! Announcing [SMRT Analysis v1.4.0](http://pacbiodevnet.com), an update that achieves:
 
 * 99.999% accurate sequencing results
 * _De novo_ assemblies from a single library prep
