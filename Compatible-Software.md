@@ -6,6 +6,7 @@ Software categories:
 * [Run QC](#qc)
 * [De novo assembly](#denovo)
 * [Reference-based alignment](#aligners)
+* [cDNA analysis](#cdna)
 * [Barcoding](#barcoding)
 * [Consensus and variant calling](#variants)
 * [Epigenetic base modifications and methylation](#basemods)
@@ -30,7 +31,7 @@ Software categories:
 * [BLASR](https://github.com/PacificBiosciences/blasr): bundled in SMRT Analysis from v1.0
 * [bwa-sw](http://bio-bwa.sourceforge.net/): Burroughs-Wheeler aligner with Smith-Waterman 
 
-### <a name="cDNA"></a> cDNA Analysis
+### <a name="cdna"></a> cDNA Analysis
 * [LSC](http://www.stanford.edu/~kinfai/LSC/LSC.html): long read error correction, demonstrated for cDNA analysis
 * [GMAP](https://github.com/julian-gehring/GMAP-GSNAP): Genomic Mapping and Alignment Program for mRNA and EST Sequences; bundled in SMRT Analysis from v1.4.0
 * [BLAT](http://genome.ucsc.edu/FAQ/FAQblat.html): 
