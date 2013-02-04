@@ -34,7 +34,7 @@ Software categories:
 ### <a name="cdna"></a> cDNA Analysis
 * [LSC](http://www.stanford.edu/~kinfai/LSC/LSC.html): long read error correction, demonstrated for cDNA analysis
 * [GMAP](https://github.com/julian-gehring/GMAP-GSNAP): Genomic Mapping and Alignment Program for mRNA and EST Sequences; bundled in SMRT Analysis from v1.4.0
-* [BLAT](http://genome.ucsc.edu/FAQ/FAQblat.html): 
+* [BLAT](http://genome.ucsc.edu/FAQ/FAQblat.html): UCSC mapping tool, available online and for download
 * [SIMsim4](http://sibsim4.sourceforge.net/): scaled up version of [sim4](http://www.genome.org/cgi/content/full/8/9/967), a transcript aligner
 
 ### <a name="barcoding"></a> Barcoding
