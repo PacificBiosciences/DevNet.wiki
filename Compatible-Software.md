@@ -30,6 +30,12 @@ Software categories:
 * [BLASR](https://github.com/PacificBiosciences/blasr): bundled in SMRT Analysis from v1.0
 * [bwa-sw](http://bio-bwa.sourceforge.net/): Burroughs-Wheeler aligner with Smith-Waterman 
 
+### <a name="cDNA"></a> cDNA Analysis
+* [LSC](http://www.stanford.edu/~kinfai/LSC/LSC.html): long read error correction, demonstrated for cDNA analysis
+* [GMAP](https://github.com/julian-gehring/GMAP-GSNAP): Genomic Mapping and Alignment Program for mRNA and EST Sequences; bundled in SMRT Analysis from v1.4.0
+* [BLAT](http://genome.ucsc.edu/FAQ/FAQblat.html): 
+* [SIMsim4](http://sibsim4.sourceforge.net/): scaled up version of [sim4](http://www.genome.org/cgi/content/full/8/9/967), a transcript aligner
+
 ### <a name="barcoding"></a> Barcoding
 * [PBBarcode](https://github.com/PacificBiosciences/DevNet/wiki/Find-Barcodes-in-CCS-Reads): Barcode sequences and Python scripts. Replaced by barcode scripts in SMRT Analysis v1.4.
 
