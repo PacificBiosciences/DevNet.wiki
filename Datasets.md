@@ -13,6 +13,9 @@ Here are some sample datasets so that you can explore PacBio&reg; sequence data 
 * Murray et al, [The Methylomes of Six Bacteria](The Methylomes of Six Bacteria) Nucleic Acids Res. 2012 Dec
 * Schadt et al, [Modeling kinetic rate variation in third generation DNA sequencing data to detect putative modifications to DNA bases](CRF for Base Modification) Genome Res. 2012
 
+## Bacterial Methylome Summaries on REBASE
+* REBASE [PacBio list](http://rebase.neb.com/cgi-bin/pacbiolist) of methylomes
+
 ## Previous datasets (C1 chemistry)
 
 * [Human HapMap Data](Human HapMap Data) from the Broad
