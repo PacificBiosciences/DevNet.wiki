@@ -1,7 +1,7 @@
 These data are intended for use with the Technical Note, [Detecting DNA Base Modifications: SMRT® Analysis of Microbial Methylomes](http://pacb.com/pdf/TN_Detecting_DNA_Base_Modifications.pdf).
 
 Data include three example base modification analysis jobs, SMRT&reg; Cell sequence data, and reference sequences. 
-* The REBASE entry for this organism is [here](http://tools.neb.com/~vincze/genomes/view.php?view_id=90).
+* The REBASE entry of predicted Modification sites for this organism is [here](http://tools.neb.com/~vincze/genomes/view.php?view_id=90).
 
 The examples include:
 * The appropriate reference sequence FASTA file
