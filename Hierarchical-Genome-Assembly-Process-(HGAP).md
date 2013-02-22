@@ -1,5 +1,7 @@
 ## Summary
-The hierarchical genome assembly process (HGAP) performs de novo assembly using data from a single PacBio® long insert library, potentially achieving greater than 99.999% (Q50) finished accuracy. 
+The hierarchical genome assembly process (HGAP) performs _de novo_ assembly using data from a single PacBio® long insert library, potentially achieving greater than 99.999% (Q50) finished accuracy. 
+
+_An implementation of HGAP is included in SMRT(R) Analysis as of v1.4. See the [HGAP training](https://github.com/PacificBiosciences/Bioinformatics-Training/wiki/HGAP) page for details on how to use that version._
 
 ## Results
 Table 1. Example results from assembling bacteria with HGAP and only PacBio long reads from a single library preparation. M. ruber and P. heparinus samples were provided by the Joint Genome Institute. All sequencing was performed at PacBio.

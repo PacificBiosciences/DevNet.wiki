@@ -1,11 +1,12 @@
-The following software packages are known to be compatible with PacBio&reg; data. They're all believed to be open source or freely available for non-commercial use. See the individual project sites for up-to-date license information. A separate page lists [commercial software](http://pacb.com/products/partner_products/).
+The following software packages are known to be compatible with PacBio&reg; data, in addition to PacBio's own SMRT&reg; Analysis suite. All packages are believed to be open source or freely available for non-commercial use. See the individual project sites for up-to-date license information. A separate page lists [commercial software](http://pacb.com/products/partner_products/).
 
 Know of any other open source software for PacBio data? [Email us](mailto:devnet@pacificbiosciences.com).
 
-Software categories
+Software categories:
 * [Run QC](#qc)
 * [De novo assembly](#denovo)
 * [Reference-based alignment](#aligners)
+* [cDNA analysis](#cdna)
 * [Barcoding](#barcoding)
 * [Consensus and variant calling](#variants)
 * [Epigenetic base modifications and methylation](#basemods)
@@ -18,9 +19,9 @@ Software categories
 * [stsPlots.R](http://www.smrtcommunity.com/Share/Code?id=a1q70000000GrODAA0&strRecordTypeName=Code): R package to generate plots for troubleshooting
 
 ### <a name="denovo"></a> _De novo_ assembly
-* [HGAP reference implementation](https://github.com/PacificBiosciences/DevNet/wiki/Hierarchical-Genome-Assembly-Process-(HGAP\)): hierarchical genome assembler for PacBio long reads only
+* [HGAP reference implementation](Hierarchical-Genome-Assembly-Process-(HGAP\)): hierarchical genome assembler for PacBio long reads only
 * [PBJelly](http://sourceforge.net/projects/pb-jelly/): gap filling for large genomes
-* [pacBioToCA + Celera Assembler](http://sourceforge.net/apps/mediawiki/wgs-assembler/index.php?title=PacBioToCA): scalable hybrid assembly to combine PacBio long reads with Illumina&reg;, 454, Sanger, Ion Torrent or CCS. Bundled in SMRT Analysis from v1.3.3
+* [pacBioToCA + Celera&reg; Assembler](http://sourceforge.net/apps/mediawiki/wgs-assembler/index.php?title=PacBioToCA): scalable hybrid assembly to combine PacBio long reads with Illumina&reg;, 454, Sanger, Ion Torrent or CCS. Bundled in SMRT Analysis from v1.3.3
 * [MIRA](http://sourceforge.net/apps/mediawiki/mira-assembler/index.php?title=Main_Page): _de novo_ assembler
 * [ALLPATHS-LG](http://www.broadinstitute.org/software/allpaths-lg/blog/): hybrid assembler for PacBio long reads plus Illumina mate pairs plus Illumina jumping libraries
 * AHA: a hybrid assembler to scaffold existing contigs and fill gaps. Available only in SMRT Analysis. Since v1.0
@@ -29,6 +30,12 @@ Software categories
 ### <a name="aligners"></a> Reference-based alignment
 * [BLASR](https://github.com/PacificBiosciences/blasr): bundled in SMRT Analysis from v1.0
 * [bwa-sw](http://bio-bwa.sourceforge.net/): Burroughs-Wheeler aligner with Smith-Waterman 
+
+### <a name="cdna"></a> cDNA Analysis
+* [LSC](http://www.stanford.edu/~kinfai/LSC/LSC.html): long read error correction, demonstrated for cDNA analysis
+* [GMAP](https://github.com/julian-gehring/GMAP-GSNAP): Genomic Mapping and Alignment Program for mRNA and EST Sequences; bundled in SMRT Analysis from v1.4.0
+* [BLAT](http://genome.ucsc.edu/FAQ/FAQblat.html): UCSC mapping tool, available online and for download
+* [SIMsim4](http://sibsim4.sourceforge.net/): scaled up version of [sim4](http://www.genome.org/cgi/content/full/8/9/967), a transcript aligner
 
 ### <a name="barcoding"></a> Barcoding
 * [PBBarcode](https://github.com/PacificBiosciences/DevNet/wiki/Find-Barcodes-in-CCS-Reads): Barcode sequences and Python scripts. Replaced by barcode scripts in SMRT Analysis v1.4.
@@ -46,7 +53,7 @@ Software categories
 
 ### <a name="browsers"></a> Genome browsers
 * [IGV](http://www.broadinstitute.org/igv/): Integrative Genome Viewer from the Broad Institute
-* [SMRT&reg; View](SMRT-View): PacBio's genome browser for SMRT Sequencing data
+* [SMRT View](SMRT-View): PacBio's genome browser for SMRT Sequencing data
 * [Tablet](http://bioinf.scri.ac.uk/tablet/): Next Generation Sequence Assembly Visualization
 
 ### <a name="frameworks"></a> Frameworks and APIs
