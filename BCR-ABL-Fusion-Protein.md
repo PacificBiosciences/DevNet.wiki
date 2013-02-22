@@ -15,7 +15,7 @@ allow us to observe the mutational landscape of these variants.
 A focused view of these variants in two patient samples show many
 different observed variants:
 
-images/bcrAblVariants.png
+[[/images/bcr-abl-variants.png]]
 
 ### Methods
 
@@ -80,7 +80,7 @@ one poi coi Qcodon fracQNotP countQNotP SQNotP fracQAtP countQAtP SQAtP Poisson
 
 Codon read analysis summary (note there are some differences from the plot in the Summary because of code differences. The summary plot is nicer visually, whereas this plot has more detailed information):
 
-images/BCR-SNPCovariance_v2_97_n1.png
+[[/images/bcr-abl-covar1.png]]
 
 Codon positional analysis shows for sample 2:
 <pre>
@@ -103,7 +103,7 @@ one poi coi Qcodon fracQNotP countQNotP SQNotP fracQAtP countQAtP SQAtP Poisson
 
 Codon read analysis summary:
 
-images/BCR-SNPCovariance_v2_97_n2.png
+[[/images/bcr-abl-covar2.png]]
 
 The Shah lab was looking to confirm the following variants, all of
 which were observed in the data.
@@ -122,7 +122,7 @@ T315A+T319A+E355G : = 2%
 
 The result of clustering all reads from the patient sample 1:
 
-images/bcrablDevNet/heatmap.png
+[[/images/bcr-abl-heatmap.png]]
 
 
 We appear to observe many stable isoforms (different clusters) in the sample.
@@ -130,6 +130,6 @@ We appear to observe many stable isoforms (different clusters) in the sample.
 Looking at an alignment of a read against the genome we see deleted
 exons clearly (read on top):
 
-images/missingExon.jpg
+[[/images/bcr-abl-exon.jpg]]
 
 This is an example of larger variation than amino-acid variants.
