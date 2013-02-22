@@ -1,6 +1,6 @@
 This page describes the analysis results for the BCR-ABL project.
 
-[Download the example](http://pacb.com/devnet/files/how-tos/bcr-abl/1.0/bcr-abl-1.0.zip)
+Download the example: http://pacb.com/devnet/files/how-tos/bcr-abl/1.0/bcr-abl-1.0.zip
 
 ### Summary
 Using PacBio 855 basepair CCS long reads, we observe amino acid
