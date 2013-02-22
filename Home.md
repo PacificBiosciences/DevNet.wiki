@@ -5,6 +5,5 @@ The DevNet project on github stores the [PacBio® DevNet](http://pacificbioscien
 * [[Compatible Software]]
 * [Examples](https://github.com/PacificBiosciences/DevNet/wiki/How-To's-and-Examples)
 * [Troubleshooting](https://github.com/PacificBiosciences/SMRT-Analysis/wiki/Troubleshooting)
-* [Bioinformatics Training](https://github.com/PacificBiosciences.com/Bioinformatics-Training/wiki)
-
+* [Bioinformatics Training](https://github.com/PacificBiosciences/Bioinformatics-Training/wiki)
 
