@@ -3,4 +3,4 @@ The cDNA demo data can be used to explore cDNA analysis with SMRT&reg; Analysis 
 Data consist of base files in hdf5 format only. To use outside of SMRT Analysis, use the [pbh5tools](https://github.com/PacificBiosciences/pbh5tools) to convert to fastq or fasta.
 
 Data files
-* [human-cdna-demo-1.0.tgz](http://pacb.com/devnet/files/datasets/primary-analysis/human-cdna-demo/1.0/human-cdna-demo-1.0.tgz)
+* [human-cdna-demo-1.0.tgz](http://pacb.com/devnet/files/datasets/primary-analysis/human-cdna-demo/1.0/human-cdna-demo-1.0.tgz) ([md5](http://pacb.com/devnet/files/datasets/primary-analysis/human-cdna-demo/1.0/human-cdna-demo-1.0.tgz.md5) )
