@@ -22,11 +22,11 @@ Software categories:
 * [HGAP](https://github.com/PacificBiosciences/Bioinformatics-Training/wiki/HGAP): hierarchical genome assembler for PacBio long reads only. Bundled in SMRT Analysis since v1.4
 * [HGAP beta implementation](Hierarchical-Genome-Assembly-Process-(HGAP\)): original version of HGAP, recommended for advanced users only
 * [PBJelly](http://sourceforge.net/projects/pb-jelly/): gap filling for large genomes
-* [pacBioToCA + Celera&reg; Assembler](http://sourceforge.net/apps/mediawiki/wgs-assembler/index.php?title=PacBioToCA): scalable hybrid assembly to combine PacBio long reads with Illumina&reg;, 454, Sanger, Ion Torrent or CCS. Bundled in SMRT Analysis from v1.3.3
+* [pacBioToCA + Celera&reg; Assembler](https://github.com/PacificBiosciences/Bioinformatics-Training/wiki/pacBioToCA): scalable hybrid assembly to combine PacBio long reads with Illumina&reg;, 454, Sanger, Ion Torrent or CCS. Bundled in SMRT Analysis from v1.3.3
 * [MIRA](http://sourceforge.net/apps/mediawiki/mira-assembler/index.php?title=Main_Page): _de novo_ assembler
 * [ALLPATHS-LG](http://www.broadinstitute.org/software/allpaths-lg/blog/): hybrid assembler for PacBio long reads plus Illumina mate pairs plus Illumina jumping libraries
-* AHA: a hybrid assembler to scaffold existing contigs and fill gaps. Available only in SMRT Analysis. Since v1.0
-* ALLORA: a long read assembler for PacBio long reads alone. Available only in SMRT Analysis. Since v1.0.
+* [AHA](https://github.com/PacificBiosciences/Bioinformatics-Training/wiki/AHA): a hybrid assembler to scaffold existing contigs and fill gaps. Available only in SMRT Analysis. Since v1.0
+* [ALLORA](https://github.com/PacificBiosciences/Bioinformatics-Training/wiki/ALLORA): a long read assembler for PacBio long reads alone. Available only in SMRT Analysis. Since v1.0.
 
 ### <a name="aligners"></a> Reference-based alignment
 * [BLASR](https://github.com/PacificBiosciences/blasr): bundled in SMRT Analysis from v1.0
