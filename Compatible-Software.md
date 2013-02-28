@@ -16,7 +16,7 @@ Software categories:
 ### <a name="qc"></a> Run QC
 * [PacBioEDA](https://github.com/TomSkelly/PacBioEDA): QC tools and scripts
 * [FastQC](http://www.bioinformatics.bbsrc.ac.uk/projects/fastqc/): from the Celera Assembler team
-* [stsPlots.R](http://www.smrtcommunity.com/Share/Code?id=a1q70000000GrODAA0&strRecordTypeName=Code): R package to generate plots for troubleshooting
+* [stsPlots.R](https://github.com/PacificBiosciences/stsPlots): R package to generate plots for troubleshooting
 
 ### <a name="denovo"></a> _De novo_ assembly
 * [HGAP reference implementation](Hierarchical-Genome-Assembly-Process-(HGAP\)): hierarchical genome assembler for PacBio long reads only
