@@ -5,7 +5,8 @@ Learn how to:
 * [Detect base modifications with SMRT Sequencing](Detect Base Modifications with SMRT Sequencing)
 * [Detect variants with targeted resequencing: EGFR-MET](EGFR-MET Amplicons)
 * [Write a custom SMRT Pipe module](Write a Custom SMRT Pipe module)
-* [_De novo_ assemble a genome](De Novo Assembly Methods)
+* [De Novo Assembly Methods](https://github.com/PacificBiosciences/Bioinformatics-Training/wiki/De-Novo-Assembly)
 * [Identify minor species: BCR-ABL fusion protein](BCR-ABL Fusion Protein)
+* [Transcriptome Analysis] (https://github.com/PacificBiosciences/Bioinformatics-Training/wiki/Transcriptome-Analysis)
 
 See also: [Datasets](Datasets).
