@@ -17,13 +17,4 @@ Here are some sample datasets so that you can explore PacBio&reg; sequence data 
 ## Bacterial Methylome Summaries on REBASE
 * [PacBio list](http://rebase.neb.com/cgi-bin/pacbiolist) of methylomes at [REBASE](http://rebase.neb.com/rebase/rebase.html)
 
-## Previous datasets (C1 chemistry)
-
-* [Human HapMap Data](Human HapMap Data) from the Broad
-* [Human EGFR-MET Variant Detection](Human EGFR-MET Variants)
-* [Parrot Genome for the Assemblathon 2](Parrot Genome for the Assemblathon 2)
-* [_E. coli_ O104:H4 Outbreak Assembly](E coli O104 H4 Outbreak Assembly) and Alignments
-* [Haitian V. cholerae Assembly](Haitian V cholerae Assembly)
-* [R. sphaeroides Resequencing](R. sphaeroides)
-
 See also: [Examples](How To's and Examples)
