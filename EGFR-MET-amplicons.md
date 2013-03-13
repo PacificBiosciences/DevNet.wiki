@@ -29,4 +29,4 @@ Using Sanger sequencing, we validated:
 Technical replicates were in agreement for all SNP calls.
 
 ## Conclusion
-The Fluidigm Access Array system for the generation of amplicons is compatible with sequencing on the PacBio RS. De Novo Circular Consensus Sequencing successfully detected known variants in two Coriell samples. The full data set can be viewed on the Downloads tab.
+The Fluidigm Access Array system for the generation of amplicons is compatible with sequencing on the PacBio RS. De Novo Circular Consensus Sequencing successfully detected known variants in two Coriell samples. 
