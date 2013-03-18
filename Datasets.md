@@ -2,7 +2,7 @@ Here are some sample datasets so that you can explore PacBio&reg; sequence data 
 
 ## Sample datasets
 
-* [_E. coli_, _M. ruber_ and _P. heparinus_](http://www.pacb.com/devnet/files/software/hgap/index.html) with assemblies using [HGAP](Hierarchical-Genome-Assembly-Process-(HGAP\)) beta implementation
+* [_E. coli_, _M. ruber_ and _P. heparinus_](http://files.pacb.com/software/hgap/index.html) with assemblies using [HGAP](Hierarchical-Genome-Assembly-Process-(HGAP\)) beta implementation
 * [_E. coli_ K12 MG1655 Methylome](E coli K12 MG1655 Methylome)
 * [Human cDNA demo data](Human cDNA Demo Data)
 * [_E. coli_ K12 MG1655 Hybrid Assembly](E coli K12 MG1655 Hybrid Assembly) with Celera Assembler pacBioToCA
