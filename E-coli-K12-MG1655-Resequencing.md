@@ -11,5 +11,5 @@ Key metrics for sample data on v1.3.0 with C2 chemistry:
 * Mapped bases: 95.26 Mbp
 
 ## Data files
-* [_E. coli_ K12 MG1655 Raw Reads HDF](http://www.pacificbiosciences.com/devnet/files/datasets/primary-analysis/e-coli-k12/1.3.0/e-coli-k12-mg1655-raw-reads-1.3.0.tgz) 1.15 GB [md5](http://www.pacificbiosciences.com/devnet/files/datasets/primary-analysis/e-coli-k12/1.3.0/e-coli-k12-mg1655-raw-reads-1.3.0.tgz.md5)
-* [_E. coli_ K12 MG1655 Alignment FASTQ, SAM, VCF](http://www.pacificbiosciences.com/devnet/files/datasets/secondary-analysis/e-coli-k12-resequencing/1.3.0/e-coli-k12-resequencing-1.3.0.tgz) 767 MB [md5](http://www.pacificbiosciences.com/devnet/files/datasets/secondary-analysis/e-coli-k12-resequencing/1.3.0/e-coli-k12-resequencing-1.3.0.tgz.md5)
+* [_E. coli_ K12 MG1655 Raw Reads HDF](http://files.pacb.com/datasets/primary-analysis/e-coli-k12/1.3.0/e-coli-k12-mg1655-raw-reads-1.3.0.tgz) 1.15 GB [md5](http://files.pacb.com/datasets/primary-analysis/e-coli-k12/1.3.0/e-coli-k12-mg1655-raw-reads-1.3.0.tgz.md5)
+* [_E. coli_ K12 MG1655 Alignment FASTQ, SAM, VCF](http://files.pacb.com/datasets/secondary-analysis/e-coli-k12-resequencing/1.3.0/e-coli-k12-resequencing-1.3.0.tgz) 767 MB [md5](http://files.pacb.com/datasets/secondary-analysis/e-coli-k12-resequencing/1.3.0/e-coli-k12-resequencing-1.3.0.tgz.md5)
