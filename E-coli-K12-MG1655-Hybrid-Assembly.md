@@ -9,5 +9,5 @@ With the data, you can try SMRT hybrid assembly two ways:
 To assemble the genome using long read correction and hybrid assembly, see the README below. You can also learn more from the technical notes and webinars on PacBio&reg;'s [_de novo_ assembly application page](http://pacb.com/applications/denovo/). 
 
 ### Files
-* [_E coli_ K12 _De Novo_ README](http://www.pacificbiosciences.com/devnet/files/datasets/secondary-analysis/e-coli-k12-de-novo/1.3.0/README.txt)
-* [_E. coli_ K12 _De Novo_ FASTQ and Scripts](http://www.pacificbiosciences.com/devnet/files/datasets/secondary-analysis/e-coli-k12-de-novo/1.3.0/Ecoli_MG1655_pacBioToCA.tgz) 300 MB 
+* [_E coli_ K12 _De Novo_ README](http://files.pacb.com/datasets/secondary-analysis/e-coli-k12-de-novo/1.3.0/README.txt)
+* [_E. coli_ K12 _De Novo_ FASTQ and Scripts](http://files.pacb.com/datasets/secondary-analysis/e-coli-k12-de-novo/1.3.0/Ecoli_MG1655_pacBioToCA.tgz) 300 MB 
