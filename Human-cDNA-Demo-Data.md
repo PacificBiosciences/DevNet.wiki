@@ -5,4 +5,4 @@ Data consist of base files in hdf5 format only. To use outside of SMRT Analysis,
 For more documentation about cDNA analysis, as well as links to scripts and tools, see the [transcriptome analysis](https://github.com/PacificBiosciences/Bioinformatics-Training/wiki/Transcriptome-Analysis) page. 
 
 Data files
-* [human-cdna-demo-1.0.tgz](http://files.pacb.com/datasets/primary-analysis/human-cdna-demo/1.0/human-cdna-demo-1.0.tgz) ([md5](files.http://pacb.com/devnet/primary-analysis/human-cdna-demo/1.0/human-cdna-demo-1.0.tgz.md5) )
+* [human-cdna-demo-1.0.tgz](http://files.pacb.com/datasets/primary-analysis/human-cdna-demo/1.0/human-cdna-demo-1.0.tgz) ([md5](http://files.pacb.com/devnet/primary-analysis/human-cdna-demo/1.0/human-cdna-demo-1.0.tgz.md5) )
