@@ -14,6 +14,9 @@ Documentation: [kineticsTools documentation](https://github.com/PacificBioscienc
 GitHub project: [MotifMaker](https://github.com/PacificBiosciences/MotifMaker)  
 Documentation found on the project home page.
 
+**MotifFinder** is a GUI-based Windows program that will analyze your FASTA file and the `modifications.gff` file output by kineticsTools or SMRT Portal and report motifs discovered.  
+GitHub project: [MotifFinder](https://github.com/PacificBiosciences/MotifFinder) 
+
 **motif-finding** is an R vignette that walks a user through analysis of methylated motifs. It allows more flexible visualization and analysis than with MotifMaker or SMRT Portal for users comfortable with the R environment.  
 GitHub project: [motif-finding](https://github.com/PacificBiosciences/motif-finding)  
 Documentation: [motif-finding documentation (PDF)](https://github.com/PacificBiosciences/motif-finding/blob/master/kinetic-analysis-demo.pdf?raw=true)
