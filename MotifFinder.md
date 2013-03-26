@@ -1,0 +1,1 @@
+MotifFinder is a Windows program with a graphical interface used to analyze standard output files for methyltransferase recognition motifs.
