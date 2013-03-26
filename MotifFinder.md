@@ -1,1 +1,3 @@
-MotifFinder is a Windows program with a graphical interface used to analyze standard output files for methyltransferase recognition motifs.
+MotifFinder is a GUI-based Windows program that will analyze your FASTA file and the `modifications.gff` file output by kineticsTools or SMRT Portal and report motifs discovered. 
+
+MotifFinder [version xyz](http://path-to-file.com/)
