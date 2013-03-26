@@ -2,5 +2,5 @@ MotifFinder is a GUI-based Windows program that will analyze your FASTA file and
 
 MotifFinder [version xyz](http://path-to-file.com/) (5 MB)
 
-** Instructions **
+**Instructions**
 etc.
