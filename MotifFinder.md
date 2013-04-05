@@ -1,5 +1,7 @@
 MotifFinder is a GUI-based Windows program that will analyze your FASTA file and the `modifications.gff` file output by kineticsTools or SMRT Portal and report motifs discovered. 
 
+![Motif Finder Screenshot](https://raw.github.com/PacificBiosciences/DevNet/gh-pages/images/motifFinder.png)
+
 MotifFinder [version 21 ](http://files.pacb.com/software/MotifFinder/MotifFinder-21.zip) (1 MB)
 
 **Instructions**
