@@ -2,13 +2,13 @@ SMRT&reg; View is a whole genome browser that visualizes secondary analysis data
 
 ### v1.4
 #### Downloads
-* [smrtview-1.4-mac.tgz](http://www.pacb.com/devnet/files/software/smrtanalysis/1.4/smrtview/smrtview-1.4-mac.tgz)
-* [smrtview-1.4-windows.zip] (http://www.pacb.com/devnet/files/software/smrtanalysis/1.4/smrtview/smrtview-1.4-windows.zip)
-* [smrtview-1.4-linux.tgz](http://www.pacb.com/devnet/files/software/smrtanalysis/1.4/smrtview/smrtview-1.4-linux.tgz) 
+* [smrtview-1.4-mac.tgz](http://files.pacb.com/software/smrtanalysis/1.4/smrtview/smrtview-1.4-mac.tgz)
+* [smrtview-1.4-windows.zip] (http://files.pacb.com/software/smrtanalysis/1.4/smrtview/smrtview-1.4-windows.zip)
+* [smrtview-1.4-linux.tgz](http://files.pacb.com/software/smrtanalysis/1.4/smrtview/smrtview-1.4-linux.tgz) 
 
 #### Documentation
-* [readme.txt](http://www.pacb.com/devnet/files/software/smrtanalysis/1.4/smrtview/readme.txt)
-* [SMRT View User Guide] (http://www.pacb.com/devnet/files/software/smrtanalysis/1.4/doc/smrtview/Help/SMRT_View.htm)
+* [readme.txt](http://files.pacb.com/software/smrtanalysis/1.4/smrtview/readme.txt)
+* [SMRT View User Guide] (http://files.pacb.com/software/smrtanalysis/1.4/doc/smrtview/Help/SMRT_View.htm)
 
 
 -----------------------------------------------------------------
