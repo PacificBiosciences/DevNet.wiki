@@ -1,3 +1,5 @@
+For officially supported barcoding analysis in SMRT Analysis 1.4, please refer to the instructions found at the [PacificBioSciences barcoding wiki](https://github.com/PacificBiosciences/Bioinformatics-Training/wiki/Barcoding)
+
 GOAL: Provide R+D code for identifying barcodes in PacBio&reg; CCS sequencing reads along with a working example.
 
 This code, along with proper flanking-insert barcoded sample products and PacBio CCS sequencing data, will label each read with the most-likely barcode, give the barcode score, and show where in the read the barcode occurred (so you might trim it out if desired in downstream analysis).
