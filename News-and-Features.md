@@ -1,11 +1,12 @@
 ## De novo assembly is easier than ever in SMRT&reg; Analysis v2.0. 
 April 15, 2013
 
-Announcing [SMRT Analysis v2.0.0](http://pacbiodevnet.com), new features include:
-Push-button microbial assembly with HGAP
-Enhanced base modification analysis with XL-C2 chemistry
-Upload reference sequences in SMRT Portal
-Easier upgrades and installations of SMRT Analysis
+De novo assembly is easier than ever in [SMRT Analysis v2.0.0](http://pacbiodevnet.com). New features include:
+
+* Push-button microbial assembly with HGAP
+* Enhanced base modification analysis with XL-C2 chemistry
+* Upload reference sequences in SMRT Portal
+* Easier upgrades and installations of SMRT Analysis
 
 
 
