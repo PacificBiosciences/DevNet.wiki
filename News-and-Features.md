@@ -1,14 +1,14 @@
-## De novo assembly is easier than ever in SMRT&reg; Analysis v2.0. 
-April 15, 2013
+## Introducing the PacBio RS II and SMRT&reg; Analysis v2.0. 
+April 11, 2013
 
-De novo assembly is easier than ever in [SMRT Analysis v2.0.0](http://pacbiodevnet.com). New features include:
+Introducing the PacBio RS II, which still delivers the longest reads and 99.999% consensus accuracy, plus double the throughput of the original system. SMRT Analysis 2.0 is a pre-requisite for analyzing data from the PacBio RS II and include the following features:
 
-* Push-button microbial assembly with HGAP
-* Enhanced base modification analysis with XL-C2 chemistry
-* Upload reference sequences in SMRT Portal
-* Easier upgrades and installations of SMRT Analysis
-
-
+* Compatibility with increased throughput and larger data files from the PacBio RS II
+* Fully-integrated push-button microbial assembly with HGAP
+* Analyze fractionally modified base positions with chemistry-specific optimization
+* Streamlined reference sequence upload within SMRT Portal
+* Enhanced Quiver consensus in extended di-nucleotide repeats
+* Native browser support in stand-alone SMRT View
 
 ## SMRT&reg; Analysis Gets Smarter with v1.4.0 Update
 January 31, 2013
