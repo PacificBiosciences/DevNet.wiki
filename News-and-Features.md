@@ -1,4 +1,4 @@
-## Introducing the PacBio RS II and SMRT&reg; Analysis v2.0. 
+## Introducing the PacBio RS II and SMRT&reg; Analysis v2.0.0.
 April 11, 2013
 
 Introducing the PacBio RS II, which still delivers the longest reads and 99.999% consensus accuracy, plus double the throughput of the original system. SMRT Analysis 2.0 is a pre-requisite for analyzing data from the PacBio RS II and include the following features:
