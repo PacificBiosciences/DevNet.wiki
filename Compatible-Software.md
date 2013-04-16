@@ -20,7 +20,7 @@ Software categories:
 
 ### <a name="denovo"></a> _De novo_ assembly
 * [HGAP](https://github.com/PacificBiosciences/Bioinformatics-Training/wiki/HGAP): hierarchical genome assembler for PacBio long reads only. Bundled in SMRT Analysis since v1.4
-* [HGAP beta implementation](Hierarchical-Genome-Assembly-Process-(HGAP\)): original version of HGAP, recommended for advanced users only
+* [HBAR-DTK (Hierarchical-Based AssembleR Development ToolKit)](https://github.com/PacificBiosciences/HBAR-DTK): recommended for advanced users only
 * [PBJelly](http://sourceforge.net/projects/pb-jelly/): gap filling for large genomes
 * [pacBioToCA + Celera&reg; Assembler](https://github.com/PacificBiosciences/Bioinformatics-Training/wiki/pacBioToCA): scalable hybrid assembly to combine PacBio long reads with Illumina&reg;, 454, Sanger, Ion Torrent or CCS. Bundled in SMRT Analysis from v1.3.3
 * [MIRA](http://sourceforge.net/apps/mediawiki/mira-assembler/index.php?title=Main_Page): _de novo_ assembler
