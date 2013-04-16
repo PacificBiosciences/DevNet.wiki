@@ -1,0 +1,1 @@
+[page has moved](https://github.com/PacificBiosciences/Bioinformatics-Training/wiki/HGAP)
