@@ -7,7 +7,7 @@ SMRT&reg; View is a whole genome browser that visualizes secondary analysis data
 * [SMRT View 2.0.0 Windows 64-bit] (http://files.pacb.com/software/smrtanalysis/2.0.0/smrtview-2.0.0-win64.zip)
 
 #### Documentation
-* [readme.txt](http://files.pacb.com/software/smrtanalysis/2.0.0/smrtview-2.0.0-readme.txt)
+* [README with license and installation instructions](http://files.pacb.com/software/smrtanalysis/2.0.0/smrtview-2.0.0-readme.txt)
 * [SMRT View User Guide] (http://files.pacb.com/software/smrtanalysis/2.0.0/doc/smrtview/Help/SMRT_View.htm)
 
 -----------------------------------------------------------------
