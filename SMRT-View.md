@@ -10,122 +10,146 @@ SMRT&reg; View is a whole genome browser that visualizes secondary analysis data
 * [readme.txt](http://files.pacb.com/software/smrtanalysis/2.0.0/smrtview-2.0.0-readme.txt)
 * [SMRT View User Guide] (http://files.pacb.com/software/smrtanalysis/2.0.0/doc/smrtview/Help/SMRT_View.htm)
 
-
------------------------------------------------------------------
-Installing SMRT View on Windows
------------------------------------------------------------------
-
-Note: SMRT View *requires* the following:
-* Windows 64-bit operating system. 
-* A minimum of 4 GB of RAM
-* Approximately 350 MB of disk space, which includes around 250 MB for Java 7. 
-
-1) Extract the contents of the compressed distribution archive:
-
-* Unzip smrtview-1.4.0_windows.zip to a directory on your system. 
-
-NOTE: The full path of the destination directory *cannot* contain spaces. 
-Example: "c:\program files\pacbio" will *not* work. 
-
-2) Configure the application: 
-
-* Using Windows Explorer or a command prompt window, navigate to \smrtview-1.4.0\bin.
-* Start "win_configure.bat" and follow the instructions to configure SMRT View. This may take a few minutes. 
-   Rerun this .bat file if you move or rename the install directory, or if you change the computer name. 
- 
-3) Start SMRT View and view data:
-
-* Double-click the SMRT View Desktop 1.4.0 shortcut to start SMRT View.
-* Choose File > Open Data From Server and navigate to the location of your data.
-* Select the metadata.rdf file associated with the SMRT Portal job to visualize.
-* Click OK. SMRT View displays a message with the name of the reference file for this data.
-* Select the reference.info.xml file for the reference to use and click OK. SMRT View displays your data.
- 
-Notes: 
- Starting and stopping the Server: 
- The configuration script creates a startup file, win_smrtview.bat, which by default starts the SMRT View server in a secondary window if it is not already running. 
- The script also shuts down the server when the application closes. 
- Edit the script to change this behavior as needed, and use the commands in the admin directory to control the server.
-
-Browse Data:
- The configuration script defaults the root data path for browsing using File > Open Data From Server to the root of the drive where the software is installed. 
- To change this default, close all instances of SMRT View and edit the SMRTVIEW_HOME variable in the following file: .\redist\tomcat\bin\catalina.bat.
-
-Customization:
- The startup script can also be copied and modified to open specific datasets by using SMRT view command line options to specify jobs, references and tracks.
-
-
 -----------------------------------------------------------------
 Installing SMRT View on Mac OS
 -----------------------------------------------------------------
+Note: SMRT View *requires* the following:
 
-Note: SMRT View Desktop *requires* the following:
-* Mac OS 10.5 or later
-* A minimum of 4 GB of RAM
-* Approximately 350 MB of disk space, which includes around 250 MB for Java 7. 
+* Mac OS 10.5 or later.
+* A minimum of 4 GB of RAM.
+* Approximately 250 MB of disk space, which includes around 150 MB for Java 7. 
+
 
 1) Extract the contents of the compressed distribution archive:
 
-* Unzip smrtview-1.4.0_macos.tgz to the Applications folder on your system. 
-Note: SMRT View will work *only* from the Applications folder.
+   Unzip smrtview-2.0.0_macos.tgz to your Applications folder. 
+   Note: SMRT View will work *only* from the Applications folder.
  
-2) Start SMRT View and view data:
+2) Starting SMRT View and viewing data:
 
-* Double-click the SMRT View application.
-* Choose File > Open Data From Server and navigate to the location of your data.
-* Select the metadata.rdf file associated with the SMRT Portal job to visualize.
-* Click OK. SMRT View displays a message with the name of the reference file for this data.
-* Select the reference.info.xml file for the reference to use and click OK. SMRT View displays your data.
+a) Double-click the SMRT View application.
+b) Choose File > Open Data From Server and navigate to the location of your data.
+c) Select the metadata.rdf file associated with the SMRT Portal job to visualize.
+d) Click OK. SMRT View displays a message with the name of the reference file for this data.
+e) Select the reference.info.xml file for the reference to use and click OK. SMRT View displays your data.
 
 Customization:
 
-Browse Data:
- The configuration script defaults the root data path for browsing using File > Open Data From Server to the root directory.
- You can specify a different default from a different location, close all instances of SMRT View and edit the SMRTVIEW_HOME variable
+When you browse using File > Open Data From Server, the configuration script defaults to the root directory. You can change the default to a different location by following these steps:
 
-SMRT View Desktop startup script file is: /Applications/SMRTView.app/Contents/MacOS/SMRTView. 
+- Close all instances of SMRT View.
+- Use a text editor or Terminal to open the SMRT View Desktop startup script file, located here:
+   /Applications/SMRTView.app/Contents/MacOS/SMRTView.
+- Edit the SMRTVIEW_HOME variable.
 
-The file can be copied and modified and launched directly using Terminal, for example to open multiple instances of SMRT View, 
-open specific datasets,  references and tracks. Note that the script also handles starting and stopping the server. 
- 
- 
+You can also modify the file and launch it directly in Terminal to open multiple instances of SMRT View, open specific data sets, references and tracks.
+Note that the script also handles starting and stopping the server. 
 
 -----------------------------------------------------------------
 Installing SMRT View Desktop on Linux 
 -----------------------------------------------------------------
 
 Note: SMRT View Desktop *requires* the following:
-* **Minimum Linux Version**. 
-* A minimum of 4 GB of RAM
-* Approximately 350 MB of disk space, which includes around 250 MB for Java 7. 
+
+* Minimum Linux Version:
+   Red Hat Linux 6.x and above 
+   Ubuntu Linux 10.04 and above 
+   Suse Linux 11.x and above  
+* A minimum of 4 GB of RAM.
+* Approximately 280 MB of disk space, which includes around 180 MB for Java 7. 
+
+1) Extracting the content of the tarball:
+
+* Copy the smrtview tarball to a directory of your choice. Example: /common/apps/pacbio.
+* Cd to that directory and extract the content of the compressed archive using the following command: 
+   tar -zxpvf smrtview-2.0.0-linux.tgz
+
+  The tarball contains one root directory, smrtview-2.0.0, which contains all applications, libraries and test data.
+
+  The full path to the smrtview-2.0.0 directory, e.g. /common/apps/pacbio/smrtview-2.0.0, is the program variable SEYMOUR_HOME, see below.
+
+2) Updating configuration files:
+
+* Change the current directory to the bin directory. Example: cd /common/apps/pacbio/smrtview-2.0.0/bin. 
+
+* Launch the linux_configure script from within the bin directory by typing: ./linux_configure
+  
+* The script determines the hostname, home directory and http port, and asks for confirmation. If the configuration is correct, press Enter to continue. 
+
+   If the configuration data is *not* correct, edit the script, and change the corresponding environment variables. You can run the script multiple times if the installation configuration changes.
+
+   After the configure script finishes, the system is ready to use.
+
+3) Starting/Stopping the server:
+
+* To start the tomcat web server and SMRT View server, go to /common/apps/pacbio/smrtview-2.0.0/bin and type:
+   ./smrtanalysis start
+
+   The command returns after printing a few messages; the server process is now running in the background. The server continues to run even after you log off the terminal session.
+
+   Check if the web server is running, by opening the manager web console in a web browser: http://hostname:8080/manager/html.
+   The user name/password for the tomcat manager app are: smrtanalysis/smrtanalysis. You should see the smrtanalysis and smrtview apps listed.
+
+   Note: It may take 30-60 seconds for the tomcat apps (including the manager app) to become available after the start command.
+
+* To stop tomcat, go to /common/apps/pacbio/smrtview-2.0.0/bin and type:
+   ./smrtanalysis stop
+
+4) Viewing data in SMRT View
+
+   Local and remote host access: Use your web browser to install a shortcut to SMRT View. Select the "Install SMRT View on your computer" link on this page: http://hostname:8080/smrtview.
+   
+   Local host access: Use the smrtview script to launch smrtview from the command line or terminal. Type: ./smrtview for a list of options
 
 
-1) Extract the content of the tarball 
-- Copy the smrtview tarball to a directory of your choice, let's assume: /common/apps/pacbio
-- Cd to that directory and extract the content of the compressed archive using the following command: 
-      tar -zxpvf smrtview-v1.4.x-your-os.tgz
-- The tarball contains one root directory, smrtview-1.4.x, which contains all applications, libraries and test data
-- The full path to the smrtview-1.4.x directory, e.g. /common/apps/pacbio/smrtview-1.4.x, is the program variable SEYMOUR_HOME, see below 
+-----------------------------------------------------------------
+Installing SMRT View on Windows
+-----------------------------------------------------------------
 
-2) Update configuration files:
-- Change current directory to the bin directory, e.g. cd /common/apps/pacbio/smrtview-1.4.x/bin 
-- Note the two script files: linux_configure and macos_configure
-    Linux installation: launch the linux_configure script from within the bin directory by typing: ./linux_configure
-    Mac OS installation: launch the macos_configure script from within the bin directory by typing: ./macos_configure
-- The script determines the hostname, home directory and http port, and asks for confirmation. If configuration is correct, press Enter to continue. 
-- If configuration data is not correct, edit the script, and change the corresponding environment variables. You can run the script multiple times if installation configuration changes.
-- After the configure script terminates the system is ready to use.
+Note: SMRT View *requires* the following:
 
-3) Start/Stop server
-- To start tomcat web server and SMRT View server go to /common/apps/pacbio/smrtview-1.4.x/bin and type:
-      ./smrtanalysis start
-- The command returns after printing a few messages. The server process is now running in the background. The server continues to run even after you log off the terminal session.
-- Check if the web server is running, by opening the manager web console in a web browser: http://hostname:8080/manager/html
-  The user name/password for tomcat manager app are: smrtanalysis/smrtanalysis. You should see smrtanalysis and smrtview apps listed
-- Note that it may take 30-60 seconds for tomcat apps (including the manager app) to become available after the start command.
-- To stop tomcat go to /common/apps/pacbio/smrtview-1.4.x/bin and type:
-      ./smrtanalysis stop
+* Windows 64-bit operating system. 
+* A minimum of 4 GB of RAM.
+* Approximately 350 MB of disk space, which includes around 250 MB for Java 7.
 
-4) View data in SMRT View
-- Local and remote host access: Use your web browser to install a shortcut to SMRT View. Select the "Install SMRT View on your computer" link on this page: http://hostname:8080/smrtview
-- Local host access: use the smrtview script to launch smrtview from cmd line or terminal. Type: ./smrtview for a list of options
+1) Extract the contents of the compressed distribution archive:
+   Unzip smrtview-2.0.0_windows.zip to a directory on your system. 
+
+NOTE: The full path of the destination directory *cannot* contain spaces. 
+Example: "c:\program files\pacbio" will *not* work. 
+
+2) Configuring the application: 
+
+* Using Windows Explorer or a command prompt window, navigate to the \smrtview-2.0.0\bin directory.
+* Start "win_configure.bat" and follow the instructions to configure SMRT View. This may take a few minutes. 
+   Rerun this .bat file if you move or rename the install directory, or if you change the computer name. 
+ 
+3) Starting SMRT View and viewing data:
+
+* Double-click the SMRT View Desktop 2.0.0 shortcut.
+* Choose File > Open Data From Server and navigate to the location of your data.
+* Select the metadata.rdf file associated with the SMRT Portal job to visualize.
+* Click OK. SMRT View displays a message with the name of the reference file for this data.
+* Select the reference.info.xml file for the reference to use and click OK. SMRT View displays your data.
+ 
+Notes - Starting and stopping the Server: 
+
+The configuration script creates a startup file, win_smrtview.bat, which by default starts the SMRT View server in a secondary window if it is not already running. 
+The script also shuts down the server when the application closes. 
+Edit the script to change this behavior as needed, and use the commands in the admin directory to control the server.
+
+Browsing Data:
+
+When you browse using File > Open Data From Server, the configuration script defaults to the root of the drive where the software is installed. 
+You can change this default to a different location:
+
+* Close all instances of SMRT View.
+* Open the following file: .\redist\tomcat\bin\catalina.bat.
+* Edit the SMRTVIEW_HOME variable.
+
+Customization:
+
+You can also modify the file to open specific data sets by using SMRT view command line options to specify jobs, references and tracks.
+
+By following the instructions above, you can also install SMRT View on a USB memory stick. 
+
