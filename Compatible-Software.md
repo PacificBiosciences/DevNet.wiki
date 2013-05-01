@@ -10,7 +10,7 @@ Software categories:
 * [Barcoding](#barcoding)
 * [Consensus and variant calling](#variants)
 * [Epigenetic base modifications and methylation](#basemods)
-* [Genome browsers](#browsers)
+* [Genome Browsers](#browsers)
 * [Frameworks and APIs](#frameworks)
 
 ### <a name="qc"></a> Run QC
@@ -52,9 +52,9 @@ Software categories:
 * [motif-finding](https://github.com/PacificBiosciences/motif-finding): R code for motif analysis
 * [kineticsTools](https://github.com/PacificBiosciences/kineticsTools): Python code for kinetic analysis
 
-### <a name="browsers"></a> Genome browsers
+### <a name="browsers"></a> Genome Browsers
+* [SMRT View](SMRT-View): PacBio's Genome Browser for SMRT Sequencing data. Explore and interact with Resequencing, _De novo_, Base Modification and Identification, Motif Analysis, cDNA, Single Molecule and Barcoding experiment resuls.
 * [IGV](http://www.broadinstitute.org/igv/): Integrative Genome Viewer from the Broad Institute
-* [SMRT View](SMRT-View): PacBio's genome browser for SMRT Sequencing data
 * [Tablet](http://bioinf.scri.ac.uk/tablet/): Next Generation Sequence Assembly Visualization
 
 ### <a name="frameworks"></a> Frameworks and APIs
