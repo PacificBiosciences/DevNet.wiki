@@ -53,7 +53,7 @@ Software categories:
 * [kineticsTools](https://github.com/PacificBiosciences/kineticsTools): Python code for kinetic analysis
 
 ### <a name="browsers"></a> Genome Browsers
-* [SMRT View](SMRT-View): PacBio's Genome Browser for SMRT Sequencing data. Explore and interact with Resequencing, _De novo_, Base Modification and Identification, Motif Analysis, cDNA, Single Molecule and Barcoding experiment resuls.
+* [SMRT View](SMRT-View): PacBio's Genome Browser for SMRT Sequencing data. Explore and interact with Resequencing, _De novo_, Base Modification and Identification, Motif Analysis, cDNA, Single Molecule and Barcoding experiment results
 * [IGV](http://www.broadinstitute.org/igv/): Integrative Genome Viewer from the Broad Institute
 * [Tablet](http://bioinf.scri.ac.uk/tablet/): Next Generation Sequence Assembly Visualization
 
