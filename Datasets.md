@@ -8,8 +8,7 @@ Here are some sample datasets so that you can explore PacBio&reg; sequence data 
 * [Human cDNA demo data](Human cDNA Demo Data)
 * [_E. coli_ K12 MG1655 Hybrid Assembly](E coli K12 MG1655 Hybrid Assembly) with Celera Assembler pacBioToCA
 * [_E. coli K12_ MG1655 Resequencing](E coli K12 MG1655 Resequencing)
-
-* [Plasmodium 3D7 Assembly Code and Example] (http://figshare.com/articles/Plasmodium_3D7_Genome_Assembly_With_PacBio_Data_and_CLEAR_/712587)
+* [Plasmodium 3D7 Assembly Data, Code and Example] (http://figshare.com/articles/Plasmodium_3D7_Genome_Assembly_With_PacBio_Data_and_CLEAR_/712587)
 
 
 ## Data supporting publications:  
