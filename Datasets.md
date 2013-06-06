@@ -9,6 +9,9 @@ Here are some sample datasets so that you can explore PacBio&reg; sequence data 
 * [_E. coli_ K12 MG1655 Hybrid Assembly](E coli K12 MG1655 Hybrid Assembly) with Celera Assembler pacBioToCA
 * [_E. coli K12_ MG1655 Resequencing](E coli K12 MG1655 Resequencing)
 
+* [Plasmodium 3D7 Assembly Code and Example] (http://figshare.com/articles/Plasmodium_3D7_Genome_Assembly_With_PacBio_Data_and_CLEAR_/712587)
+
+
 ## Data supporting publications:  
 
 * [FLT3 Internal Tandem Duplication (ITD)](FLT3 Internal Tandem Duplication)
