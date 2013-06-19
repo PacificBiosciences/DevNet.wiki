@@ -96,7 +96,7 @@ You can also modify the file and launch it directly in Terminal to open multiple
 
    * **Local and remote host access**: Use your web browser to install a shortcut to SMRT View. Select the "Install SMRT View on your computer" link on this page:`` http://hostname:8080/smrtview``.
    
-  *  **Local host access**: Use the smrtview script to launch smrtview from the command line or terminal. Type ``./smrtview`` for a list of options.
+   *  **Local host access**: Use the smrtview script to launch smrtview from the command line or terminal. Type ``./smrtview`` for a list of options.
 
 -----------------------------------------------------------------
 
