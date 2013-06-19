@@ -10,7 +10,7 @@ SMRT&reg; View allows you to explore and interact with all types of analysis res
 
 #### Documentation
 * [README with license and installation instructions](http://files.pacb.com/software/smrtanalysis/2.0.0/smrtview-2.0.0-readme.txt)
-* [SMRT View User Guide] (http://files.pacb.com/software/smrtanalysis/2.0.0/doc/smrtview/Help/SMRT_View.htm)
+* [SMRT View Help v2.0](https://s3.amazonaws.com/files.pacb.com/software/smrtanalysis/2.0.0/doc/smrtview/help/SMRT_View.htm) 
 
 -----------------------------------------------------------------
 
