@@ -77,9 +77,7 @@ You can also modify the file and launch it directly in Terminal to open multiple
 
       Change the current directory to the bin directory. Example: ``cd /common/apps/pacbio/smrtview-2.0.0/bin``. 
 
-      Launch the linux_configure script from within the bin directory by typing ``./linux_configure``.
-  
-      The script determines the hostname, home directory and http port, and asks for confirmation. If the configuration is correct, press Enter to continue. 
+      Launch the ``linux_configure`` script from within the bin directory by typing ``./linux_configure``. The script determines the hostname, home directory and http port, and asks for confirmation. If the configuration is correct, press ``Enter`` to continue. 
 
       If the configuration data is **not** correct, edit the script, and change the corresponding environment variables. You can run the script multiple times if the installation configuration changes.
 
