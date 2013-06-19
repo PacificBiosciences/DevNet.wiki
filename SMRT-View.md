@@ -46,15 +46,15 @@ When you browse using **File > Open Data From Server**, the configuration script
  * Close all instances of SMRT View.
  * Use a text editor or Terminal to open the SMRT View Desktop startup script file, located here:
    ``/Applications/SMRTView.app/Contents/MacOS/SMRTView``.
+
   * Edit the SMRTVIEW_HOME variable.
 
 You can also modify the file and launch it directly in Terminal to open multiple instances of SMRT View, open specific data sets, references and tracks. Note that the script also handles starting and stopping the server. 
 
------------------------------------------------------------------
-Installing SMRT View Desktop on Linux 
------------------------------------------------------------------
 
-Note: SMRT View Desktop *requires* the following:
+###Installing SMRT View Desktop on Linux ###
+
+**Note**: SMRT View **requires** the following:
 
 * Minimum Linux Version:
    Red Hat Linux 6.x and above 
@@ -63,29 +63,29 @@ Note: SMRT View Desktop *requires* the following:
 * A minimum of 4 GB of RAM.
 * Approximately 280 MB of disk space, which includes around 180 MB for Java 7. 
 
-1) Extracting the content of the tarball:
+ 1.  Extracting the content of the tarball:
 
-* Copy the smrtview tarball to a directory of your choice. Example: /common/apps/pacbio.
-* Cd to that directory and extract the content of the compressed archive using the following command: 
-   tar -zxpvf smrtview-2.0.0-linux.tgz
+    * Copy the smrtview tarball to a directory of your choice. Example: ``/common/apps/pacbio``.
+    * CD to that directory and extract the content of the compressed archive using the following command: 
+      ``tar -zxpvf smrtview-2.0.0-linux.tgz``.
 
-  The tarball contains one root directory, smrtview-2.0.0, which contains all applications, libraries and test data.
+  The tarball contains one root directory, ``smrtview-2.0.0``, which contains all applications, libraries and test data.
 
-  The full path to the smrtview-2.0.0 directory, e.g. /common/apps/pacbio/smrtview-2.0.0, is the program variable SEYMOUR_HOME, see below.
+  The full path to the ``smrtview-2.0.0`` directory, e.g. ``/common/apps/pacbio/smrtview-2.0.0``, is the program variable ``SEYMOUR_HOME``, see below.
 
-2) Updating configuration files:
+  2.  Updating configuration files:
 
-* Change the current directory to the bin directory. Example: cd /common/apps/pacbio/smrtview-2.0.0/bin. 
+      * Change the current directory to the bin directory. Example: ``cd /common/apps/pacbio/smrtview-2.0.0/bin``. 
 
-* Launch the linux_configure script from within the bin directory by typing: ./linux_configure
+      * Launch the linux_configure script from within the bin directory by typing ``./linux_configure``.
   
-* The script determines the hostname, home directory and http port, and asks for confirmation. If the configuration is correct, press Enter to continue. 
+      * The script determines the hostname, home directory and http port, and asks for confirmation. If the configuration is correct, press Enter to continue. 
 
-   If the configuration data is *not* correct, edit the script, and change the corresponding environment variables. You can run the script multiple times if the installation configuration changes.
+      If the configuration data is **not** correct, edit the script, and change the corresponding environment variables. You can run the script multiple times if the installation configuration changes.
 
    After the configure script finishes, the system is ready to use.
 
-3) Starting/Stopping the server:
+  3.  Starting/Stopping the server:
 
 * To start the tomcat web server and SMRT View server, go to /common/apps/pacbio/smrtview-2.0.0/bin and type:
    ./smrtanalysis start
