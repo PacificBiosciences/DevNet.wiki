@@ -63,17 +63,17 @@ You can also modify the file and launch it directly in Terminal to open multiple
 * A minimum of 4 GB of RAM.
 * Approximately 280 MB of disk space, which includes around 180 MB for Java 7. 
 
- 1.  Extracting the content of the tarball:
+1.  Extracting the content of the tarball:
 
     * Copy the smrtview tarball to a directory of your choice. Example: ``/common/apps/pacbio``.
-    * CD to that directory and extract the content of the compressed archive using the following command: 
-      ``tar -zxpvf smrtview-2.0.0-linux.tgz``.
+
+    * CD to that directory and extract the content of the compressed archive using the following command: ``tar -zxpvf smrtview-2.0.0-linux.tgz``.
 
   The tarball contains one root directory, ``smrtview-2.0.0``, which contains all applications, libraries and test data.
 
   The full path to the ``smrtview-2.0.0`` directory, e.g. ``/common/apps/pacbio/smrtview-2.0.0``, is the program variable ``SEYMOUR_HOME``, see below.
 
-  2.  Updating configuration files:
+2.  Updating configuration files:
 
       * Change the current directory to the bin directory. Example: ``cd /common/apps/pacbio/smrtview-2.0.0/bin``. 
 
@@ -85,22 +85,21 @@ You can also modify the file and launch it directly in Terminal to open multiple
 
    After the configure script finishes, the system is ready to use.
 
-  3.  Starting/Stopping the server:
+3.  Starting/Stopping the server:
 
-* To start the tomcat web server and SMRT View server, go to /common/apps/pacbio/smrtview-2.0.0/bin and type:
-   ./smrtanalysis start
+    * To start the tomcat web server and SMRT View server, go to ``/common/apps/pacbio/smrtview-2.0.0/bin`` and type ``./smrtanalysis start``.
 
    The command returns after printing a few messages; the server process is now running in the background. The server continues to run even after you log off the terminal session.
 
-   Check if the web server is running, by opening the manager web console in a web browser: http://hostname:8080/manager/html.
-   The user name/password for the tomcat manager app are: smrtanalysis/smrtanalysis. You should see the smrtanalysis and smrtview apps listed.
+   Check if the web server is running, by opening the manager web console in a web browser: ``http://hostname:8080/manager/html``.
 
-   Note: It may take 30-60 seconds for the tomcat apps (including the manager app) to become available after the start command.
+   The user name/password for the tomcat manager app are:`` smrtanalysis/smrtanalysis``. You should see the smrtanalysis and smrtview apps listed.
 
-* To stop tomcat, go to /common/apps/pacbio/smrtview-2.0.0/bin and type:
-   ./smrtanalysis stop
+   **Note**: It may take 30-60 seconds for the tomcat apps (including the manager app) to become available after the start command.
 
-4) Viewing data in SMRT View
+* To stop tomcat, go to ``/common/apps/pacbio/smrtview-2.0.0/bin`` and type ``./smrtanalysis stop``.
+
+4. Viewing data in SMRT View
 
    Local and remote host access: Use your web browser to install a shortcut to SMRT View. Select the "Install SMRT View on your computer" link on this page: http://hostname:8080/smrtview.
    
