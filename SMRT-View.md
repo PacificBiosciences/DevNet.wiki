@@ -13,7 +13,7 @@ SMRT&reg; View allows you to explore and interact with all types of analysis res
 * [SMRT View User Guide] (http://files.pacb.com/software/smrtanalysis/2.0.0/doc/smrtview/Help/SMRT_View.htm)
 
 
-## Installing SMRT View on Mac OS ##
+### Installing SMRT View on Mac OS ###
 
 **Note**: SMRT View **requires** the following:
 
@@ -30,9 +30,13 @@ SMRT&reg; View allows you to explore and interact with all types of analysis res
 2. Starting SMRT View and viewing data:
 
 a) Double-click the SMRT View application.
+
 b) Choose **File > Open Data From Server** and navigate to the location of your data.
+
 c) Select the ``metadata.rdf`` file associated with the SMRT Portal job to visualize.
+
 d) Click **OK**. SMRT View displays a message with the name of the reference file for this data.
+
 e) Select the ``reference.info.xml`` file for the reference to use and click **OK**. SMRT View displays your data.
 
 Customization:
