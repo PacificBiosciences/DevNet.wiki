@@ -43,14 +43,12 @@ SMRT&reg; View allows you to explore and interact with all types of analysis res
 
 When you browse using **File > Open Data From Server**, the configuration script defaults to the **root** directory. You can change the default to a different location by following these steps:
 
-    a) Close all instances of SMRT View.
+a) Close all instances of SMRT View.
 
-
-    b) Use a text editor or Terminal to open the SMRT View Desktop startup script file, located here:
+b) Use a text editor or Terminal to open the SMRT View Desktop startup script file, located here:
    ``/Applications/SMRTView.app/Contents/MacOS/SMRTView``.
 
-
-    c) Edit the ``SMRTVIEW_HOME`` variable.
+c) Edit the ``SMRTVIEW_HOME`` variable.
 
 You can also modify the file and launch it directly in Terminal to open multiple instances of SMRT View, open specific data sets, references and tracks. Note that the script also handles starting and stopping the server. 
 
