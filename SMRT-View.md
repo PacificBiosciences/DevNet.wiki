@@ -11,6 +11,7 @@ SMRT&reg; View allows you to explore and interact with all types of analysis res
 #### Documentation
 * [README with license and installation instructions](http://files.pacb.com/software/smrtanalysis/2.0.0/smrtview-2.0.0-readme.txt)
 * [SMRT View User Guide] (http://files.pacb.com/software/smrtanalysis/2.0.0/doc/smrtview/Help/SMRT_View.htm)
+
 -----------------------------------------------------------------
 
 ### Installing SMRT View on Mac OS ###
@@ -50,6 +51,7 @@ When you browse using **File > Open Data From Server**, the configuration script
  * Edit the SMRTVIEW_HOME variable.
 
 You can also modify the file and launch it directly in Terminal to open multiple instances of SMRT View, open specific data sets, references and tracks. Note that the script also handles starting and stopping the server. 
+
 -----------------------------------------------------------------
 
 ###Installing SMRT View Desktop on Linux ###
@@ -104,6 +106,7 @@ You can also modify the file and launch it directly in Terminal to open multiple
    **Local and remote host access**: Use your web browser to install a shortcut to SMRT View. Select the "Install SMRT View on your computer" link on this page:`` http://hostname:8080/smrtview``.
    
    **Local host access**: Use the smrtview script to launch smrtview from the command line or terminal. Type ``./smrtview`` for a list of options.
+
 -----------------------------------------------------------------
 
 ###Installing SMRT View on Windows###
