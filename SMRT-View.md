@@ -45,8 +45,10 @@ When you browse using **File > Open Data From Server**, the configuration script
 
     a) Close all instances of SMRT View.
 
+
     b) Use a text editor or Terminal to open the SMRT View Desktop startup script file, located here:
    ``/Applications/SMRTView.app/Contents/MacOS/SMRTView``.
+
 
     c) Edit the ``SMRTVIEW_HOME`` variable.
 
