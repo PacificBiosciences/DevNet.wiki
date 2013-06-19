@@ -139,11 +139,12 @@ The configuration script creates a startup file, ``win_smrtview.bat``, which by 
 
 When you browse using **File > Open Data From Server**, the configuration script defaults to the **root** of the drive where the software is installed. You can change this default to a different location:
 
-    a) Close all instances of SMRT View.
+a) Close all instances of SMRT View.
 
-    b) Open the following file: ``.\redist\tomcat\bin\catalina.bat``.
+b) Open the following file: ``.\redist\tomcat\bin\catalina.bat``.
 
-    c) Edit the ``SMRTVIEW_HOME`` variable.
+c) Edit the ``SMRTVIEW_HOME`` variable.
+
 
 ###Customization###
 
