@@ -29,27 +29,26 @@ SMRT&reg; View allows you to explore and interact with all types of analysis res
  
 2. Starting SMRT View and viewing data:
 
-a) Double-click the SMRT View application.
+    a) Double-click the SMRT View application.
 
-b) Choose **File > Open Data From Server** and navigate to the location of your data.
+    b) Choose **File > Open Data From Server** and navigate to the location of your data.
 
-c) Select the ``metadata.rdf`` file associated with the SMRT Portal job to visualize.
+    c) Select the ``metadata.rdf`` file associated with the SMRT Portal job to visualize.
 
-d) Click **OK**. SMRT View displays a message with the name of the reference file for this data.
+    d) Click **OK**. SMRT View displays a message with the name of the reference file for this data.
 
-e) Select the ``reference.info.xml`` file for the reference to use and click **OK**. SMRT View displays your data.
+    e) Select the ``reference.info.xml`` file for the reference to use and click **OK**. SMRT View displays your data.
 
-Customization:
+####Customization:####
 
-When you browse using File > Open Data From Server, the configuration script defaults to the root directory. You can change the default to a different location by following these steps:
+When you browse using **File > Open Data From Server**, the configuration script defaults to the root directory. You can change the default to a different location by following these steps:
 
-- Close all instances of SMRT View.
-- Use a text editor or Terminal to open the SMRT View Desktop startup script file, located here:
-   /Applications/SMRTView.app/Contents/MacOS/SMRTView.
-- Edit the SMRTVIEW_HOME variable.
+ * Close all instances of SMRT View.
+ * Use a text editor or Terminal to open the SMRT View Desktop startup script file, located here:
+   ``/Applications/SMRTView.app/Contents/MacOS/SMRTView``.
+  * Edit the SMRTVIEW_HOME variable.
 
-You can also modify the file and launch it directly in Terminal to open multiple instances of SMRT View, open specific data sets, references and tracks.
-Note that the script also handles starting and stopping the server. 
+You can also modify the file and launch it directly in Terminal to open multiple instances of SMRT View, open specific data sets, references and tracks. Note that the script also handles starting and stopping the server. 
 
 -----------------------------------------------------------------
 Installing SMRT View Desktop on Linux 
