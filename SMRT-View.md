@@ -25,8 +25,7 @@ SMRT&reg; View allows you to explore and interact with all types of analysis res
 
 1. Extract the contents of the compressed distribution archive:
 
-   Unzip ``smrtview-2.0.0_macos.tgz`` to your Applications folder. 
-   **Note**: SMRT View will work **only** from the Applications folder.
+   Unzip ``smrtview-2.0.0_macos.tgz`` to your Applications folder.  **Note**: SMRT View will work **only** from the Applications folder.
  
 2. Starting SMRT View and viewing data:
 
@@ -40,15 +39,16 @@ SMRT&reg; View allows you to explore and interact with all types of analysis res
 
     e) Select the ``reference.info.xml`` file for the reference to use and click **OK**. SMRT View displays your data.
 
-####Customization:####
+####Customization####
 
-When you browse using **File > Open Data From Server**, the configuration script defaults to the root directory. You can change the default to a different location by following these steps:
+When you browse using **File > Open Data From Server**, the configuration script defaults to the **root** directory. You can change the default to a different location by following these steps:
 
- * Close all instances of SMRT View.
- * Use a text editor or Terminal to open the SMRT View Desktop startup script file, located here:
+    a) Close all instances of SMRT View.
+
+    b) Use a text editor or Terminal to open the SMRT View Desktop startup script file, located here:
    ``/Applications/SMRTView.app/Contents/MacOS/SMRTView``.
 
- * Edit the SMRTVIEW_HOME variable.
+    c) Edit the ``SMRTVIEW_HOME`` variable.
 
 You can also modify the file and launch it directly in Terminal to open multiple instances of SMRT View, open specific data sets, references and tracks. Note that the script also handles starting and stopping the server. 
 
@@ -58,32 +58,21 @@ You can also modify the file and launch it directly in Terminal to open multiple
 
 **Note**: SMRT View **requires** the following:
 
-* Minimum Linux Versions:
-
-   Red Hat Linux 6.x and above 
-
-   Ubuntu Linux 10.04 and above 
-
-   Suse Linux 11.x and above  
-
+* Minimum Linux Versions: Red Hat Linux 6.x and above; Ubuntu Linux 10.04 and above; Suse Linux 11.x and above.
 * A minimum of 4 GB of RAM.
 * Approximately 280 MB of disk space, which includes around 180 MB for Java 7. 
 
-1. Extracting the content of the tarball:
+1. Extract the contents of the tarball:
 
-    Copy the smrtview tarball to a directory of your choice. Example: ``/common/apps/pacbio``.
+    a) Copy the smrtview tarball to a directory of your choice. Example: ``/common/apps/pacbio``.
 
-    CD to that directory and extract the content of the compressed archive using the following command: ``tar -zxpvf smrtview-2.0.0-linux.tgz``.
+    b) CD to that directory and extract the content of the compressed archive using the following command: ``tar -zxpvf smrtview-2.0.0-linux.tgz``. The tarball contains one root directory, ``smrtview-2.0.0``, which contains all applications, libraries and test data. The full path to the ``smrtview-2.0.0`` directory, e.g. ``/common/apps/pacbio/smrtview-2.0.0``, is the program variable ``SEYMOUR_HOME`` (see below).
 
-    The tarball contains one root directory, ``smrtview-2.0.0``, which contains all applications, libraries and test data.
+2. Update the configuration files:
 
-   The full path to the ``smrtview-2.0.0`` directory, e.g. ``/common/apps/pacbio/smrtview-2.0.0``, is the program variable ``SEYMOUR_HOME``, see below.
+    a) Change the current directory to the ``bin`` directory. Example: ``cd /common/apps/pacbio/smrtview-2.0.0/bin``. 
 
-2. Updating configuration files:
-
-      Change the current directory to the bin directory. Example: ``cd /common/apps/pacbio/smrtview-2.0.0/bin``. 
-
-      Launch the ``linux_configure`` script from within the bin directory by typing ``./linux_configure``. The script determines the hostname, home directory and http port, and asks for confirmation. If the configuration is correct, press ``Enter`` to continue. 
+    b) Launch the ``linux_configure`` script from within the bin directory by typing ``./linux_configure``. The script determines the hostname, home directory and http port, and asks for confirmation. If the configuration is **correct**, press ``Enter`` to continue. 
 
       If the configuration data is **not** correct, edit the script, and change the corresponding environment variables. You can run the script multiple times if the installation configuration changes.
 
@@ -91,9 +80,9 @@ You can also modify the file and launch it directly in Terminal to open multiple
 
 3. Starting/Stopping the server:
 
-     To **start** the tomcat web server and SMRT View server: Go to ``/common/apps/pacbio/smrtview-2.0.0/bin`` and type ``./smrtanalysis start``. The command returns after printing a few messages; the server process is now running in the background. The server continues to run even after you log off the terminal session.
+    a) To **start** the tomcat web server and SMRT View server: Go to ``/common/apps/pacbio/smrtview-2.0.0/bin`` and type ``./smrtanalysis start``. The command returns after printing a few messages; the server process is now running in the background. The server continues to run even after you log off the terminal session.
 
-    To check if the web server is running by opening the manager web console in a web browser: Type ``http://hostname:8080/manager/html``.
+    b) To check if the web server is running by opening the manager web console in a web browser: Type ``http://hostname:8080/manager/html``.
 
     The user name/password for the tomcat manager app are:`` smrtanalysis/smrtanalysis``. You should see the smrtanalysis and smrtview apps listed.
 
@@ -103,9 +92,9 @@ You can also modify the file and launch it directly in Terminal to open multiple
 
 4. Viewing data in SMRT View
 
-   **Local and remote host access**: Use your web browser to install a shortcut to SMRT View. Select the "Install SMRT View on your computer" link on this page:`` http://hostname:8080/smrtview``.
+   * **Local and remote host access**: Use your web browser to install a shortcut to SMRT View. Select the "Install SMRT View on your computer" link on this page:`` http://hostname:8080/smrtview``.
    
-   **Local host access**: Use the smrtview script to launch smrtview from the command line or terminal. Type ``./smrtview`` for a list of options.
+  *  **Local host access**: Use the smrtview script to launch smrtview from the command line or terminal. Type ``./smrtview`` for a list of options.
 
 -----------------------------------------------------------------
 
@@ -122,40 +111,40 @@ You can also modify the file and launch it directly in Terminal to open multiple
 
    **Note**: The full path of the destination directory **cannot** contain spaces. Example: ``c:\program files\pacbio`` will **not** work. 
 
-2. Configuring the application: 
+2. Configure the application: 
 
-   Using Windows Explorer or a command prompt window, navigate to the ``\smrtview-2.0.0\bin directory``.
+    a) Using Windows Explorer or a command prompt window, navigate to the ``\smrtview-2.0.0\bin directory``.
 
-   Start ``win_configure.bat`` and follow the instructions to configure SMRT View. This may take a few minutes. Rerun this .bat file if you move or rename the install directory, or if you change the computer name. 
+    b) Start ``win_configure.bat`` and follow the instructions to configure SMRT View. This may take a few minutes. Rerun this .bat file if you move or rename the install directory, or if you change the computer name. 
  
 3. Starting SMRT View and viewing data:
 
-   * Double-click the SMRT View Desktop 2.0.0 shortcut.
+    a) Double-click the SMRT View Desktop 2.0.0 shortcut.
 
-   * Choose ``File > Open Data From Server`` and navigate to the location of your data.
+    b) Choose ``File > Open Data From Server`` and navigate to the location of your data.
 
-   * Select the ``metadata.rdf`` file associated with the SMRT Portal job to visualize.
+    c) Select the ``metadata.rdf`` file associated with the SMRT Portal job to visualize.
 
-   * Click **OK**. SMRT View displays a message with the name of the reference file for this data.
+    d) Click **OK**. SMRT View displays a message with the name of the reference file for this data.
 
-   * Select the ``reference.info.xml`` file for the reference to use and click ``OK``. SMRT View displays your data.
+    e) Select the ``reference.info.xml`` file for the reference to use and click ``OK``. SMRT View displays your data.
  
-####Notes - Starting and stopping the Server####
+####Starting and stopping the Server####
 
 The configuration script creates a startup file, ``win_smrtview.bat``, which by default starts the SMRT View server in a secondary window if it is not already running. The script also shuts down the server when the application closes. Edit the script to change this behavior as needed, and use the commands in the admin directory to control the server.
 
 ####Browsing Data####
 
-When you browse using **File > Open Data From Server**, the configuration script defaults to the root of the drive where the software is installed. You can change this default to a different location:
+When you browse using **File > Open Data From Server**, the configuration script defaults to the **root** of the drive where the software is installed. You can change this default to a different location:
 
-   * Close all instances of SMRT View.
+    a) Close all instances of SMRT View.
 
-   * Open the following file: ``.\redist\tomcat\bin\catalina.bat``.
+    b) Open the following file: ``.\redist\tomcat\bin\catalina.bat``.
 
-   * Edit the ``SMRTVIEW_HOME`` variable.
+    c) Edit the ``SMRTVIEW_HOME`` variable.
 
 ###Customization###
 
-You can also modify the file to open specific data sets by using SMRT view command line options to specify jobs, references and tracks.
+  * You can also modify the file to open specific data sets by using SMRT view command line options to specify jobs, references and tracks.
 
-By following the instructions above, you can also install SMRT View on a USB memory stick. 
+  * By following the instructions above, you can also install SMRT View on a USB memory stick. 
