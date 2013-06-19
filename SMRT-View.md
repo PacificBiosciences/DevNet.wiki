@@ -148,5 +148,4 @@ c) Edit the ``SMRTVIEW_HOME`` variable.
 ####Customization####
 
   * You can also modify the file to open specific data sets by using SMRT view command line options to specify jobs, references and tracks.
-
   * By following the instructions above, you can also install SMRT View on a USB memory stick. 
