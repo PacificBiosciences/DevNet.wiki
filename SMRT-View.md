@@ -12,7 +12,7 @@ SMRT&reg; View allows you to explore and interact with all types of analysis res
 * [README with license and installation instructions](http://files.pacb.com/software/smrtanalysis/2.0.0/smrtview-2.0.0-readme.txt)
 * [SMRT View User Guide] (http://files.pacb.com/software/smrtanalysis/2.0.0/doc/smrtview/Help/SMRT_View.htm)
 
-
+-----------------------------------------------------------------
 ### Installing SMRT View on Mac OS ###
 
 **Note**: SMRT View **requires** the following:
@@ -47,7 +47,7 @@ When you browse using **File > Open Data From Server**, the configuration script
  * Use a text editor or Terminal to open the SMRT View Desktop startup script file, located here:
    ``/Applications/SMRTView.app/Contents/MacOS/SMRTView``.
 
-  * Edit the SMRTVIEW_HOME variable.
+ * Edit the SMRTVIEW_HOME variable.
 
 You can also modify the file and launch it directly in Terminal to open multiple instances of SMRT View, open specific data sets, references and tracks. Note that the script also handles starting and stopping the server. 
 
@@ -56,10 +56,14 @@ You can also modify the file and launch it directly in Terminal to open multiple
 
 **Note**: SMRT View **requires** the following:
 
-* Minimum Linux Version:
+* Minimum Linux Versions:
+
    Red Hat Linux 6.x and above 
+
    Ubuntu Linux 10.04 and above 
+
    Suse Linux 11.x and above  
+
 * A minimum of 4 GB of RAM.
 * Approximately 280 MB of disk space, which includes around 180 MB for Java 7. 
 
@@ -85,17 +89,15 @@ You can also modify the file and launch it directly in Terminal to open multiple
 
 3. Starting/Stopping the server:
 
-     To start the tomcat web server and SMRT View server, go to ``/common/apps/pacbio/smrtview-2.0.0/bin`` and type ``./smrtanalysis start``.
+     To **start** the tomcat web server and SMRT View server: Go to ``/common/apps/pacbio/smrtview-2.0.0/bin`` and type ``./smrtanalysis start``. The command returns after printing a few messages; the server process is now running in the background. The server continues to run even after you log off the terminal session.
 
-    The command returns after printing a few messages; the server process is now running in the background. The server continues to run even after you log off the terminal session.
-
-    Check if the web server is running by opening the manager web console in a web browser: ``http://hostname:8080/manager/html``.
+    To check if the web server is running by opening the manager web console in a web browser: Type ``http://hostname:8080/manager/html``.
 
     The user name/password for the tomcat manager app are:`` smrtanalysis/smrtanalysis``. You should see the smrtanalysis and smrtview apps listed.
 
    **Note**: It may take 30-60 seconds for the tomcat apps (including the manager app) to become available after the start command.
 
-    To stop tomcat, go to ``/common/apps/pacbio/smrtview-2.0.0/bin`` and type ``./smrtanalysis stop``.
+    To ``stop`` tomcat: Go to ``/common/apps/pacbio/smrtview-2.0.0/bin`` and type ``./smrtanalysis stop``.
 
 4. Viewing data in SMRT View
 
@@ -103,53 +105,54 @@ You can also modify the file and launch it directly in Terminal to open multiple
    
    **Local host access**: Use the smrtview script to launch smrtview from the command line or terminal. Type ``./smrtview`` for a list of options.
 
-
 -----------------------------------------------------------------
 Installing SMRT View on Windows
 -----------------------------------------------------------------
 
-Note: SMRT View *requires* the following:
+**Note**: SMRT View **requires** the following:
 
 * Windows 64-bit operating system. 
 * A minimum of 4 GB of RAM.
 * Approximately 350 MB of disk space, which includes around 250 MB for Java 7.
 
-1) Extract the contents of the compressed distribution archive:
-   Unzip smrtview-2.0.0_windows.zip to a directory on your system. 
+1. Extract the contents of the compressed distribution archive:
+   Unzip ``smrtview-2.0.0_windows.zip`` to a directory on your system. 
 
-NOTE: The full path of the destination directory *cannot* contain spaces. 
-Example: "c:\program files\pacbio" will *not* work. 
+   **Note**: The full path of the destination directory **cannot** contain spaces. Example: ``c:\program files\pacbio`` will **not** work. 
 
-2) Configuring the application: 
+2. Configuring the application: 
 
-* Using Windows Explorer or a command prompt window, navigate to the \smrtview-2.0.0\bin directory.
-* Start "win_configure.bat" and follow the instructions to configure SMRT View. This may take a few minutes. 
-   Rerun this .bat file if you move or rename the install directory, or if you change the computer name. 
+   Using Windows Explorer or a command prompt window, navigate to the ``\smrtview-2.0.0\bin directory``.
+
+   Start ``win_configure.bat`` and follow the instructions to configure SMRT View. This may take a few minutes. Rerun this .bat file if you move or rename the install directory, or if you change the computer name. 
  
-3) Starting SMRT View and viewing data:
+3. Starting SMRT View and viewing data:
 
-* Double-click the SMRT View Desktop 2.0.0 shortcut.
-* Choose File > Open Data From Server and navigate to the location of your data.
-* Select the metadata.rdf file associated with the SMRT Portal job to visualize.
-* Click OK. SMRT View displays a message with the name of the reference file for this data.
-* Select the reference.info.xml file for the reference to use and click OK. SMRT View displays your data.
+   * Double-click the SMRT View Desktop 2.0.0 shortcut.
+
+   * Choose ``File > Open Data From Server`` and navigate to the location of your data.
+
+   * Select the ``metadata.rdf`` file associated with the SMRT Portal job to visualize.
+
+   * Click **OK**. SMRT View displays a message with the name of the reference file for this data.
+
+   * Select the ``reference.info.xml`` file for the reference to use and click ``OK``. SMRT View displays your data.
  
-Notes - Starting and stopping the Server: 
+####Notes - Starting and stopping the Server####
 
-The configuration script creates a startup file, win_smrtview.bat, which by default starts the SMRT View server in a secondary window if it is not already running. 
-The script also shuts down the server when the application closes. 
-Edit the script to change this behavior as needed, and use the commands in the admin directory to control the server.
+The configuration script creates a startup file, ``win_smrtview.bat``, which by default starts the SMRT View server in a secondary window if it is not already running. The script also shuts down the server when the application closes. Edit the script to change this behavior as needed, and use the commands in the admin directory to control the server.
 
-Browsing Data:
+####Browsing Data####
 
-When you browse using File > Open Data From Server, the configuration script defaults to the root of the drive where the software is installed. 
-You can change this default to a different location:
+When you browse using **File > Open Data From Server**, the configuration script defaults to the root of the drive where the software is installed. You can change this default to a different location:
 
-* Close all instances of SMRT View.
-* Open the following file: .\redist\tomcat\bin\catalina.bat.
-* Edit the SMRTVIEW_HOME variable.
+   * Close all instances of SMRT View.
 
-Customization:
+   * Open the following file: ``.\redist\tomcat\bin\catalina.bat``.
+
+   * Edit the ``SMRTVIEW_HOME`` variable.
+
+###Customization###
 
 You can also modify the file to open specific data sets by using SMRT view command line options to specify jobs, references and tracks.
 
