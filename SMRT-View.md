@@ -146,7 +146,7 @@ b) Open the following file: ``.\redist\tomcat\bin\catalina.bat``.
 c) Edit the ``SMRTVIEW_HOME`` variable.
 
 
-###Customization###
+####Customization####
 
   * You can also modify the file to open specific data sets by using SMRT view command line options to specify jobs, references and tracks.
 
