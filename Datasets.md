@@ -13,7 +13,7 @@ Here are some sample datasets so that you can explore PacBio&reg; sequence data 
 CLEAR, Part I (PDF)] (http://files.figshare.com/1075538/P3D7_CLEAR_NOTE.pdf), [(IPython Notebook web view)] (http://nbviewer.ipython.org/url/files.figshare.com/1075540/P3D7_CLEAR_NOTE.ipynb)
   - [A Computation Note for Assembling Plasmodium 3D7 with
 CLEAR, Part II (PDF)] (http://files.figshare.com/1075533/P3D7_CLEAR_NOTE_P2.pdf), [ (IPython Notebook web view)] (http://nbviewer.ipython.org/url/files.figshare.com/1075534/P3D7_CLEAR_NOTE_P2.ipynb)
-* [HBV Amplicon Sequencing] C2 Chemistry
+* [[HBV Amplicon Sequencing]] C2 Chemistry
 
 ## Data supporting publications:  
 
