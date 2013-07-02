@@ -16,6 +16,7 @@ CLEAR, Part II (PDF)] (http://files.figshare.com/1075533/P3D7_CLEAR_NOTE_P2.pdf)
 * [[HBV Amplicon Sequencing]]
   - C2 Chemistry, 2 * 45 min movies, 575bp HBV amplicon
   - C2 Chemistry, 1 * 90 min movies, 1390bp HBV amplicon
+
 ## Data supporting publications:  
 
 * [FLT3 Internal Tandem Duplication (ITD)](FLT3 Internal Tandem Duplication)
