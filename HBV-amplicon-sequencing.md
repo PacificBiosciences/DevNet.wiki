@@ -1,5 +1,3 @@
-Genotypic testing of chronic viral infections is an important part of patient therapy and requires assays capable of detecting the entire spectrum of viral mutations. Most genotypic assays are CE-based and offered as CLIA-validated Lab Developed Tests (LDTs). Single Molecule, Real-Time (SMRT®) sequencing offers several advantages to CE, including superior resolution of mixed populations and long read lengths capable of spanning entire viral protein coding regions.
-
 We examined detection sensitivity of SMRT sequencing to detect very low level mixtures of known resistance-associated mutations in the Polymerase Gene (P) of HBV. Three mutations were introduced into HBV plasmids by site-directed mutagenesis. Two amplicons (575 bp and 1,389bp) were generated for both wildtype and mutant plasmids, which were purified, normalized, and mixed by serial dilution at 20%, 10%, 5%, 2.5%, 1.25%, 0.62%, 0.31%, 0.16%, and 0.08% frequencies.  SMRTbell™ libraries were constructed and sequenced using standard Pacific Biosciences® C2 chemistry and protocols.
 
 This data set includes the alignment files in SAM format for both amplicons:
