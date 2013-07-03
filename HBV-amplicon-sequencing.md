@@ -5,8 +5,8 @@ This data set includes the alignment files in SAM format for both amplicons:
 * [HBV 575bp Amplicon](http://files.pacb.com/datasets/secondary-analysis/hbv_amplicon/hbv_575bp_sam_files.tar.gz) (125 MB) includes one SAM file for each mix
 * [HBV 1389bp Amplicon](http://files.pacb.com/datasets/secondary-analysis/hbv_amplicon/hbv_1389bp_sam_files.tar.gz) (93 MB) includes one SAM file for each mix
 
-Sample abbreviations table:
-===========================
+### Sample abbreviations table:
+### ===========================
 Abbreviations have been used in all the file names to identify the sample mix and the following table shows the mix code:
 <pre>
    =====================================
@@ -25,8 +25,9 @@ Abbreviations have been used in all the file names to identify the sample mix an
    NCGM    HBV     100%    11L     11S
   =====================================
 
-</pre>
-
 For example:
-m45min_575bp_11s_aligned_reads.sam  ===> 2 * 45 min movie, 575bp amplicon, 11S (100% mutant mix sample)
-m90min_1389bp_9l_aligned_reads.sam  ===> 1 * 90 min movie, 1389bp amplicon, 9L (10% mutant mix sample)
+
+* m45min_575bp_11s_aligned_reads.sam  ===> 2 * 45 min movie, 575bp amplicon, 11S (100% mutant mix sample)
+* m90min_1389bp_9l_aligned_reads.sam  ===> 1 * 90 min movie, 1389bp amplicon, 9L (10% mutant mix sample)
+
+</pre>
