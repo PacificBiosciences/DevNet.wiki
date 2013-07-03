@@ -8,7 +8,7 @@ This data set includes the alignment files in SAM format for both amplicons:
 Sample abbreviations table:
 ===========================
 Abbreviations have been used in all the file names to identify the sample mix and the following table shows the mix code:
-
+<pre>
    =====================================
    Source  Species Mix     1389bp  575bp
    =====================================
@@ -24,6 +24,8 @@ Abbreviations have been used in all the file names to identify the sample mix an
    NCGM    HBV     20%     10L     10S
    NCGM    HBV     100%    11L     11S
   =====================================
+
+</pre>
 
 For example:
 m45min_575bp_11s_aligned_reads.sam  ===> 2 * 45 min movie, 575bp amplicon, 11S (100% mutant mix sample)
