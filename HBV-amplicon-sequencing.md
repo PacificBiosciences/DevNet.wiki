@@ -5,8 +5,8 @@ This data set includes the alignment files in SAM format for both amplicons:
 * [HBV 575bp Amplicon](http://files.pacb.com/datasets/secondary-analysis/hbv_amplicon/hbv_575bp_sam_files.tar.gz) (125 MB) includes one SAM file for each mix
 * [HBV 1389bp Amplicon](http://files.pacb.com/datasets/secondary-analysis/hbv_amplicon/hbv_1389bp_sam_files.tar.gz) (93 MB) includes one SAM file for each mix
 
-### Sample abbreviations table:
-### ===========================
+### Sample abbreviations table
+
 Abbreviations have been used in all the file names to identify the sample mix and the following table shows the mix code:
 <pre>
    =====================================
