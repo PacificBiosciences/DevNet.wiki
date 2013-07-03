@@ -9,21 +9,21 @@ This data set includes the alignment files in SAM format for both amplicons:
 
 Abbreviations have been used in all the file names to identify the sample mix and the following table shows the mix code:
 <pre>
-   =====================================
-   Source  Species Mix     1389bp  575bp
-   =====================================
-   NCGM    HBV     0%      1L      1S
-   NCGM    HBV     0.08%   2L      2S
-   NCGM    HBV     0.16%   3L      3S
-   NCGM    HBV     0.31%   4L      4S
-   NCGM    HBV     0.63%   5L      5S
-   NCGM    HBV     1.25%   6L      6S
-   NCGM    HBV     2.50%   7L      7S
-   NCGM    HBV     5%      8L      8S
-   NCGM    HBV     10%     9L      9S
-   NCGM    HBV     20%     10L     10S
-   NCGM    HBV     100%    11L     11S
-  =====================================
+   =======================
+   % Mut  1389bp  575bp
+   =======================
+   0%      1L      1S
+   0.08%   2L      2S
+   0.16%   3L      3S
+   0.31%   4L      4S
+   0.63%   5L      5S
+   1.25%   6L      6S
+   2.50%   7L      7S
+   5%      8L      8S
+   10%     9L      9S
+   20%     10L     10S
+   100%    11L     11S
+  =========================
 
 For example:
 
