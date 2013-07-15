@@ -24,4 +24,4 @@ CLEAR, Part II (PDF)] (http://files.figshare.com/1075533/P3D7_CLEAR_NOTE_P2.pdf)
 ## Bacterial Methylome Summaries on REBASE
 * [PacBio list](http://rebase.neb.com/cgi-bin/pacbiolist) of methylomes at [REBASE](http://rebase.neb.com/rebase/rebase.html)
 
-See also: [Examples](How To's and Examples)
+See also: [Bioinformatics Training] https://github.com/PacificBiosciences/Bioinformatics-Training/wiki
