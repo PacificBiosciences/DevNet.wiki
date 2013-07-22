@@ -35,6 +35,8 @@ For example:
 * m90min_1389bp_9l_aligned_reads.sam  ===> 1 * 90 min movie, 1389bp amplicon, 9L (10% mutant mix sample)
 
 
-### Final (Secondary Analysis) Data
+### Download Datasets
+
+Final (Secondary Analysis) Data
 * [HBV 575bp amplicon](http://files.pacb.com/datasets/secondary-analysis/hbv_amplicons/hbv_575bp_alignment_files.tar.gz) (125 MB) includes one alignment file in SAM format for each mix; 2 * 45 min movies
 * [HBV 1389bp amplicon](http://files.pacb.com/datasets/secondary-analysis/hbv_amplicons/hbv_1389bp_alignment_files.tar.gz) (93 MB) includes one alignment file in SAM format for each mix; 1 * 90 min movies
