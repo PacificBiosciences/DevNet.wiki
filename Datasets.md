@@ -2,9 +2,11 @@ Here are some sample datasets so that you can explore PacBio&reg; sequence data 
 
 ## Sample datasets
 
+### Current Chemistries
 * [_E. coli_ size selected 20kb library](https://github.com/PacificBiosciences/DevNet/wiki/E.-coli-20kb-Size-Selected-Library-with-P4-C2) sequenced with P4 Polymerase on PacBio RS II
 
-* [_E. coli_ K12 MG1655 Methylome](E coli K12 MG1655 Methylome)
+### Older Chemistries
+* [_E. coli_ K12 MG1655 Methylome](E coli K12 MG1655 Methylome) 
 * [Human cDNA demo data](Human cDNA Demo Data)
 * [_E. coli_ K12 MG1655 Hybrid Assembly](E coli K12 MG1655 Hybrid Assembly) with Celera Assembler pacBioToCA
 * [_E. coli K12_ MG1655 Resequencing](E coli K12 MG1655 Resequencing)
@@ -15,6 +17,9 @@ CLEAR, Part I (PDF)] (http://files.figshare.com/1075538/P3D7_CLEAR_NOTE.pdf), [(
 CLEAR, Part II (PDF)] (http://files.figshare.com/1075533/P3D7_CLEAR_NOTE_P2.pdf), [ (IPython Notebook web view)] (http://nbviewer.ipython.org/url/files.figshare.com/1075534/P3D7_CLEAR_NOTE_P2.ipynb)
 * [[HBV Amplicon Sequencing]] minor variant detection
 * [EGFR MET Barcoded Amplicons Validation](https://github.com/PacificBiosciences/DevNet/wiki/EGFR-MET-Barcoded-Amplicons-Validation)
+
+
+
 
 ## Data supporting publications
 * [FLT3 Internal Tandem Duplication (ITD)](FLT3 Internal Tandem Duplication)
