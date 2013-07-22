@@ -9,8 +9,6 @@ This dataset includes one SMRT Cell of data gathered with a PacBio RS II System 
 
 Modification and Motif analysis may be performed on using the same data as a resequencing job (i.e., against a publicly available K12 reference genome or against a reference created by the de novo assembly) which will find the two 6-mA methyltransferase recognition motifs (one of which is non-palindromic).
 
-### Related Topics
-
 ### Download Datasets
 
 Primary Analysis (Instrument Output) Data 
