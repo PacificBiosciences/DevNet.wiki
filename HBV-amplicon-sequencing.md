@@ -9,10 +9,6 @@ We examined detection sensitivity of SMRT sequencing to detect very low level mi
 
 
 
-### Final (Secondary Analysis) Data
-* [HBV 575bp amplicon](http://files.pacb.com/datasets/secondary-analysis/hbv_amplicons/hbv_575bp_alignment_files.tar.gz) (125 MB) includes one alignment file in SAM format for each mix; 2 * 45 min movies
-* [HBV 1389bp amplicon](http://files.pacb.com/datasets/secondary-analysis/hbv_amplicons/hbv_1389bp_alignment_files.tar.gz) (93 MB) includes one alignment file in SAM format for each mix; 1 * 90 min movies
-
 ### Sample abbreviations table
 
 Abbreviations have been used in all the file names to identify the sample mix and the following table shows the mix code:
@@ -38,4 +34,7 @@ For example:
 * m45min_575bp_11s_aligned_reads.sam  ===> 2 * 45 min movie, 575bp amplicon, 11S (100% mutant mix sample)
 * m90min_1389bp_9l_aligned_reads.sam  ===> 1 * 90 min movie, 1389bp amplicon, 9L (10% mutant mix sample)
 
-</pre>
+
+### Final (Secondary Analysis) Data
+* [HBV 575bp amplicon](http://files.pacb.com/datasets/secondary-analysis/hbv_amplicons/hbv_575bp_alignment_files.tar.gz) (125 MB) includes one alignment file in SAM format for each mix; 2 * 45 min movies
+* [HBV 1389bp amplicon](http://files.pacb.com/datasets/secondary-analysis/hbv_amplicons/hbv_1389bp_alignment_files.tar.gz) (93 MB) includes one alignment file in SAM format for each mix; 1 * 90 min movies
