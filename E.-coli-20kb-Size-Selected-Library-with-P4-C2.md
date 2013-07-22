@@ -11,7 +11,7 @@ Modification and Motif analysis may be performed on using the same data as a res
 
 ### Related Topics
 
-### Download Data
+### Download Datasets
 
 Primary Analysis (Instrument Output) Data 
 * [Input SMRT Cell data files](http://files.pacb.com/datasets/secondary-analysis/ecoli-k12-P4C2-20KSS/ecoliK12.tar.gz) (6.35 GB) including metadata.xml, bas.h5, and bax.h5 files that can be imported into SMRT Analysis.
