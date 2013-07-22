@@ -13,8 +13,8 @@ Modification and Motif analysis may be performed on using the same data as a res
 
 ### Download Data
 
-Instrument Output (Primary Analysis) Data 
+Primary Analysis (Instrument Output) Data 
 * [Input SMRT Cell data files](http://files.pacb.com/datasets/secondary-analysis/ecoli-k12-P4C2-20KSS/ecoliK12.tar.gz) (6.35 GB) including metadata.xml, bas.h5, and bax.h5 files that can be imported into SMRT Analysis.
 
-Final (Secondary Analysis) Data
+Secondary Analysis Data
 * [Final genome assembly in FASTA format](http://files.pacb.com/datasets/secondary-analysis/ecoli-k12-P4C2-20KSS/ecoliK12_polished_assembly.fasta) (4.7 MB).  HGAP was run using default parameters in SMRT Portal.
