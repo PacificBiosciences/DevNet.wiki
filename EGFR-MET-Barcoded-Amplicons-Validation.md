@@ -13,5 +13,7 @@ Validation for barcodes can be done by resequencing these data against the EGFR_
 * [Detailed tutorial using the EGFR-MET dataset](https://github.com/PacificBiosciences/DevNet/wiki/EGFR-MET-amplicons)
 * [General overview on Barcoding](https://github.com/PacificBiosciences/Bioinformatics-Training/wiki/Barcoding)
 
-### Final (Secondary Analysis) Data
+### Download Datasets
+
+Secondary Analysis Data
 * The data can be downloaded [here](https://s3.amazonaws.com/files.pacb.com/datasets/secondary-analysis/fluidigm-egfr/barcoded/egfr_met_xlc2_barcoded.tgz).
