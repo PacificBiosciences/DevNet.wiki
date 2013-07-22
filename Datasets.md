@@ -14,6 +14,7 @@ CLEAR, Part I (PDF)] (http://files.figshare.com/1075538/P3D7_CLEAR_NOTE.pdf), [(
   - [A Computation Note for Assembling Plasmodium 3D7 with
 CLEAR, Part II (PDF)] (http://files.figshare.com/1075533/P3D7_CLEAR_NOTE_P2.pdf), [ (IPython Notebook web view)] (http://nbviewer.ipython.org/url/files.figshare.com/1075534/P3D7_CLEAR_NOTE_P2.ipynb)
 * [[HBV Amplicon Sequencing]] minor variant detection
+* [EGFR MET Barcoded Amplicons Validation](https://github.com/PacificBiosciences/DevNet/wiki/EGFR-MET-Barcoded-Amplicons-Validation)
 
 ## Data supporting publications:  
 
