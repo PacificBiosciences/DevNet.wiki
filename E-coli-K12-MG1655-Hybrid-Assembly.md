@@ -4,6 +4,7 @@ Chemistry:  C2
 Enzyme: C2
 ```
 
+### Summary
 This Escherichia coli K12 MG1655 dataset combines circular consensus sequencing (CCS) and continuous long reads (CLR). Download the data files to experiment with hybrid assembly. Data include:
 * 1 SMRT Cell of 10 kbp long reads
 * 16 SMRT Cells of 2 kbp CCS reads
