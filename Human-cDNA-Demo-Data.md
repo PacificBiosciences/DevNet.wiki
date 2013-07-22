@@ -1,5 +1,5 @@
 ```
-Instrument:  PacBio RS II
+Instrument:  PacBio RS
 Chemistry:  C2
 Enzyme: C2
 ```
