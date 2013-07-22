@@ -1,6 +1,8 @@
+```
 Instrument:  PacBio RS II
 Chemistry:  C2
-Polymerase: P4
+Enzyme: P4
+```
 
 
 This dataset includes one SMRT Cell of data gathered with a PacBio RS II System and P4-C2 chemistry on a size selected 20kb library of E. coli K12. Assembling this SMRT Cell results in a single contig at >Q50 accuracy using SMRT Analysis 2.0 or higher. 
