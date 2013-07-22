@@ -16,8 +16,6 @@ The examples include:
 * Six SMRT Cells of whole genome amplified data (WGA Raw Reads HDF) aligned to the appropriate reference
 * An analysis of the native sequence data using the WGA as an amplified control (Native vs WGA Analysis)
 
-### Related Topics
-
 ### Download Datasets
 Primary Analysis (Instrument Output) Data 
 * [Technote E coli Native Raw Reads HDF](http://files.pacb.com/datasets/primary-analysis/e-coli-k12/1.3.1/technote-ecoli-native-raw-reads-1.3.1.tgz) 11.7 GB [md5](http://files.pacb.com/datasets/primary-analysis/e-coli-k12/1.3.1/technote-ecoli-native-raw-reads-1.3.1.tgz.md5)
