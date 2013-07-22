@@ -26,10 +26,10 @@ E coli K12 Reference Genome
 * [E coli K12 MG1655 Mutated FASTA](http://files.pacb.com/datasets/reference-sequences/e-coli-k12-mutated/1.3.1/ecoli_mutated.fasta.gz) 1.4 MB	
 
 Secondary Analysis Data
-* [Technote E coli Native Analysis](http://files.pacb.com/datasets/secondary-analysis/e-coli-k12-basemods/1.3.1/technote-ecoli-native-1.3.1.tgz) 5.9 GB [md5](http://files.pacb.com/datasets/secondary-analysis/e-coli-k12-basemods/1.3.1/technote-ecoli-native-1.3.1.tgz.md5)
-* [Technote E coli Native vs WGA Analysis](http://files.pacb.com/datasets/secondary-analysis/e-coli-k12-basemods/1.3.1/technote-ecoli-native-vs-wga-1.3.1.tgz) 6.0 GB [md5](http://files.pacb.com/datasets/secondary-analysis/e-coli-k12-basemods/1.3.1/technote-ecoli-native-vs-wga-1.3.1.tgz.md5)
-* [Technote E coli WGA Analysis](http://files.pacb.com/datasets/secondary-analysis/e-coli-k12-basemods/1.3.1/technote-ecoli-wga-1.3.1.tgz) 5.6 GB [md5](http://files.pacb.com/datasets/secondary-analysis/e-coli-k12-basemods/1.3.1/technote-ecoli-wga-1.3.1.tgz.md5)
-* [Technote E coli Methylome](http://files.pacb.com/datasets/secondary-analysis/e-coli-k12-basemods/1.3.3/technote-e-coli-methylome-1.3.3.tgz) 5.5 GB
+* [Native Analysis](http://files.pacb.com/datasets/secondary-analysis/e-coli-k12-basemods/1.3.1/technote-ecoli-native-1.3.1.tgz) 5.9 GB [md5](http://files.pacb.com/datasets/secondary-analysis/e-coli-k12-basemods/1.3.1/technote-ecoli-native-1.3.1.tgz.md5)
+* [WGA Analysis](http://files.pacb.com/datasets/secondary-analysis/e-coli-k12-basemods/1.3.1/technote-ecoli-wga-1.3.1.tgz) 5.6 GB [md5](http://files.pacb.com/datasets/secondary-analysis/e-coli-k12-basemods/1.3.1/technote-ecoli-wga-1.3.1.tgz.md5)
+* [Native vs WGA Analysis](http://files.pacb.com/datasets/secondary-analysis/e-coli-k12-basemods/1.3.1/technote-ecoli-native-vs-wga-1.3.1.tgz) 6.0 GB [md5](http://files.pacb.com/datasets/secondary-analysis/e-coli-k12-basemods/1.3.1/technote-ecoli-native-vs-wga-1.3.1.tgz.md5)
+* [SMRT Analysis 1.3.3 Methylome Anlysis](http://files.pacb.com/datasets/secondary-analysis/e-coli-k12-basemods/1.3.3/technote-e-coli-methylome-1.3.3.tgz) 5.5 GB
 
 
 Tertiary Analysis Data
