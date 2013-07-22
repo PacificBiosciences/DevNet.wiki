@@ -3,7 +3,7 @@ Here are some sample datasets so that you can explore PacBio&reg; sequence data 
 ## Sample datasets
 
 * [_E. coli_ size selected 20kb library](https://github.com/PacificBiosciences/DevNet/wiki/E.-coli-20kb-Size-Selected-Library-with-P4-C2) sequenced with P4 Polymerase on PacBio RS II
-* [_E. coli_, _M. ruber_ and _P. heparinus_](http://files.pacb.com/software/hgap/index.html) with assemblies using [HGAP](Hierarchical-Genome-Assembly-Process-(HGAP\)) beta implementation
+
 * [_E. coli_ K12 MG1655 Methylome](E coli K12 MG1655 Methylome)
 * [Human cDNA demo data](Human cDNA Demo Data)
 * [_E. coli_ K12 MG1655 Hybrid Assembly](E coli K12 MG1655 Hybrid Assembly) with Celera Assembler pacBioToCA
@@ -16,11 +16,12 @@ CLEAR, Part II (PDF)] (http://files.figshare.com/1075533/P3D7_CLEAR_NOTE_P2.pdf)
 * [[HBV Amplicon Sequencing]] minor variant detection
 * [EGFR MET Barcoded Amplicons Validation](https://github.com/PacificBiosciences/DevNet/wiki/EGFR-MET-Barcoded-Amplicons-Validation)
 
-## Data supporting publications:  
-
+## Data supporting publications
 * [FLT3 Internal Tandem Duplication (ITD)](FLT3 Internal Tandem Duplication)
 * Murray et al, [The Methylomes of Six Bacteria](The Methylomes of Six Bacteria) Nucleic Acids Res. 2012 Dec
 * Schadt et al, [Modeling kinetic rate variation in third generation DNA sequencing data to detect putative modifications to DNA bases](CRF for Base Modification) Genome Res. 2012
+* [_E. coli_, _M. ruber_ and _P. heparinus_](http://files.pacb.com/software/hgap/index.html) with assemblies using [HGAP](Hierarchical-Genome-Assembly-Process-(HGAP\)) beta implementation
+
 
 ## Bacterial Methylome Summaries on REBASE
 * [PacBio list](http://rebase.neb.com/cgi-bin/pacbiolist) of methylomes at [REBASE](http://rebase.neb.com/rebase/rebase.html)
