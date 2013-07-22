@@ -19,8 +19,8 @@ The examples include:
 
 ### Download Datasets
 Primary Analysis (Instrument Output) Data 
-* [Technote E coli Native Raw Reads HDF](http://files.pacb.com/datasets/primary-analysis/e-coli-k12/1.3.1/technote-ecoli-native-raw-reads-1.3.1.tgz) 11.7 GB [md5](http://files.pacb.com/datasets/primary-analysis/e-coli-k12/1.3.1/technote-ecoli-native-raw-reads-1.3.1.tgz.md5)
-* [Technote E coli WGA Raw Reads HDF](http://files.pacb.com/datasets/primary-analysis/e-coli-k12/1.3.1/technote-ecoli-wga-raw-reads-1.3.1.tgz) 12.3 GB [md5](http://files.pacb.com/datasets/primary-analysis/e-coli-k12/1.3.1/technote-ecoli-wga-raw-reads-1.3.1.tgz.md5)
+* [Native raw reads in HDF5 format](http://files.pacb.com/datasets/primary-analysis/e-coli-k12/1.3.1/technote-ecoli-native-raw-reads-1.3.1.tgz) 11.7 GB [md5](http://files.pacb.com/datasets/primary-analysis/e-coli-k12/1.3.1/technote-ecoli-native-raw-reads-1.3.1.tgz.md5)
+* [WGA raw reads in HDF5 format](http://files.pacb.com/datasets/primary-analysis/e-coli-k12/1.3.1/technote-ecoli-wga-raw-reads-1.3.1.tgz) 12.3 GB [md5](http://files.pacb.com/datasets/primary-analysis/e-coli-k12/1.3.1/technote-ecoli-wga-raw-reads-1.3.1.tgz.md5)
 
 E coli K12 Reference Genome
 * [E coli K12 MG1655 Mutated FASTA](http://files.pacb.com/datasets/reference-sequences/e-coli-k12-mutated/1.3.1/ecoli_mutated.fasta.gz) 1.4 MB	
