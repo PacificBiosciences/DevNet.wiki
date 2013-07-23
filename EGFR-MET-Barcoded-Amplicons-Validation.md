@@ -1,6 +1,6 @@
 ```
 Instrument:  PacBio RS
-Chemistry:  XL
+Chemistry:  C2
 Enzyme: C2
 ```
 
