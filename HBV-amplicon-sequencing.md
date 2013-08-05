@@ -40,3 +40,7 @@ For example:
 Final (Secondary Analysis) Data
 * [HBV 575bp amplicon](http://files.pacb.com/datasets/secondary-analysis/hbv_amplicons/hbv_575bp_alignment_files.tar.gz) (125 MB) includes one alignment file in SAM format for each mix; 2 * 45 min movies
 * [HBV 1389bp amplicon](http://files.pacb.com/datasets/secondary-analysis/hbv_amplicons/hbv_1389bp_alignment_files.tar.gz) (93 MB) includes one alignment file in SAM format for each mix; 1 * 90 min movies
+
+Reference sequence
+* [HBV 575bp amplicon](http://files.pacb.com/datasets/secondary-analysis/hbv_amplicons/cat_wild_short.fasta)
+* [HBV 1389bp amplicon](http://files.pacb.com/datasets/secondary-analysis/hbv_amplicons/cat_wild_large.fasta)
