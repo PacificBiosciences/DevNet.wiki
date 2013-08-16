@@ -1,6 +1,6 @@
 ```
 Instrument:  PacBio RS
-Chemistry:  C2
+Chemistry:  C2 & P4
 Enzyme: C2
 ```
 
@@ -16,4 +16,6 @@ Validation for barcodes can be done by resequencing these data against the EGFR_
 ### Download Datasets
 
 Secondary Analysis Data
-* The data can be downloaded [here](https://s3.amazonaws.com/files.pacb.com/datasets/secondary-analysis/fluidigm-egfr/barcoded/egfr_met_xlc2_barcoded.tgz).
+* [C2C2 Datasets](https://s3.amazonaws.com/files.pacb.com/datasets/secondary-analysis/fluidigm-egfr/barcoded/egfr_met_c2c2_barcoded.tgz).
+* [P4C2 SMRT Cell1]().
+* [P4C2 SMRT Cell2]().
