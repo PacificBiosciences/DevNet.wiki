@@ -17,5 +17,5 @@ Validation for barcodes can be done by resequencing these data against the EGFR_
 
 Secondary Analysis Data
 * [RS C2C2 SMRT Cells](https://s3.amazonaws.com/files.pacb.com/datasets/secondary-analysis/fluidigm-egfr/barcoded/egfr_met_c2c2_barcoded.tgz).
-* [RSII P4C2 SMRT Cell1]().
-* [RSII P4C2 SMRT Cell2]().
+* [RSII P4C2 SMRT Cell1](https://s3.amazonaws.com/files.pacb.com/datasets/secondary-analysis/fluidigm-egfr/barcoded/EGFR_MET_Barcode_P4C2_0007.tar.gz).
+* [RSII P4C2 SMRT Cell2](https://s3.amazonaws.com/files.pacb.com/datasets/secondary-analysis/fluidigm-egfr/barcoded/EGFR_MET_Barcode_P4C2_0008.tar.gz).
