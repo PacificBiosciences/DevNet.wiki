@@ -8,4 +8,4 @@ Enzyme: P4
 This dataset contains the assembly results for Arabidopsis thaliana (Ler-0) using data generated using PacBio RS II System and P4-C2 chemistry on a size selected 20kb library. Preassembled reads and final assembly results are provided.  Assembly results can be achieved using SMRT Analysis 2.0 or higher. 
 
 ### Download Datasets
-[Listing of Complete Dataset] (http://datasets.pacb.com.s3.amazonaws.com/list.html)
+[Listing of Complete Dataset] (https://github.com/PacificBiosciences/DevNet/wiki/A.-thaliana-%28Ler-0%29-20kb-Size-Selected-with-P4-C2)
