@@ -10,5 +10,9 @@ This dataset contains the assembly results for Arabidopsis thaliana (Ler-0) usin
 ### Download Dataset
 [Listing of files for download] (https://gist.github.com/jgpb/6368150)
 
-[Download Directory] (http://datasets.pacb.com.s3.amazonaws.com/list.html)
+To download, you can use ``wget`` or ``curl`` to go through the list of the file. For example, to download it with ``bash``, save the list as file ``file_list`` and you can use a simple loop to download the files:
+
+    for f in `cat file_list`;do wget $f;done 
+
+
 
