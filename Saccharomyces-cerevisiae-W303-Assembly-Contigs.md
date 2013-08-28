@@ -1,0 +1,20 @@
+```
+Instrument:  PacBio RS II
+Chemistry:  C2
+Enzyme: P4
+```
+
+### Summary
+This dataset contains the assembly results for Saccharomyces cerevisiae (W303 strain) using data generated using PacBio RS II System and P4-C2 chemistry.
+
+Assembly statistics: 30 contigs
+Total size: 12.3 Mb
+Contig N50 = 777,787 bp
+Max contig length = 1.54 Mb
+
+[Quiver Polished Assembly] (http://datasets.pacb.com.s3.amazonaws.com/2013/Yeast/HGAP_Assembly/polished_assembly.fasta)
+
+### Download Dataset
+
+[Listing of files for data download] (https://gist.github.com/pb-jchin/6359919)
+[Download Directory] (http://datasets.pacb.com.s3.amazonaws.com/list.html)
