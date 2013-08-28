@@ -4,10 +4,8 @@ Here are some sample datasets so that you can explore PacBio&reg; sequence data 
 
 Current Run Conditions (RS II P4/C2 Sequencing Chemistry):
 * [_E. coli_ size selected 20kb library](https://github.com/PacificBiosciences/DevNet/wiki/E.-coli-20kb-Size-Selected-Library-with-P4-C2) sequenced with P4 Polymerase and C2 chemistry on PacBio RS II
-* [Saccharomyces cerevisiae W303 Assembly Contigs] (http://datasets.pacb.com.s3.amazonaws.com/2013/Yeast/HGAP_Assembly/polished_assembly.fasta)  
-  - Assembly statistics: 30 contigs, total size 12,370,681 bp, N50 = 777,787 bp, Max contig length =1,538,192 bp
-  - [Full list of data file including raw sequences and pre-assembled reads used for Celera(R) Assembler to generate the assembly] (https://gist.github.com/pb-jchin/6359919) 
-
+* [Saccharomyces cerevisiae W303 Assembly Contigs] (https://github.com/PacificBiosciences/DevNet/wiki/Saccharomyces-cerevisiae-W303-Assembly-Contigs)  
+ 
 Prior Run Conditions:
 * [[HBV Amplicon Sequencing]] minor variant detection sequenced with C2 polymerase and C2 chemistry on PacBio RS
 * [EGFR MET Barcoded Amplicons Validation](https://github.com/PacificBiosciences/DevNet/wiki/EGFR-MET-Barcoded-Amplicons-Validation) sequenced with C2 & P4 polymerase and C2 chemistry on PacBio RS
