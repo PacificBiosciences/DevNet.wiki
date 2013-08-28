@@ -4,7 +4,7 @@ Here are some sample datasets so that you can explore PacBio&reg; sequence data 
 
 Current Run Conditions (RS II P4/C2 Sequencing Chemistry):
 * [_E. coli_ size selected 20kb library](https://github.com/PacificBiosciences/DevNet/wiki/E.-coli-20kb-Size-Selected-Library-with-P4-C2) sequenced with P4 Polymerase and C2 chemistry on PacBio RS II
-* [Saccharomyces cerevisiae W303 Assembly Contigs] (https://github.com/PacificBiosciences/DevNet/wiki/Saccharomyces-cerevisiae-W303-Assembly-Contigs)  Available for assembly using Celera(R) Assembler.
+
  
 Prior Run Conditions:
 * [[HBV Amplicon Sequencing]] minor variant detection sequenced with C2 polymerase and C2 chemistry on PacBio RS
