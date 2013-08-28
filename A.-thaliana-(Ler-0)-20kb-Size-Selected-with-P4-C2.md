@@ -9,3 +9,5 @@ This dataset contains the assembly results for Arabidopsis thaliana (Ler-0) usin
 
 ### Download Datasets
 [Listing of Files for Download] (https://gist.github.com/jgpb/6368150)
+[Download Directory] (http://datasets.pacb.com.s3.amazonaws.com/list.html)
+
