@@ -20,4 +20,5 @@ Max contig length = 1.54 Mb
 
 [Listing of files for data download] (https://gist.github.com/pb-jchin/6359919)
 
-[Download Directory] (http://datasets.pacb.com.s3.amazonaws.com/list.html)
+To download, you can use "wget" or "curl" to go through the list of the file. For example,
+
