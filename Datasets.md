@@ -6,11 +6,10 @@ Current Run Conditions (RS II P4/C2 Sequencing Chemistry):
 * [_E. coli_ size selected 20kb library](https://github.com/PacificBiosciences/DevNet/wiki/E.-coli-20kb-Size-Selected-Library-with-P4-C2) 
 * [Saccharomyces cerevisiae W303] (https://github.com/PacificBiosciences/DevNet/wiki/Saccharomyces-cerevisiae-W303-Assembly-Contigs)  
 * [Arabidopsis thaliana Ler-0] (https://github.com/PacificBiosciences/DevNet/wiki/A.-thaliana-%28Ler-0%29-20kb-Size-Selected-with-P4-C2)  
-* [EGFR MET Barcoded Amplicons Validation](https://github.com/PacificBiosciences/DevNet/wiki/EGFR-MET-Barcoded-Amplicons-Validation) sequenced with C2 & P4 polymerase and C2 chemistry on PacBio RS
 
 Prior Run Conditions:
 * [[HBV Amplicon Sequencing]] minor variant detection sequenced with C2 polymerase and C2 chemistry on PacBio RS
-
+* [EGFR MET Barcoded Amplicons Validation](https://github.com/PacificBiosciences/DevNet/wiki/EGFR-MET-Barcoded-Amplicons-Validation) sequenced with C2 & P4 polymerase and C2 chemistry on PacBio RS
 * [_E. coli_ K12 MG1655 Methylome](E coli K12 MG1655 Methylome) 
 * [Human cDNA demo data](Human cDNA Demo Data)
 * [_E. coli_ K12 MG1655 Hybrid Assembly](E coli K12 MG1655 Hybrid Assembly) with Celera Assembler pacBioToCA
