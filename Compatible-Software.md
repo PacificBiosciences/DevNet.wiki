@@ -30,7 +30,7 @@ Software categories:
 
 ### <a name="aligners"></a> Reference-based alignment
 * [BLASR](https://github.com/PacificBiosciences/blasr): bundled in SMRT Analysis from v1.0
-* [bwa-sw](http://bio-bwa.sourceforge.net/): Burroughs-Wheeler aligner with Smith-Waterman 
+* [bwa-sw](http://bio-bwa.sourceforge.net/): Burrows-Wheeler aligner with Smith-Waterman 
 
 ### <a name="cdna"></a> cDNA Analysis
 * [LSC](http://www.stanford.edu/~kinfai/LSC/LSC.html): long read error correction, demonstrated for cDNA analysis
