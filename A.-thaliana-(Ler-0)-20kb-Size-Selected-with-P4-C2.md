@@ -26,5 +26,5 @@ To download, you can use ``wget`` or ``curl`` to go through the list of the file
 
     for f in `cat file_list`;do wget $f;done 
 
-The raw data for this assembly is available upon request. Please contact us, or direct message @PacBio. 
+The raw data for this assembly is available upon request. Please contact us, or convey your interest via twitter @PacBio.  We appreciate if you could follow us on twitter so that we can direct message in response.    
 
