@@ -22,7 +22,7 @@ Longest DNA insert sequenced: 41,460 bp
 Average sequenced DNA insert length: 7,406 bp
 	
 PacBio RS II instrument time for sequencing: 10 days
-Number of SMRT Cells: 66
+Number of SMRT Cells: 67
 ``` 
 
 ### Download Dataset
