@@ -29,5 +29,5 @@ Number of SMRT Cells: 67
 To access the dataset, please send an email to pbdata@pacificbiosciences.com. You will receive an automated email response with a link to the dataset.
  
 To download, you can use wget or curl to go through the list of the file. For example, to download it with bash, save the list as file file_list and you can use a simple loop to download the files:
-for f in `cat file_list`;do wget $f;done 
+for f in `cat file_list`;do wget $f;done.
 The raw data is available upon request. Please contact us, or convey your interest via twitter @PacBio. We appreciate if you could follow us on twitter so that we can direct message in response. 
