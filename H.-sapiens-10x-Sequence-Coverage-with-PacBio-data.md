@@ -5,7 +5,7 @@ Enzyme: P5
 ```
 
 ### Summary
-The dataset released in this directory contains the raw sequence data resulting from PacBio(R) SMRT(R)Sequencing for CHM1TERT, a human cell line derived from a hydatidiform mole, as a resource for general community exploration.  Two shotgun libraries were prepared from the same DNA sample, with average insert sizes of ~20 and ~30 KB, respectively. Size selection was performed using 7.5 KB and 10 KB elution cutoffs, respectively, on a BluePippin(TM) DNA size-selection system from SAGE Science. The genome was sequenced using P5-C3 chemistry and 3-hour SMRT Cell acquisitions to generate ~32 GB of sequence data.
+The dataset released in this directory contains the raw sequence data resulting from PacBio&reg; SMRT&reg; Sequencing for CHM1TERT, a human cell line derived from a hydatidiform mole, as a resource for general community exploration.  Two shotgun libraries were prepared from the same DNA sample, with average insert sizes of ~20 and ~30 KB, respectively. Size selection was performed using 7.5 KB and 10 KB elution cutoffs, respectively, on a BluePippin&trade; DNA size-selection system from SAGE Science. The genome was sequenced using P5-C3 chemistry and 3-hour SMRT Cell acquisitions to generate ~32 GB of sequence data.
 
 ``` 
 Sequencing Data Statistics
