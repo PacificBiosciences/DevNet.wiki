@@ -1,6 +1,6 @@
 Data for the paper, Murray et al.,  [The Methylomes of Six Bacteria](http://www.ncbi.nlm.nih.gov/pubmed/23034806) Nucleic Acids Res. 2012 Dec.
 
-Data from SMRT&reg; Analysis v1.3.3
+Alignment data in cmp.h5 format from SMRT&reg; Analysis v1.3.3
 
 * [_B. cereus_ Alignment HDF](http://files.pacb.com/datasets/secondary-analysis/nar-six-methylomes/B.cereus.cmp.h5) 7.8 GB
 * [_G. metallirreducens_ Alignment HDF](http://files.pacb.com/datasets/secondary-analysis/nar-six-methylomes/G.metallireducens.cmp.h5) 7.6 GB 
