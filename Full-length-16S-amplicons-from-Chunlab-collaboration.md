@@ -12,7 +12,7 @@ Some scripts and suggestions for analysis of full-length 16S sequences are [avai
 
 ### Download Dataset
 
-* [Bacterial 16S from a water sample](http://pacb.com/)
-* [Bacterial 16S from a soil sample](http://pacb.com/)
-* [Bacterial 16S from a cecum sample](http://pacb.com/)
-* [Bacterial 16S from a mock community](http://pacb.com/)
+* [Bacterial 16S from a water sample](http://files.pacb.com/datasets/secondary-analysis/Chublab_16S/Chunlab_16S_Water.tar.gz)
+* [Bacterial 16S from a soil sample](http://files.pacb.com/datasets/secondary-analysis/Chublab_16S/Chunlab_16S_Soil.tar.gz)
+* [Bacterial 16S from a cecum sample](http://files.pacb.com/datasets/secondary-analysis/Chublab_16S/Chunlab_16S_Cecum.tar.gz)
+* [Bacterial 16S from a mock community](http://files.pacb.com/datasets/secondary-analysis/Chublab_16S/Chunlab_16S_MockCommunity.tar.gz)
