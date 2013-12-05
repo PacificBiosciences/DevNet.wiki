@@ -20,8 +20,8 @@ Max contig length = 1.54 Mb
 
 [Listing of files for data download] (https://gist.github.com/pb-jchin/6359919)
 
-To download, you can use ``wget`` or ``curl`` to go through the list of the data files. For example, to download every file with ``bash`` in a Linux system, save the list as file ``file_list`` and you can use a simple loop to download the files:
+To download, you can use ``wget`` with the ``--force-directories`` option to go through the list of the data files and download in their proper directory structure. For example, to download every file with ``bash`` in a Linux system, save the list as file ``file_list`` and you can use a simple loop to download the files:
 
-    for f in `cat file_list`;do wget $f;done 
+    for f in `cat file_list`; do wget --force-directories $f; done 
 
 
