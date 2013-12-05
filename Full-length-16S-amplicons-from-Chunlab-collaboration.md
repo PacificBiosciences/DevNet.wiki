@@ -12,7 +12,7 @@ Some scripts and suggestions for analysis of full-length 16S sequences are [avai
 
 ### Download Dataset
 
-* [Bacterial 16S from a water sample](http://files.pacb.com/datasets/secondary-analysis/Chublab_16S/Chunlab_16S_Water.tar.gz) (2.5 GB tar.gz)
-* [Bacterial 16S from a soil sample](http://files.pacb.com/datasets/secondary-analysis/Chublab_16S/Chunlab_16S_Soil.tar.gz) (3.1 GB tar.gz)
-* [Bacterial 16S from a cecum sample](http://files.pacb.com/datasets/secondary-analysis/Chublab_16S/Chunlab_16S_Cecum.tar.gz) (3.1 GB tar.gz)
-* [Bacterial 16S from a mock community](http://files.pacb.com/datasets/secondary-analysis/Chublab_16S/Chunlab_16S_MockCommunity.tar.gz) (3.2 GB tar.gz)
+* [Bacterial 16S from a water sample](http://files.pacb.com/datasets/secondary-analysis/Chunlab_16S/Chunlab_16S_Water.tar.gz) (2.5 GB tar.gz)
+* [Bacterial 16S from a soil sample](http://files.pacb.com/datasets/secondary-analysis/Chunlab_16S/Chunlab_16S_Soil.tar.gz) (3.1 GB tar.gz)
+* [Bacterial 16S from a cecum sample](http://files.pacb.com/datasets/secondary-analysis/Chunlab_16S/Chunlab_16S_Cecum.tar.gz) (3.1 GB tar.gz)
+* [Bacterial 16S from a mock community](http://files.pacb.com/datasets/secondary-analysis/Chunlab_16S/Chunlab_16S_MockCommunity.tar.gz) (3.2 GB tar.gz)
