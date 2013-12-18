@@ -7,6 +7,7 @@ _PacBio RS II P4/C2 Sequencing Chemistry_
 * [_E. coli_ size selected 20kb library](https://github.com/PacificBiosciences/DevNet/wiki/E.-coli-20kb-Size-Selected-Library-with-P4-C2) 
 * [_Saccharomyces cerevisiae_ W303] (https://github.com/PacificBiosciences/DevNet/wiki/Saccharomyces-cerevisiae-W303-Assembly-Contigs)  
 * [_Arabidopsis thaliana_ Ler-0] (https://github.com/PacificBiosciences/DevNet/wiki/A.-thaliana-%28Ler-0%29-20kb-Size-Selected-with-P4-C2)  
+* [Full-length 16S Amplicons from Chunlab collaboration](https://github.com/PacificBiosciences/DevNet/wiki/Full-length-16S-amplicons-from-Chunlab-collaboration)
 * [EGFR MET Barcoded Amplicons Validation](https://github.com/PacificBiosciences/DevNet/wiki/EGFR-MET-Barcoded-Amplicons-Validation) sequenced with C2 & P4 polymerase and C2 chemistry on PacBio RS
 
 _Earlier Chemistries:_
