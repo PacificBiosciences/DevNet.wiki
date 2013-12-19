@@ -12,7 +12,7 @@ The mock community was obtained through BEI Resources, NIAID, NIH as part of the
 
 
 Data files:
-* Set 1 (7 SMRT Cells using P4-C2) (43 Gb tar.gz)
+* [Set 1 (7 SMRT Cells using P4-C2)](http://s3.amazonaws.com/datasets.pacb.com/Human_microbiome_mockB/hmp_set1.tar.gz) (43 Gb tar.gz)
 * Set 2 (7 SMRT Cells using P4-C2) (30 Gb tar.gz)
 * Set 3 (7 SMRT Cells using P4-C2) (28 Gb tar.gz)
 * Set 4 (6 SMRT Cells using P4-C2) (25 Gb tar.gz)
