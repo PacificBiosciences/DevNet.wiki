@@ -9,7 +9,7 @@ Shotgun sequencing data from the Mock Community B sample from the Human Microbio
 
 The mock community was obtained through BEI Resources, NIAID, NIH as part of the Human Microbiome Project: Genomic DNA from Microbial Mock Community B (Even, High Concentration), v5.1H, for Whole Genome Shotgun Sequencing, HM-276D.  http://www.beiresources.org/Catalog/otherProducts/HM-276D.aspx
 
-Data files:
+### Data files:
 * [Set 1 (7 SMRT Cells using P4-C2)](https://s3.amazonaws.com/datasets.pacb.com/Human_microbiome_mockB/hmp_set1.tar.gz) (43 Gb tar.gz)
 * [Set 2 (7 SMRT Cells using P4-C2)](https://s3.amazonaws.com/datasets.pacb.com/Human_microbiome_mockB/hmp_set2.tar.gz/hmp_set2.tar.gz) (30 Gb tar.gz)
 * [Set 3 (7 SMRT Cells using P4-C2)](https://s3.amazonaws.com/datasets.pacb.com/Human_microbiome_mockB/hmp_set3.tar.gz/hmp_set3.tar.gz) (28 Gb tar.gz)
