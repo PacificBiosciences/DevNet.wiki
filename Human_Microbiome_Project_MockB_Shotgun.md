@@ -18,7 +18,7 @@ Data files:
 * [Set 6 (7 SMRT Cells using P5-C3)](https://s3.amazonaws.com/datasets.pacb.com/Human_microbiome_mockB/hmp_set6.tar.gz/hmp_set6.tar.gz) (29 Gb tar.gz)
 * [Set 7 (7 SMRT Cells using P5-C3)](https://s3.amazonaws.com/datasets.pacb.com/Human_microbiome_mockB/hmp_set7.tar.gz/hmp_set7.tar.gz) (20 Gb tar.gz)
 
-## SMRT Cell summary statistics:
+### SMRT Cell summary statistics:
 <table>
 <tr><th>Data file</th><th>Sample Name</th><th>Binding Tube</th><th>Polymerase</th><th>Chemistry</th><th>Acq Time</th><th>Post-Filter  # Subreads</th><th>Post-Filter # Bases</th></tr>
  <tr><td>hmp_set1</td><td>BEI high even metagenomic_50 pM</td><td>BEI high even metagenomic_bt_1</td><td>P4</td><td>C2</td><td>180</td><td>86148</td><td>379137670</td></tr>
