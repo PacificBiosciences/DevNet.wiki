@@ -2,8 +2,7 @@ Here are some sample datasets so that you can explore PacBio&reg; sequence data 
 
 _PacBio RS II P5/C3 Sequencing Chemistry_
 * [**Human 10x Sequence Coverage**] (https://github.com/PacificBiosciences/DevNet/wiki/H.-sapiens-10x-Sequence-Coverage-with-PacBio-data)
-* [Drosophila Sequence and Assembly]
-* [Arabidopsis Sequence and Assembly]
+* [[ Drosophila Sequence and Assembly ]]
 
 _PacBio RS II P4/C2 Sequencing Chemistry_
 * [_E. coli_ size selected 20kb library](https://github.com/PacificBiosciences/DevNet/wiki/E.-coli-20kb-Size-Selected-Library-with-P4-C2) 
