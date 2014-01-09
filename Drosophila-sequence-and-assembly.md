@@ -6,6 +6,7 @@ Enzyme: P5
 
 ### Summary
 The data released here is associated with the data release announcement on the PacBio blog.  In collaboration with Dr. Casey Bergman at the University of Manchester and Drs. Susan Celniker and Roger Hoskins of the Berkeley Drosophila Genome Project (BDGP) at Lawrence Berkeley National Laboratory, we have sequenced adult males from a subline of the ISO1 (y; cn, bw, sp) strain of D. melanogaster.  This is the same stock used in the official BDGP reference assemblies since the first genome sequence release in 2000.  The DNA was size-selected for >15 kb elution using BluePippinTM (Sage Sciences), and in total, ~15 Gb (105.8X) of sequence was generated from a 20kb library using P5-C3 sequencing chemistry on the PacBio® RS II:
+```
 Total number of bases: 15,208,567,933 bp
 Total number of reads: 1,514,730
 Average read length: 10,040 bp
@@ -13,6 +14,7 @@ Half of sequenced bases in reads greater than:  14,214 bp
 PacBio RS II instrument time for sequencing: 6 days
 Number of SMRT Cells: 42
 Number of Instrument Runs: 6
+```
 
 ### Download Dataset
 Preliminary analyses and step-by-step instructions for downloading, mapping, and visualizing the raw data are described on the [Bergman lab blog](http://bergmanlab.smith.man.ac.uk/?p=2176):
