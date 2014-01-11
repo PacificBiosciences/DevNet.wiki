@@ -17,7 +17,7 @@ Number of Instrument Runs: 6
 ```
 
 ### Download Dataset
-Preliminary analyses and step-by-step instructions for downloading, mapping, and visualizing the raw data are described on the [Bergman lab blog](http://bergmanlab.smith.man.ac.uk/?p=2176):
+Preliminary analyses and step-by-step instructions for downloading, mapping, and visualizing the raw data are described on the [Bergman lab blog](http://bergmanlab.smith.man.ac.uk/?p=2176).  The raw data can be downloaded in 6 tarballs.  Please register :
 
 ```
 https://s3.amazonaws.com/datasets.pacb.com/2014/Drosophila/Dro1_24NOV2013_398.tgz
