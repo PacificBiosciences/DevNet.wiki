@@ -35,5 +35,5 @@ https://s3.amazonaws.com/datasets.pacb.com/2014/Drosophila/dmel_FALCON_diploid_a
 
 You can download preassembled reads as well as the final haploid assembly from PacBioToCA and Celera Assembler 8.1 here:
 ```
-
+http://cbcb.umd.edu/software/pbcr/dmel.html
 ```
