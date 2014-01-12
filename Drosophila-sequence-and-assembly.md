@@ -33,7 +33,7 @@ You can download the preassembled reads as well as the final diploid assembly co
 https://s3.amazonaws.com/datasets.pacb.com/2014/Drosophila/dmel_FALCON_diploid_assembly.tgz
 ```
 
-You can download preassembled reads as well as the final haploid assembly from PacBioToCA and Celera Assembler 8.1 here:
+You can download preassembled reads as well as the final haploid assembly from PBcR and Celera Assembler 8.1 here:
 ```
 http://cbcb.umd.edu/software/pbcr/dmel.html
 ```
