@@ -33,7 +33,12 @@ You can download the preassembled reads as well as the final diploid assembly co
 https://s3.amazonaws.com/datasets.pacb.com/2014/Drosophila/dmel_FALCON_diploid_assembly.tgz
 ```
 
-You can download preassembled reads as well as the final haploid assembly from PBcR and Celera Assembler 8.1 here:
+You can download preassembled reads as well as the final conservative haploid assembly generated using PBcR and Celera Assembler 8.1 from the University of Maryland Center for Bioinformatics and Computational Biology [website](http://cbcb.umd.edu/software/pbcr/dmel.html) here:
 ```
-http://cbcb.umd.edu/software/pbcr/dmel.html
+http://cbcb.umd.edu/software/pbcr/dmel_cons_asm.tar.gz
 ```
+
+A Quiver polished version of the conservative haploid assembly can be found here:
+```
+https://s3.amazonaws.com/datasets.pacb.com/2014/Drosophila/reads/dmel_haploid_assembly.tgz
+``` 
