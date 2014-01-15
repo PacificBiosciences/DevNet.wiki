@@ -3,7 +3,7 @@ SMRT® Sequencing for Arabidopsis thaliana Ler-0 as a resource for general commu
 
 Assembly of the genome was performed using HGAP2 and polished with Quiver.  The results of the Celera assembly and the genome sequence after polishing with Quiver (see REFERENCE below) are also provided for those interested in the comparison.  The preassembled reads were generated using a seed read cutoff of 17,254 bp.  Only the polished assembly has been provided, while original data is available upon request.
 
-Some Basic Stats:
+## Statistics:
 
 Genome size:		124.6 Mb
 
