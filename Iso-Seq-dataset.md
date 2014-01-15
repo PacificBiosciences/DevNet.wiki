@@ -23,6 +23,7 @@ http://tinyurl.com/l6fg74f
 The entire polished dataset is available at http://datasets.pacb.com.s3.amazonaws.com/2013/IsoSeqHumanMCF7Transcriptome/list.html
 
 2. DESCRIPTION OF FILES
+
 IsoSeq_MCF7_polished.unimapped.fasta - Polished fasta sequences, non-chimeric only.
 
 IsoSeq_MCF7_polished.unimapped.gff - Alignment of the above to hg19.
