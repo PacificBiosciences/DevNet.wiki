@@ -29,6 +29,7 @@ http://datasets.pacb.com.s3.amazonaws.com/2014/Arabidopsis/reads/list.html
 -polished-assembly.fasta
 
        Celera® Assembler genome assembly and QUIVER polished result.
+
 -corrected.fasta
 
 All Preassembled PacBio reads for direct input into Celera Assembler
