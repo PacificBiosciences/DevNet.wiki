@@ -6,15 +6,25 @@ Assembly of the genome was performed using HGAP2 and polished with Quiver.  The 
 Some Basic Stats:
 
 Genome size:		124.6 Mb
+
 GC content:			35.91%
+
 Raw data:			15.87 Gb
+
 Assembly Coverage:	18.74x
+
 Polished Contigs:		545
+
 Max Contig Length:	13.21 Mb
+
 N50 Contig Length:	6.36 Mb
+
 Sum of Contig Lengths:	130.86 Mb
 
-2. DESCRIPTION OF FILES
+The entire polished dataset can be downloaded here:
+http://datasets.pacb.com.s3.amazonaws.com/2014/Arabidopsis/reads/list.html
+
+DESCRIPTION OF FILES
 
 -polished-assembly.fasta
        Celera® Assembler genome assembly and QUIVER polished result.
@@ -25,7 +35,7 @@ All preassembled PacBio reads for direct input into Celera Assembler with qualit
 
 
 
-3. REFERENCE
+REFERENCE
 Celera Assembler Resource:
 http://sourceforge.net/apps/mediawiki/wgs-assembler/index.php?title=Main_Page
 
