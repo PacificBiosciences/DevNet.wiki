@@ -1,9 +1,3 @@
-README  (Last Updated 12/05/2013)
-
-1. INTRODUCTION
-
-This README file describes the contents of the Iso-Seq human MCF7 dataset that was sequenced using PacBio technology.
-
 The dataset linked from this page contains the polished results of transcriptome 
 sequencing for the human MCF7 breast cancer cell line using PacBio(R) SMRT(R)Sequencing. 
 The libraries were prepared using the full-length cDNA protocol [1]. Size selection 
@@ -22,7 +16,7 @@ http://tinyurl.com/l6fg74f
 
 The entire polished dataset is available at http://datasets.pacb.com.s3.amazonaws.com/2013/IsoSeqHumanMCF7Transcriptome/list.html
 
-2. DESCRIPTION OF FILES
+DESCRIPTION OF FILES
 
 IsoSeq_MCF7_polished.unimapped.fasta - Polished fasta sequences, non-chimeric only.
 
@@ -38,7 +32,7 @@ IsoSeq_MCF7_polished.fusion.details.xlsx - An excel sheet describing the fusion 
     and literature support.  
 
 
-3. REFERENCES
+REFERENCES
 
 [1] http://www.smrtcommunity.com/Share/Protocol?id=a1q70000000HqSvAAK&strRecordTypeName=Protocol
 
