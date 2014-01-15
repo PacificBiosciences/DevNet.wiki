@@ -24,18 +24,21 @@ Sum of Contig Lengths:	130.86 Mb
 The entire polished dataset can be downloaded here:
 http://datasets.pacb.com.s3.amazonaws.com/2014/Arabidopsis/reads/list.html
 
-DESCRIPTION OF FILES
+### DESCRIPTION OF FILES
 
 -polished-assembly.fasta
+
        Celera® Assembler genome assembly and QUIVER polished result.
 -corrected.fasta
+
 All Preassembled PacBio reads for direct input into Celera Assembler
+
 -corrected.fastq
+
 All preassembled PacBio reads for direct input into Celera Assembler with quality values
 
+### REFERENCE
 
-
-REFERENCE
 Celera Assembler Resource:
 http://sourceforge.net/apps/mediawiki/wgs-assembler/index.php?title=Main_Page
 
