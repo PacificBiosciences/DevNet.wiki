@@ -5,7 +5,9 @@ Enzyme: P4 & P5
 P4-C2 and P5-C3 both collected as indicated below.
 ```
 
-Shotgun sequencing data from the Mock Community B sample from the Human Microbiome Project. These files contain the sequencing read data only, not an assembly. The data has been broken into several sets to keep the file size somewhat reasonable.
+Just as the de novo assembly of individual genomes is dramatically improved by applying the long read lengths of SMRT® Sequencing, the assembly of metagenomes should also benefit from these advances with significant improvements to delineate between members of the community. As a proof of concept to study this hypothesis, Pacific Biosciences has sequenced a mock community from the Human Microbiome Project and assembled the data using the same algorithm used to assemble single microbial genomes, [HGAP](https://github.com/PacificBiosciences/Bioinformatics-Training/wiki/HGAP).
+
+Posted here is shotgun sequencing data from the Mock Community B sample from the Human Microbiome Project. These files contain the sequencing read data only, not an assembly. The data has been broken into several sets to keep the file size somewhat reasonable. Some preliminary example results of the assembly are also shown at the bottom of the page.
 
 The mock community was obtained through BEI Resources, NIAID, NIH as part of the Human Microbiome Project: Genomic DNA from Microbial Mock Community B (Even, High Concentration), v5.1H, for Whole Genome Shotgun Sequencing, HM-276D.  http://www.beiresources.org/Catalog/otherProducts/HM-276D.aspx
 
@@ -71,3 +73,9 @@ The mock community was obtained through BEI Resources, NIAID, NIH as part of the
  <tr><td>hmp_set7</td><td>BEI high even metagenomic_</td><td>BEI high even metagenomic_bt_2</td><td>P5</td><td>C3</td><td>150</td><td>40569</td><td>181415565</td></tr>
  <tr><td>hmp_set7</td><td>BEI high even metagenomic_</td><td>BEI high even metagenomic_bt_2</td><td>P5</td><td>C3</td><td>150</td><td>35858</td><td>162613189</td></tr>
 </table>
+
+The preliminary results of this analysis are promising, and the assemblies produced generally display improved contiguity as compared to publicly available, short-read data sets and assemblies. Additionally, the use of epigenetic information to make associations between contigs may make it possible to further improve the shotgun metagenome assembly. This approach would serve as a novel validation method provided only with PacBio sequencing, which can detect epigenetic modifications during single-molecule sequencing. We expect that using methylation data to make associations between contigs will prove more reliable than other strategies, such as binning by GC content, since the methylation profiles of different species within the community should follow a fundamental biological principle to be consistent across the genome. .
+
+Some example results of the shotgun metagenome assembly are represented in the figures below. 
+
+![Assembly comparisons](https://f.cloud.github.com/assets/1156193/2045841/91a949c2-89fe-11e3-9df5-d2553d51673d.png)
