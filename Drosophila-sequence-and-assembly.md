@@ -30,7 +30,7 @@ https://s3.amazonaws.com/datasets.pacb.com/2014/Drosophila/raw/Dro6_1DEC2013_403
 
 You can download the preassembled reads as well as the final diploid assembly contigs file from the FALCON diploid assembler here: 
 ```
-https://s3.amazonaws.com/datasets.pacb.com/2014/Drosophila/dmel_FALCON_diploid_assembly.tgz
+https://s3.amazonaws.com/datasets.pacb.com/2014/Drosophila/reads/dmel_FALCON_diploid_assembly.tgz
 ```
 
 You can download preassembled reads plus the final conservative haploid assembly generated using PBcR and Celera Assembler 8.1 from the University of Maryland Center for Bioinformatics and Computational Biology [website](http://cbcb.umd.edu/software/pbcr/dmel.html) or directly via the following URL:
