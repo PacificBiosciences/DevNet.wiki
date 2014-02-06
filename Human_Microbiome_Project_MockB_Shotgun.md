@@ -76,6 +76,6 @@ The mock community was obtained through BEI Resources, NIAID, NIH as part of the
 
 The preliminary results of this analysis are promising, and the assemblies produced generally display improved contiguity as compared to publicly available, short-read data sets and assemblies. Additionally, the use of epigenetic information to make associations between contigs may make it possible to further improve the shotgun metagenome assembly. This approach would serve as a novel validation method provided only with PacBio sequencing, which can detect epigenetic modifications during single-molecule sequencing. We expect that using methylation data to make associations between contigs will prove more reliable than other strategies, such as binning by GC content, since the methylation profiles of different species within the community should follow a fundamental biological principle to be consistent across the genome. .
 
-Some example results of the shotgun metagenome assembly are represented in the figures below. 
+Some example results of the shotgun metagenome assembly are represented in the figures below, comparing PacBio preliminary results to MetaVelvet assemblies using Illumina&reg; data.
 
 ![Assembly comparisons](https://f.cloud.github.com/assets/1156193/2103225/142c5a78-8f69-11e3-9300-6635143de0f3.png)
