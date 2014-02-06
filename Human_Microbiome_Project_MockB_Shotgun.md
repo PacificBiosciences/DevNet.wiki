@@ -78,4 +78,4 @@ The preliminary results of this analysis are promising, and the assemblies produ
 
 Some example results of the shotgun metagenome assembly are represented in the figures below. 
 
-![Assembly comparisons](https://f.cloud.github.com/assets/1156193/2045841/91a949c2-89fe-11e3-9df5-d2553d51673d.png)
+![Assembly comparisons](https://f.cloud.github.com/assets/1156193/2103225/142c5a78-8f69-11e3-9300-6635143de0f3.png)
