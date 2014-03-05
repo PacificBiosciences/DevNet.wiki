@@ -9,7 +9,7 @@ Enzyme: P4
 ### Summary
 This dataset contains 11X raw and processed (mapped) reads for the the [reference OR74A strain](http://www.broadinstitute.org/annotation/genome/neurospora/GenomeDescriptions.html#NC12) of _Neurospora Crassa_.  DNA was obtained from [strain #2489](http://www.fgsc.net/scripts/StrainSearchReturnPage.asp?OrgID=3193) at the [Fungal Genetics Stock Center] (http://www.fgsc.net/).  
 
-This dataset also contains raw and processed (assembled, mapped, and annotated) reads for the T1 strain of _Neurospora Crassa_.  This data supports the findings in [this poster] (http://figshare.com/articles/ENCODE_like_study_using_PacBio_sequencing/928630) by _Yeadeon and Kim et al._ that was presented at the [Advances in Genome Biology and Technology (AGBT) Meeting] (http://www.agbt.org/) in 2014.
+This dataset also contains raw and processed (assembled, mapped, and annotated) reads for the T1 strain of _Neurospora Crassa_.  The T1 data supports the findings in [this poster] (http://figshare.com/articles/ENCODE_like_study_using_PacBio_sequencing/928630) by _Yeadeon and Kim et al._ that was presented at the [Advances in Genome Biology and Technology (AGBT) Meeting] (http://www.agbt.org/) in 2014.
 
 ### Download Dataset
 **OR74A**
