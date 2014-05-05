@@ -9,7 +9,7 @@ This pre-release version includes several new useful features for human datasets
 #### Downloads
 * [SMRT View Pre-release v2.3.0 Mac](http://files.pacb.com/software/smrtanalysis/2.3.0/smrtview-2.3.0-macos.tgz)
 * [SMRT View Pre-release v2.3.0 Linux](http://files.pacb.com/software/smrtanalysis/2.3.0/smrtview-2.3.0-linux.tgz) 
-* [SMRT View Pre-release v2.3.0 Windows 64-bit (http://files.pacb.com/software/smrtanalysis/2.3.0/smrtview-2.3.0-win64.zip)
+* [SMRT View Pre-release v2.3.0 Windows 64-bit] (http://files.pacb.com/software/smrtanalysis/2.3.0/smrtview-2.3.0-win64.zip)
 
 ### SMRT View v2.1.0 - **Released** (Standalone)
 #### Downloads
