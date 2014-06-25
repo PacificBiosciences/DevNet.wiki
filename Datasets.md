@@ -4,14 +4,14 @@ _PacBio RS II P5/C3 Sequencing Chemistry_
 * [Human 54x Sequence Coverage] (https://github.com/PacificBiosciences/DevNet/wiki/H_sapiens_54x_release)
 * [Human 10x Sequence Coverage] (https://github.com/PacificBiosciences/DevNet/wiki/H.-sapiens-10x-Sequence-Coverage-with-PacBio-data)
 * [Human microbiome mock community shotgun sequencing data](https://github.com/PacificBiosciences/DevNet/wiki/Human_Microbiome_Project_MockB_Shotgun)
-* [ Arabidopsis Sequence and Assembly (Arabidopsis thaliana Ler-0)] (https://github.com/PacificBiosciences/DevNet/wiki/Arabidopsis-P5C3)
-* [ Arabidopsis Sequence and Assembly (Arabidopsis lyrata)] (https://github.com/PacificBiosciences/DevNet/wiki/Arabidopsis-lyrata)
+* [ Arabidopsis Sequence and Assembly (_Arabidopsis thaliana_ Ler-0)] (https://github.com/PacificBiosciences/DevNet/wiki/Arabidopsis-P5C3)
+* [ Arabidopsis Sequence and Assembly (_Arabidopsis lyrata_)] (https://github.com/PacificBiosciences/DevNet/wiki/Arabidopsis-lyrata)
 * [[ Drosophila Sequence and Assembly ]]
 * [[Neurospora Crassa (Fungus) Genome, Epigenome, and Transcriptome]]
 
 _PacBio RS II P4/C2 Sequencing Chemistry_
 * [Human MCF7 Transcriptome] (https://github.com/PacificBiosciences/DevNet/wiki/Iso-Seq-Human-MCF7-Transcriptome)
-* [_Arabidopsis thaliana_ Ler-0] (https://github.com/PacificBiosciences/DevNet/wiki/A.-thaliana-%28Ler-0%29-20kb-Size-Selected-with-P4-C2) 
+* [Arabidopsis Sequence and Assembly (_Arabidopsis thaliana_ Ler-0)] (https://github.com/PacificBiosciences/DevNet/wiki/A.-thaliana-%28Ler-0%29-20kb-Size-Selected-with-P4-C2) 
 * [_E. coli_ size selected 20kb library](https://github.com/PacificBiosciences/DevNet/wiki/E.-coli-20kb-Size-Selected-Library-with-P4-C2) 
 * [_Saccharomyces cerevisiae_ W303] (https://github.com/PacificBiosciences/DevNet/wiki/Saccharomyces-cerevisiae-W303-Assembly-Contigs)  
 * [Full-length 16S Amplicons from Chunlab collaboration](https://github.com/PacificBiosciences/DevNet/wiki/Full-length-16S-amplicons-from-Chunlab-collaboration)
