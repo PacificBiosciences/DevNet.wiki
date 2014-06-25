@@ -7,6 +7,7 @@ _PacBio RS II P5/C3 Sequencing Chemistry_
 * [Human 10x Sequence Coverage] (https://github.com/PacificBiosciences/DevNet/wiki/H.-sapiens-10x-Sequence-Coverage-with-PacBio-data)
 * [Human microbiome mock community shotgun sequencing data](https://github.com/PacificBiosciences/DevNet/wiki/Human_Microbiome_Project_MockB_Shotgun)
 * [[Neurospora Crassa (Fungus) Genome, Epigenome, and Transcriptome]]
+* [ Arabidopsis Sequence and Assembly (Arabidopsis lyrata)] (https://github.com/PacificBiosciences/DevNet/wiki/Arabidopsis-lyrata)
 
 _PacBio RS II P4/C2 Sequencing Chemistry_
 * [Human MCF7 Transcriptome] (https://github.com/PacificBiosciences/DevNet/wiki/Iso-Seq-Human-MCF7-Transcriptome)
