@@ -2,7 +2,7 @@ Here are some sample datasets so that you can explore PacBio&reg; sequence data 
 
 _PacBio RS II P5/C3 Sequencing Chemistry_
 * [Human 54x Sequence Coverage] (https://github.com/PacificBiosciences/DevNet/wiki/H_sapiens_54x_release)
-* [ Arabidopsis Sequence and Assembly ] (https://github.com/PacificBiosciences/DevNet/wiki/Arabidopsis-P5C3)
+* [ Arabidopsis Sequence and Assembly (Arabidopsis thaliana Ler-0)] (https://github.com/PacificBiosciences/DevNet/wiki/Arabidopsis-P5C3)
 * [[ Drosophila Sequence and Assembly ]]
 * [Human 10x Sequence Coverage] (https://github.com/PacificBiosciences/DevNet/wiki/H.-sapiens-10x-Sequence-Coverage-with-PacBio-data)
 * [Human microbiome mock community shotgun sequencing data](https://github.com/PacificBiosciences/DevNet/wiki/Human_Microbiome_Project_MockB_Shotgun)
