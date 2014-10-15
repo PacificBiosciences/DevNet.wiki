@@ -14,6 +14,9 @@ This version includes several new useful features for human data sets. This vers
 * [SMRT View v2.3.0 Windows 64-bit] (http://files.pacb.com/software/smrtanalysis/2.3.0/smrtview_2.3.0.140936_windows.zip
 )
 
+#### Documentation
+* [SMRT View Help v2.3.0](http://files.pacb.com/software/smrtanalysis/2.3.0/doc/smrtview/help/Webhelp/SMRT_View_csh.htm) 
+
 ### SMRT View v2.1.0 - **Released** (Standalone)
 #### Downloads
 * [SMRT View v2.1.0 Mac](http://files.pacb.com/software/smrtanalysis/2.1.0/smrtview-2.1.0-macos.tgz)
