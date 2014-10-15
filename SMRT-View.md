@@ -10,8 +10,7 @@ This version includes several new useful features for human data sets, and is 10
 * [SMRT View v2.3.0 Mac](http://files.pacb.com/software/smrtanalysis/2.3.0/smrtview_2.3.0.140936_macos.gz)
 * [SMRT View v2.3.0 Linux](http://files.pacb.com/software/smrtanalysis/2.3.0/smrtview_2.3.0.140936_linux.tar.gz
 ) 
-* [SMRT View v2.3.0 Windows 64-bit] (http://files.pacb.com/software/smrtanalysis/2.3.0/smrtview_2.3.0.140936_windows.zip
-)
+* [SMRT View v2.3.0 Windows 64-bit] (http://files.pacb.com/software/smrtanalysis/2.3.0/smrtview_2.3.0.140936_windows.zip)
 
 #### Documentation
 * [SMRT View Help v2.3.0](http://files.pacb.com/software/smrtanalysis/2.3.0/doc/smrtview/help/Webhelp/SMRT_View_csh.htm) 
@@ -29,7 +28,7 @@ This version includes several new useful features for human data sets, and is 10
 
 1. Extract the contents of the compressed distribution archive:
 
-   Unzip ``smrtview-2.1.0_macos.tgz`` to your Applications folder.  **Note**: SMRT View will work **only** from the Applications folder.
+   Unzip ``smrtview_2.3.0.140936_macos.gz`` to your Applications folder.  **Note**: SMRT View will work **only** from the Applications folder.
  
 2. Start SMRT View and view data:
 
@@ -110,7 +109,7 @@ You can also modify the file and launch it directly in Terminal to open multiple
 * A minimum of 4 GB of RAM and approximately 350 MB of disk space, which includes around 250 MB for Java 7.
 
 1. Extract the contents of the compressed distribution archive:
-   Unzip ``smrtview-2.1.0_windows.zip`` to a directory on your system. 
+   Unzip ``smrtview_2.3.0.140936_windows.zip`` to a directory on your system. 
 
    **Note**: The full path of the destination directory **cannot** contain spaces. Example: ``c:\program files\pacbio`` will **not** work. 
 
