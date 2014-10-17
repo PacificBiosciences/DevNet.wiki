@@ -19,7 +19,7 @@ _PacBio RS II P4/C2 Sequencing Chemistry_
 * [_Saccharomyces cerevisiae_ W303] (https://github.com/PacificBiosciences/DevNet/wiki/Saccharomyces-cerevisiae-W303-Assembly-Contigs)  
 * [Full-length 16S Amplicons from Chunlab collaboration](https://github.com/PacificBiosciences/DevNet/wiki/Full-length-16S-amplicons-from-Chunlab-collaboration)
 * [EGFR MET Barcoded Amplicons Validation](https://github.com/PacificBiosciences/DevNet/wiki/EGFR-MET-Barcoded-Amplicons-Validation) sequenced with C2 & P4 polymerase and C2 chemistry on PacBio RS
-*  [P4-C2 384-barcoded dataset] Single SMRT cell barcoded dataset of P4-C2 sequencing of 384 mutated constructs of the Phi29 DNA Polymerase
+*  [P4-C2 384-barcoded dataset] (https://github.com/PacificBiosciences/DevNet/wiki/P4-C2 384-barcoded dataset) Single SMRT cell barcoded dataset of P4-C2 sequencing of 384 mutated constructs of the Phi29 DNA Polymerase
 
 _Earlier Chemistries:_
 * [[HBV Amplicon Sequencing]] minor variant detection sequenced with C2 polymerase and C2 chemistry on PacBio RS
