@@ -1,4 +1,3 @@
-####384-barcoded dataset:
 
 The long read lengths of PacBio’s SMRT® Sequencing enable detection of linked mutations across multiple kilobases of sequence. This feature is particularly useful in the context of protein engineering, where large numbers of similar constructs are generated routinely to explore the effects of mutations on function and stability.
 
