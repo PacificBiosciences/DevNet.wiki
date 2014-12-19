@@ -10,7 +10,7 @@ This dataset includes four SMRT Cells of multiplexed HLA amplicons using GenDx p
 * Class I HLA Amplicons:  A, B, C
 * Class II HLA Amplicons: DQB1, DRB1  
 
-More information on GenDx amplicons and the NGSgo reagent kit can be found via the link below.  Consensus sequences can be generated with SMRT Analysis Long Amplicon Analysis Protocol version 2.3. Expected amplicon sizes range from 3.1Kb to 4.8Kb. One HLA-A allele drop-out is noted in barcode lbc2--lbc2 from the primer-tailed barcode datasets.
+More information on GenDx amplicons and the NGSgo reagent kit can be found via the link below.  Consensus sequences can be generated with SMRT Analysis Long Amplicon Analysis Protocol version 2.3. Expected amplicon sizes range from 3.1Kb to 4.8Kb. One HLA-A allele drop-out is noted in barcode lbc2--lbc2 from the primer-tailed barcode dataset.
 
 ### Related Topics
 * [HLA Getting Started Guide (coming soon)]()
