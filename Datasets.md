@@ -2,6 +2,7 @@ Here are some sample datasets so that you can explore PacBio&reg; sequence data 
 
 _PacBio RS II P6/C4 Sequencing Chemistry_
 * [Caenorhabditis elegans 40x Sequence Coverage] (https://github.com/PacificBiosciences/DevNet/wiki/C.-elegans-data-set)
+* [HLA Multiplexed GenDx Amplicons HLA-A, -B, -C, -DQB1, and -DRB1](https://github.com/PacificBiosciences/DevNet/wiki/HLA-Multiplexed-GenDx-Amplicons-HLA-A-,-B,--C,--DQB1,-and--DRB1)
 
 _PacBio RS II P5/C3 Sequencing Chemistry_
 * [Human 54x Sequence Coverage] (https://github.com/PacificBiosciences/DevNet/wiki/H_sapiens_54x_release)
