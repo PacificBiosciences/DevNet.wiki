@@ -47,4 +47,6 @@ Nat Methods. 2013 Jun;10(6):563-9. doi: 10.1038/nmeth.2474. Epub 2013 May 5.
 Quiver Bioinformatics Wiki:
 https://github.com/PacificBiosciences/GenomicConsensus/blob/master/doc/HowToQuiver.rst
 
+We would like to thank Brandeis University, Waltham MA for the supply of the input DNA material. 
+
 Please also read supplemental section of the HGAP publication in Nature Methods for a better understanding of Quiver.
