@@ -13,6 +13,7 @@ This dataset includes four SMRT Cells of multiplexed HLA amplicons using GenDx p
 More information on GenDx amplicons and the NGSgo reagent kit can be found via the link below.  Consensus sequences can be generated with SMRT Analysis Long Amplicon Analysis Protocol version 2.3. Expected amplicon sizes range from 3.1Kb to 4.8Kb. One HLA-A allele drop-out is noted in barcode lbc2--lbc2 from the primer-tailed barcode dataset.
 
 ### Related Topics
+* [Amplicon Analysis Documentation](https://github.com/PacificBiosciences/SMRT-Analysis/wiki/ConsensusTools-v2.3.0-Documentation#AA)
 * [HLA Getting Started Guide (coming soon)]()
 * [PacBio Barcoding Sample Preparation](http://www.smrtcommunity.com/Share/Protocol?id=a1q70000000J4m5AAC&strRecordTypeName=Protocol)
 * [PacBio Barcoding Secondary Analysis](https://github.com/PacificBiosciences/Bioinformatics-Training/wiki/Barcoding)
