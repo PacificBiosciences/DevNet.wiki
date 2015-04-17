@@ -17,7 +17,7 @@ isoform-level clustering algorithm followed by consensus calling using Quiver.
 High-quality consensus sequences were then mapped back to the human genome (hg19) and 
 redundant transcripts were collapsed to create the polished dataset below. Additional 
 processing was done to identify fusion gene candidates. For a schematic of the 
-bioinformatics process, see [2]. 
+bioinformatics process, see [here](https://github.com/PacificBiosciences/cDNA_primer/wiki/Understanding-PacBio-transcriptome-data#isoseq). 
 
 The 2013 release dataset can be downloaded [here](http://datasets.pacb.com/2013/IsoSeqHumanMCF7Transcriptome/index.html). It contains the raw movie files for the 119 SMRT Cells as well as the final output of non-redundant, high-quality, unique transcript sequences.
 
@@ -35,7 +35,7 @@ And thus contains the final polished output from both 2013 and 2014 datasets.
 
 
 
-DESCRIPTION OF FILES
+## DESCRIPTION OF FILES
 
 IsoSeq_MCF7_2014edition_polished.unimapped.fasta - Polished fasta sequences, non-chimeric only.
 
@@ -49,13 +49,11 @@ IsoSeq_MCF7_edition_polished.fusion.gff - Alignment of the above to hg19. Each f
 
 
 
-REFERENCES
+## REFERENCES
 
-[1] http://www.smrtcommunity.com/Share/Protocol?id=a1q70000000HqSvAAK&strRecordTypeName=Protocol
+[1] [Official Iso-Seq Landing Page](pacb.com/isoseq)
 
-[2] https://www.dropbox.com/s/lpb0ov3xxkg8hef/IsoSeq_bioinformatics_draft_schematic.pdf
-
-[3] https://github.com/PacificBiosciences/cDNA_primer/wiki
+[2] [Iso-Seq GitHub Wiki](https://github.com/PacificBiosciences/cDNA_primer/wiki)
 
 ***
 
