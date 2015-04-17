@@ -56,3 +56,11 @@ REFERENCES
 [2] https://www.dropbox.com/s/lpb0ov3xxkg8hef/IsoSeq_bioinformatics_draft_schematic.pdf
 
 [3] https://github.com/PacificBiosciences/cDNA_primer/wiki
+
+***
+
+For Research Use Only. Not for use in diagnostic procedures. © Copyright 2013 - 2015, Pacific Biosciences of California, Inc. All rights reserved. These data are provided as-is and without any warranty, and Pacific Biosciences assumes no responsibility for any errors or omissions in the data provided. Use of this data is offered to individuals who understand and accept the associated terms and conditions. The data being provided is subject to change without notice. Certain notices, terms, conditions and/or use restrictions may pertain to your use of Pacific Biosciences data, products and/or third party products. Please refer to the applicable Pacific Biosciences Terms and Conditions of Sale and to the applicable license terms at http://www.pacificbiosciences.com/licenses.html. Pacific Biosciences, the Pacific Biosciences logo, PacBio, SMRT, SMRTbell, and Iso-Seq are trademarks of Pacific Biosciences. BluePippin and SageELF are trademarks of Sage Science, Inc. NGS-go and NGSengine are trademarks of GenDx. All other trademarks are the sole property of their respective owners.
+
+Visit the [PacBio Developer's Network Website](http://pacbiodevnet.com/) for the most up-to-date links to downloads, documentation and more.
+
+[Terms of Use](http://pacbiodevnet.com/Terms_of_Use.html) | [Trademarks](http://pacb.com/terms-of-use/index.html#trademarks) | [Contact Us](mailto:devnet@pacificbiosciences.com)
