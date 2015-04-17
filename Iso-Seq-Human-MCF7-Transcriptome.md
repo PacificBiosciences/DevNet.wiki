@@ -1,8 +1,16 @@
 The dataset linked from this page contains the polished results of transcriptome 
 sequencing for the human MCF7 breast cancer cell line using PacBio(R) SMRT(R)Sequencing. 
-The libraries were prepared using the full-length cDNA protocol [1]. Size selection 
-was performed using agarose gel cutting at 1-2 kb, 2-3 kb, and > 3 kb. Sequencing was 
-done using P4-C2 chemistry and 2-hour movies. 
+The libraries were prepared using the full-length cDNA protocol [1]. 
+
+There are two releases to the MCF7 dataset. The initial release is the 2013 release done using:
+* agarose gel cutting 1 - 2 kb, 2 - 3 kb, 3 - 6 kb; also no size selection
+* P4-C2 chemistry; 2 hour movies
+* total of 119 SMRT Cells
+
+A second release is the 2014 release (called so because sequenced in 2014) using:
+* Sage ELF system size selection 1 - 2 kb, 2 - 3 kb, 3 - 5 kb, 5 - 10 kb
+* P6-C4 chemistry; 4 hour movies
+* total of 28 SMRT Cells
 
 To obtain a non-redundant, high-quality, full-length set of transcripts, we applied an 
 isoform-level clustering algorithm followed by consensus calling using Quiver. 
@@ -11,27 +19,34 @@ redundant transcripts were collapsed to create the polished dataset below. Addit
 processing was done to identify fusion gene candidates. For a schematic of the 
 bioinformatics process, see [2]. 
 
+The 2013 release dataset can be downloaded [here](http://datasets.pacb.com/2013/IsoSeqHumanMCF7Transcriptome/index.html). It contains the raw movie files for the 119 SMRT Cells as well as the final output of non-redundant, high-quality, unique transcript sequences.
+
+The 2014 release dataset can be downloaded [here](http://datasets.pacb.com/2014/IsoSeqHumanMCF7Transcriptome/index.html). It contains the raw movie files for the additional 28 SMRT Cells. The final output files (filename starting with **IsoSeq_MCF7_2014edition_polished**), however, is the combined output of both the 2013 and 2014 sequencing results.
+
 
 A public UCSC browser track containing the GFF files from below is available:
-http://tinyurl.com/l6fg74f
+http://genome.ucsc.edu/cgi-bin/hgTracks?hgS_doOtherUser=submit&hgS_otherUserName=Magdoll&hgS_otherUserSessionName=2015_MCF7
 
-The entire polished dataset can be found here:
-http://datasets.pacb.com.s3.amazonaws.com/2013/IsoSeqHumanMCF7Transcriptome/list.html
+This GFF track contains the two following GFF files:
+* IsoSeq_MCF7_2014edition_polished.unimapped.gff
+* IsoSeq_MCF7_2014edition_polished.fusion.gff
+
+And thus contains the final polished output from both 2013 and 2014 datasets.
+
+
 
 DESCRIPTION OF FILES
 
-IsoSeq_MCF7_polished.unimapped.fasta - Polished fasta sequences, non-chimeric only.
+IsoSeq_MCF7_2014edition_polished.unimapped.fasta - Polished fasta sequences, non-chimeric only.
 
-IsoSeq_MCF7_polished.unimapped.gff - Alignment of the above to hg19.
+IsoSeq_MCF7_2014edition_polished.unimapped.gff - Alignment of the above to hg19.
 
-IsoSeq_MCF7_polished.fusion.fasta - Polished fasta sequences.
+IsoSeq_MCF7_2014edition_polished.fusion.fasta - Polished fasta sequences.
 
-IsoSeq_MCF7_polished.fusion.gff - Alignment of the above to hg19. Each fusion candidate 
+IsoSeq_MCF7_edition_polished.fusion.gff - Alignment of the above to hg19. Each fusion candidate 
     is named using the format <gene1>+<gene2> followed by the suffix _1, _2, to allow 
     proper loading the UCSC browser track.
 
-IsoSeq_MCF7_polished.fusion.details.xlsx - An excel sheet describing the fusion candidates
-    and literature support.  
 
 
 REFERENCES
@@ -40,5 +55,4 @@ REFERENCES
 
 [2] https://www.dropbox.com/s/lpb0ov3xxkg8hef/IsoSeq_bioinformatics_draft_schematic.pdf
 
-
-
+[3] https://github.com/PacificBiosciences/cDNA_primer/wiki
