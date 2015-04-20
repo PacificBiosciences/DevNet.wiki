@@ -1,5 +1,5 @@
 The dataset linked from this page contains the polished results of transcriptome 
-sequencing for the human MCF7 breast cancer cell line using PacBio® SMRT® Sequencing. 
+sequencing for the human MCF7 breast cancer cell line using PacBio® SMRT® Sequencing and Iso-Seq™ Analysis. 
 The libraries were prepared using the full-length cDNA protocol [1]. 
 
 There are two releases to the MCF7 dataset. The initial release is the 2013 release done using:
