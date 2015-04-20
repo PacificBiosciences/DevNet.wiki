@@ -28,28 +28,25 @@ A public UCSC browser track containing the GFF files from below is available:
 http://genome.ucsc.edu/cgi-bin/hgTracks?hgS_doOtherUser=submit&hgS_otherUserName=Magdoll&hgS_otherUserSessionName=2015_MCF7
 
 This GFF track contains the two following GFF files:
-* IsoSeq_MCF7_2014edition_polished.unimapped.gff
-* IsoSeq_MCF7_2014edition_polished.fusion.gff
+* ``IsoSeq_MCF7_2014edition_polished.unimapped.gff``
+* ``IsoSeq_MCF7_2014edition_polished.fusion.gff``
 
 And thus contains the final polished output from both 2013 and 2014 datasets.
 
 
+## Description of Files
 
-## DESCRIPTION OF FILES
+``IsoSeq_MCF7_2014edition_polished.unimapped.fasta`` - Polished fasta sequences, non-chimeric only.
 
-IsoSeq_MCF7_2014edition_polished.unimapped.fasta - Polished fasta sequences, non-chimeric only.
+``IsoSeq_MCF7_2014edition_polished.unimapped.gff`` - Alignment of the above to hg19.
 
-IsoSeq_MCF7_2014edition_polished.unimapped.gff - Alignment of the above to hg19.
+``IsoSeq_MCF7_2014edition_polished.fusion.fasta`` - Polished fasta sequences.
 
-IsoSeq_MCF7_2014edition_polished.fusion.fasta - Polished fasta sequences.
-
-IsoSeq_MCF7_edition_polished.fusion.gff - Alignment of the above to hg19. Each fusion candidate 
+``IsoSeq_MCF7_edition_polished.fusion.gff - Alignment of the above to hg19. Each fusion candidate 
     is named using the format <gene1>+<gene2> followed by the suffix _1, _2, to allow 
     proper loading the UCSC browser track.
 
-
-
-## REFERENCES
+## References
 
 [1] [Official Iso-Seq Landing Page](pacb.com/isoseq)
 
