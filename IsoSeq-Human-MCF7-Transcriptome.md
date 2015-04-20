@@ -36,13 +36,13 @@ And thus contains the final polished output from both 2013 and 2014 datasets.
 
 ## Description of Files
 
-``IsoSeq_MCF7_2014edition_polished.unimapped.fasta`` - Polished fasta sequences, non-chimeric only.
+* ``IsoSeq_MCF7_2014edition_polished.unimapped.fasta`` - Polished fasta sequences, non-chimeric only.
 
-``IsoSeq_MCF7_2014edition_polished.unimapped.gff`` - Alignment of the above to hg19.
+* ``IsoSeq_MCF7_2014edition_polished.unimapped.gff`` - Alignment of the above to hg19.
 
-``IsoSeq_MCF7_2014edition_polished.fusion.fasta`` - Polished fasta sequences.
+* ``IsoSeq_MCF7_2014edition_polished.fusion.fasta`` - Polished fasta sequences.
 
-``IsoSeq_MCF7_edition_polished.fusion.gff - Alignment of the above to hg19. Each fusion candidate 
+* ``IsoSeq_MCF7_edition_polished.fusion.gff`` - Alignment of the above to hg19. Each fusion candidate 
     is named using the format <gene1>+<gene2> followed by the suffix _1, _2, to allow 
     proper loading the UCSC browser track.
 
