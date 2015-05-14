@@ -7,7 +7,7 @@ There are two releases to the MCF7 dataset. The initial release is the 2013 rele
 * P4-C2 chemistry; 2 hour movies
 * total of 119 SMRT Cells
 
-A second release is the 2014 release (called so because sequenced in 2014) using:
+A second release is the 2015 release using:
 * SageELF® system size selection 1 - 2 kb, 2 - 3 kb, 3 - 5 kb, 5 - 10 kb
 * P6-C4 chemistry; 4 hour movies
 * total of 28 SMRT Cells
@@ -21,26 +21,26 @@ bioinformatics process, see [here](https://github.com/PacificBiosciences/cDNA_pr
 
 The 2013 release dataset can be downloaded [here](http://datasets.pacb.com/2013/IsoSeqHumanMCF7Transcriptome/index.html). It contains the raw movie files for the 119 SMRT Cells as well as the final output of non-redundant, high-quality, unique transcript sequences.
 
-The 2014 release dataset can be downloaded [here](http://datasets.pacb.com/2014/IsoSeqHumanMCF7Transcriptome/index.html). It contains the raw movie files for the additional 28 SMRT Cells. The final output files (file name starting with ``IsoSeq_MCF7_2014edition_polished``), however, is the combined output of both the 2013 and 2014 sequencing results.
+The 2015 release dataset can be downloaded [here](http://datasets.pacb.com/2014/IsoSeqHumanMCF7Transcriptome/index.html). It contains the raw movie files for the additional 28 SMRT Cells. The final output files (file name starting with ``IsoSeq_MCF7_2015edition_polished``), however, is the combined output of both releases.
 
 
 A public UCSC browser track containing the GFF files from below is available:
 http://genome.ucsc.edu/cgi-bin/hgTracks?hgS_doOtherUser=submit&hgS_otherUserName=Magdoll&hgS_otherUserSessionName=2015_MCF7
 
 This GFF track contains the two following GFF files:
-* ``IsoSeq_MCF7_2014edition_polished.unimapped.gff``
-* ``IsoSeq_MCF7_2014edition_polished.fusion.gff``
+* ``IsoSeq_MCF7_2015edition_polished.unimapped.gff``
+* ``IsoSeq_MCF7_2015edition_polished.fusion.gff``
 
 And thus contains the final polished output from both 2013 and 2014 datasets.
 
 
 ## Description of Files
 
-* ``IsoSeq_MCF7_2014edition_polished.unimapped.fasta`` - Polished fasta sequences, non-chimeric only.
+* ``IsoSeq_MCF7_2015edition_polished.unimapped.fasta`` - Polished fasta sequences, non-chimeric only.
 
-* ``IsoSeq_MCF7_2014edition_polished.unimapped.gff`` - Alignment of the above to hg19.
+* ``IsoSeq_MCF7_2015edition_polished.unimapped.gff`` - Alignment of the above to hg19.
 
-* ``IsoSeq_MCF7_2014edition_polished.fusion.fasta`` - Polished fasta sequences.
+* ``IsoSeq_MCF7_2015edition_polished.fusion.fasta`` - Polished fasta sequences.
 
 * ``IsoSeq_MCF7_edition_polished.fusion.gff`` - Alignment of the above to hg19. Each fusion candidate 
     is named using the format <gene1>+<gene2> followed by the suffix _1, _2, to allow 
