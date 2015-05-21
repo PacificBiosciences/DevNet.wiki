@@ -35,6 +35,8 @@ To access the dataset, please navigate to http://datasets.pacb.com/2014/Human54x
 To reference the blog post, please visit http://blog.pacificbiosciences.com/2014/02/data-release-54x-long-read-coverage-for.html
  
 To download, you can use wget or curl to go through the list of the file. For example, to download it with bash, save the list as file file_list and you can use a simple loop to download the files:
+```
 for f in `cat file_list`;do wget $f;done.
+```
 
 Please contact us via twitter @PacBio. We appreciate if you could follow us on twitter so that we can direct message in response. 
