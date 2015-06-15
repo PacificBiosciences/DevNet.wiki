@@ -9,7 +9,7 @@ There are two releases to the MCF7 dataset. The initial release is the 2013 rele
 
 A second release is the 2015 release using:
 * SageELF® system size selection 1 - 2 kb, 2 - 3 kb, 3 - 5 kb, 5 - 10 kb
-* P6-C4 chemistry; 4 hour movies
+* P5-C3 chemistry; 4 hour movies
 * total of 28 SMRT Cells
 
 To obtain a non-redundant, high-quality, full-length set of transcripts, we applied an 
