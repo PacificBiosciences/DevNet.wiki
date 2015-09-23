@@ -18,7 +18,7 @@ Software categories:
 Detailed information on Large Genome Assembly with PacBio Long Reads is published [here]( https://github.com/PacificBiosciences/Bioinformatics-Training/wiki/Large-Genome-Assembly-with-PacBio-Long-Reads)
 
 * [Falcon](https://github.com/PacificBiosciences/falcon): An experimental diploid assembler, tested on ~100 Mb genomes
-* [MHAP]( http://mhap.readthedocs.org/en/stable/): MHAP (pronounced MAP) is a reference implementation of a probabilistic sequence overlapping algorithm. Designed to efficiently detect all overlaps between noisy long-read sequence data. It efficiently estimates Jaccard similarity by compressing sequences to their representative fingerprints composed on min-mers (minimum k-mer).
+* [MHAP]( http://mhap.readthedocs.org/en/stable/): This is a reference implementation of a probabilistic sequence overlapping algorithm. Designed to efficiently detect all overlaps between noisy long-read sequence data. It efficiently estimates Jaccard similarity by compressing sequences to their representative fingerprints composed on min-mers (minimum k-mer).
 * [HGAP](https://github.com/PacificBiosciences/Bioinformatics-Training/wiki/HGAP): hierarchical genome assembler for PacBio long reads only. Bundled in SMRT Analysis since v1.4
 * [HBAR-DTK](https://github.com/PacificBiosciences/HBAR-DTK): Hierarchical-Based AssembleR Development ToolKit, recommended for advanced users only
 * [ALLORA](https://github.com/PacificBiosciences/Bioinformatics-Training/wiki/ALLORA): a long read assembler for PacBio long reads alone. Available only in SMRT Analysis. Since v1.0.
