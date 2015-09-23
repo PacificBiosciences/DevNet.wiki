@@ -14,7 +14,7 @@ Software categories:
 * [Frameworks and APIs](#frameworks)
 
 
-### <a name="denovo"></a> _De novo_ assembly
+## <a name="denovo"></a> _De novo_ assembly
 Detailed information on Large Genome Assembly with PacBio Long Reads is published [here]( https://github.com/PacificBiosciences/Bioinformatics-Training/wiki/Large-Genome-Assembly-with-PacBio-Long-Reads)
 
 * [Falcon](https://github.com/PacificBiosciences/falcon): an experimental diploid assembler, tested on ~100 Mb genomes
