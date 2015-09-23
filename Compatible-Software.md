@@ -26,6 +26,7 @@ Detailed information on Large Genome Assembly with PacBio Long Reads is publishe
 * [ALLPATHS-LG](http://www.broadinstitute.org/software/allpaths-lg/blog/): hybrid assembler for PacBio long reads plus Illumina mate pairs plus Illumina jumping libraries
 * [AHA](https://github.com/PacificBiosciences/Bioinformatics-Training/wiki/AHA): a hybrid assembler to scaffold existing contigs and fill gaps. Available only in SMRT Analysis. Since v1.0
 * [ALLORA](https://github.com/PacificBiosciences/Bioinformatics-Training/wiki/ALLORA): a long read assembler for PacBio long reads alone. Available only in SMRT Analysis. Since v1.0.
+* [Celera® Assembler](http://sourceforge.net/projects/wgs-assembler/): Celera® Assembler 8.1 now offers a way to directly assemble subreads
 * [SPAdes](http://bioinf.spbau.ru/spades) True hybrid assembler, PacBio with Illumina or Ion Torrent; small(er) genomes only
 
 ### <a name="aligners"></a> Reference-based alignment
