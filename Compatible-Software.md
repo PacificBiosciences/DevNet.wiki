@@ -17,7 +17,7 @@ Software categories:
 ### <a name="denovo"></a> _De novo_ assembly
 Detailed information on Large Genome Assembly with PacBio Long Reads is published [here]( https://github.com/PacificBiosciences/Bioinformatics-Training/wiki/Large-Genome-Assembly-with-PacBio-Long-Reads)
 
-* [Falcon](https://github.com/PacificBiosciences/falcon):an experimental diploid assembler, tested on ~100 Mb genomes
+* [Falcon](https://github.com/PacificBiosciences/falcon): an experimental diploid assembler, tested on ~100 Mb genomes
 * [HGAP](https://github.com/PacificBiosciences/Bioinformatics-Training/wiki/HGAP): hierarchical genome assembler for PacBio long reads only. Bundled in SMRT Analysis since v1.4
 * [HBAR-DTK](https://github.com/PacificBiosciences/HBAR-DTK): Hierarchical-Based AssembleR Development ToolKit, recommended for advanced users only
 * [PBJelly](http://sourceforge.net/projects/pb-jelly/): gap filling for large genomes
