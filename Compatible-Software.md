@@ -6,7 +6,7 @@ Software categories:
 * [De novo assembly](#denovo)
 * [Reference-based alignment](#aligners)
 * [Consensus and variant calling](#variants)
-* [cDNA analysis](#cdna)
+* [RNA analysis](#RNA)
 * [Epigenetic base modifications and methylation](#basemods)
 * [Barcoding](#barcoding)
 * [Genome Browsers](#browsers)
@@ -41,7 +41,7 @@ Detailed information on Large Genome Assembly with PacBio Long Reads is publishe
 * [LoFreq](http://csb5.github.io/lofreq/): Low frequency variant caller. Recommended to switch off BAQ computation with -B. Calls all known mutations in
 [the HBV amplicons data-set](https://github.com/PacificBiosciences/DevNet/wiki/HBV-amplicon-sequencing) without false positives starting from 1.15% AF.
 
-### <a name="cdna"></a> cDNA Analysis
+### <a name="RNA"></a> RNA Analysis
 * [LSC](http://www.stanford.edu/~kinfai/LSC/LSC.html): long read error correction, demonstrated for cDNA analysis
 * [GMAP](https://github.com/julian-gehring/GMAP-GSNAP): Genomic Mapping and Alignment Program for mRNA and EST Sequences; bundled in SMRT Analysis from v1.4.0
 * [BLAT](http://genome.ucsc.edu/FAQ/FAQblat.html): UCSC mapping tool, available online and for download
