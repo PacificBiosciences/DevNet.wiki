@@ -13,10 +13,6 @@ Software categories:
 * [Run QC](#qc)
 * [Frameworks and APIs](#frameworks)
 
-### <a name="qc"></a> Run QC
-* [PacBioEDA](https://github.com/TomSkelly/PacBioEDA): QC tools and scripts
-* [FastQC](http://www.bioinformatics.bbsrc.ac.uk/projects/fastqc/): from the Celera Assembler team
-* [stsPlots.R](https://github.com/PacificBiosciences/stsPlots): R package to generate plots for troubleshooting
 
 ### <a name="denovo"></a> _De novo_ assembly
 * [HGAP](https://github.com/PacificBiosciences/Bioinformatics-Training/wiki/HGAP): hierarchical genome assembler for PacBio long reads only. Bundled in SMRT Analysis since v1.4
@@ -33,15 +29,6 @@ Software categories:
 * [BLASR](https://github.com/PacificBiosciences/blasr): bundled in SMRT Analysis from v1.0
 * [bwa-sw](http://bio-bwa.sourceforge.net/): Burrows-Wheeler aligner with Smith-Waterman 
 
-### <a name="cdna"></a> cDNA Analysis
-* [LSC](http://www.stanford.edu/~kinfai/LSC/LSC.html): long read error correction, demonstrated for cDNA analysis
-* [GMAP](https://github.com/julian-gehring/GMAP-GSNAP): Genomic Mapping and Alignment Program for mRNA and EST Sequences; bundled in SMRT Analysis from v1.4.0
-* [BLAT](http://genome.ucsc.edu/FAQ/FAQblat.html): UCSC mapping tool, available online and for download
-* [SIMsim4](http://sibsim4.sourceforge.net/): scaled up version of [sim4](http://www.genome.org/cgi/content/full/8/9/967), a transcript aligner
-
-### <a name="barcoding"></a> Barcoding
-* [PBBarcode](https://github.com/PacificBiosciences/DevNet/wiki/Find-Barcodes-in-CCS-Reads): Barcode sequences and Python scripts. Replaced by barcode scripts in SMRT Analysis v1.4.
-
 ### <a name="variants"></a> Consensus and variant calling
 * [Quiver](https://github.com/PacificBiosciences/GenomicConsensus): bundled in SMRT Analysis from v1.4
 * [GATK Haplotype Caller](http://www.broadinstitute.org/gatk/gatkdocs/org_broadinstitute_sting_gatk_walkers_haplotypecaller_HaplotypeCaller.html): may require some parameter tweaking
@@ -49,16 +36,30 @@ Software categories:
 * [LoFreq](http://csb5.github.io/lofreq/): Low frequency variant caller. Recommended to switch off BAQ computation with -B. Calls all known mutations in
 [the HBV amplicons data-set](https://github.com/PacificBiosciences/DevNet/wiki/HBV-amplicon-sequencing) without false positives starting from 1.15% AF.
 
+### <a name="cdna"></a> cDNA Analysis
+* [LSC](http://www.stanford.edu/~kinfai/LSC/LSC.html): long read error correction, demonstrated for cDNA analysis
+* [GMAP](https://github.com/julian-gehring/GMAP-GSNAP): Genomic Mapping and Alignment Program for mRNA and EST Sequences; bundled in SMRT Analysis from v1.4.0
+* [BLAT](http://genome.ucsc.edu/FAQ/FAQblat.html): UCSC mapping tool, available online and for download
+* [SIMsim4](http://sibsim4.sourceforge.net/): scaled up version of [sim4](http://www.genome.org/cgi/content/full/8/9/967), a transcript aligner
+
 ### <a name="basemods"></a> Epigenetic base modifications and methylation
 * [R-kinetics](https://github.com/PacificBiosciences/R-kinetics): R package for kinetic analysis
 * [MotifMaker](https://github.com/PacificBiosciences/MotifMaker): bundled in SMRT Analysis since v1.3.3
 * [motif-finding](https://github.com/PacificBiosciences/motif-finding): R code for motif analysis
 * [kineticsTools](https://github.com/PacificBiosciences/kineticsTools): Python code for kinetic analysis
 
+### <a name="barcoding"></a> Barcoding
+* [PBBarcode](https://github.com/PacificBiosciences/DevNet/wiki/Find-Barcodes-in-CCS-Reads): Barcode sequences and Python scripts. Replaced by barcode scripts in SMRT Analysis v1.4.
+
 ### <a name="browsers"></a> Genome Browsers
 * [SMRT View](SMRT-View): PacBio's Genome Browser for SMRT Sequencing data. Explore and interact with Resequencing, _De novo_, Base Modification and Identification, Motif Analysis, cDNA, Single Molecule and Barcoding experiment results
 * [IGV](http://www.broadinstitute.org/igv/): Integrative Genome Viewer from the Broad Institute
 * [Tablet](http://bioinf.scri.ac.uk/tablet/): Next Generation Sequence Assembly Visualization
+
+### <a name="qc"></a> Run QC
+* [PacBioEDA](https://github.com/TomSkelly/PacBioEDA): QC tools and scripts
+* [FastQC](http://www.bioinformatics.bbsrc.ac.uk/projects/fastqc/): from the Celera Assembler team
+* [stsPlots.R](https://github.com/PacificBiosciences/stsPlots): R package to generate plots for troubleshooting
 
 ### <a name="frameworks"></a> Frameworks and APIs
 * [pbh5tools](https://github.com/PacificBiosciences/PacBioFx/tree/master/tools/pbh5tools): Python file APIs and scripts for accessing PacBio base files (bas.h5) and alignment files (cmp.h5)
