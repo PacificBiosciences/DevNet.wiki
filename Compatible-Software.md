@@ -8,9 +8,7 @@ Software categories:
 * [Consensus and variant calling](#variants)
 * [cDNA analysis](#cdna)
 * [Epigenetic base modifications and methylation](#basemods)
-
 * [Barcoding](#barcoding)
-
 * [Genome Browsers](#browsers)
 * [Run QC](#qc)
 * [Frameworks and APIs](#frameworks)
