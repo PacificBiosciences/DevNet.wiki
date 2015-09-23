@@ -3,14 +3,16 @@ The following software packages are known to be compatible with PacBio&reg; data
 Know of any other open source software for PacBio data? [Email us](mailto:devnet@pacificbiosciences.com).
 
 Software categories:
-* [Run QC](#qc)
 * [De novo assembly](#denovo)
 * [Reference-based alignment](#aligners)
-* [cDNA analysis](#cdna)
-* [Barcoding](#barcoding)
 * [Consensus and variant calling](#variants)
+* [cDNA analysis](#cdna)
 * [Epigenetic base modifications and methylation](#basemods)
+
+* [Barcoding](#barcoding)
+
 * [Genome Browsers](#browsers)
+* [Run QC](#qc)
 * [Frameworks and APIs](#frameworks)
 
 ### <a name="qc"></a> Run QC
