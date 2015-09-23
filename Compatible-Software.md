@@ -19,10 +19,10 @@ Detailed information on Large Genome Assembly with PacBio Long Reads is publishe
 
 * [Falcon](https://github.com/PacificBiosciences/falcon): An experimental diploid assembler, tested on ~100 Mb genomes
 * [MHAP]( http://mhap.readthedocs.org/en/stable/): MHAP (pronounced MAP) is a reference implementation of a probabilistic sequence overlapping algorithm. Designed to efficiently detect all overlaps between noisy long-read sequence data. It efficiently estimates Jaccard similarity by compressing sequences to their representative fingerprints composed on min-mers (minimum k-mer).
-* [HGAP](https://github.com/PacificBiosciences/Bioinformatics-Training/wiki/HGAP): hierarchical genome assembler for PacBio long reads only. Bundled in SMRT Analysis since v1.4
+* [HGAP](https://github.com/PacificBiosciences/Bioinformatics-Training/wiki/HGAP): Hierarchical genome assembler for PacBio long reads only. Bundled in SMRT Analysis since v1.4
 * [HBAR-DTK](https://github.com/PacificBiosciences/HBAR-DTK): Hierarchical-Based AssembleR Development ToolKit, recommended for advanced users only
 * [MIRA](http://sourceforge.net/apps/mediawiki/mira-assembler/index.php?title=Main_Page): _de novo_ assembler
-* [ALLPATHS-LG](http://www.broadinstitute.org/software/allpaths-lg/blog/): hybrid assembler for PacBio long reads plus Illumina mate pairs plus Illumina jumping libraries
+* [ALLPATHS-LG](http://www.broadinstitute.org/software/allpaths-lg/blog/): Hybrid assembler for PacBio long reads plus Illumina mate pairs plus Illumina jumping libraries
 * [ALLORA](https://github.com/PacificBiosciences/Bioinformatics-Training/wiki/ALLORA): a long read assembler for PacBio long reads alone. Available only in SMRT Analysis. Since v1.0.
 * [Celera® Assembler](http://sourceforge.net/projects/wgs-assembler/): Celera® Assembler 8.1 now offers a way to directly assemble subreads
 * [Sprai](http://zombie.cb.k.u-tokyo.ac.jp/sprai/index.html): A preassembly-based assembler that aims to generate longer contigs
