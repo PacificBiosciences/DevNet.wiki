@@ -28,6 +28,7 @@ Detailed information on Large Genome Assembly with PacBio Long Reads is publishe
 * [ALLORA](https://github.com/PacificBiosciences/Bioinformatics-Training/wiki/ALLORA): a long read assembler for PacBio long reads alone. Available only in SMRT Analysis. Since v1.0.
 * [Celera® Assembler](http://sourceforge.net/projects/wgs-assembler/): Celera® Assembler 8.1 now offers a way to directly assemble subreads
 * [SPAdes](http://bioinf.spbau.ru/spades) True hybrid assembler, PacBio with Illumina or Ion Torrent; small(er) genomes only
+* [Sprai](http://zombie.cb.k.u-tokyo.ac.jp/sprai/index.html): A preassembly-based assembler that aims to generate longer contigs
 
 ### <a name="aligners"></a> Reference-based alignment
 * [BLASR](https://github.com/PacificBiosciences/blasr): bundled in SMRT Analysis from v1.0
