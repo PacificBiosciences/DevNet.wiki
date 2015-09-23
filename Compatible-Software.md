@@ -17,18 +17,24 @@ Software categories:
 ### <a name="denovo"></a> _De novo_ assembly
 Detailed information on Large Genome Assembly with PacBio Long Reads is published [here]( https://github.com/PacificBiosciences/Bioinformatics-Training/wiki/Large-Genome-Assembly-with-PacBio-Long-Reads)
 
-* [Falcon](https://github.com/PacificBiosciences/falcon): an experimental diploid assembler, tested on ~100 Mb genomes
+* [Falcon](https://github.com/PacificBiosciences/falcon): An experimental diploid assembler, tested on ~100 Mb genomes
+* [MHAP]( http://mhap.readthedocs.org/en/stable/): MHAP (pronounced MAP) is a reference implementation of a probabilistic sequence overlapping algorithm. Designed to efficiently detect all overlaps between noisy long-read sequence data. It efficiently estimates Jaccard similarity by compressing sequences to their representative fingerprints composed on min-mers (minimum k-mer).
 * [HGAP](https://github.com/PacificBiosciences/Bioinformatics-Training/wiki/HGAP): hierarchical genome assembler for PacBio long reads only. Bundled in SMRT Analysis since v1.4
 * [HBAR-DTK](https://github.com/PacificBiosciences/HBAR-DTK): Hierarchical-Based AssembleR Development ToolKit, recommended for advanced users only
-* [PBJelly](http://sourceforge.net/projects/pb-jelly/): gap filling for large genomes
-* [pacBioToCA + Celera&reg; Assembler](https://github.com/PacificBiosciences/Bioinformatics-Training/wiki/pacBioToCA): scalable hybrid assembly to combine PacBio long reads with Illumina&reg;, 454, Sanger, Ion Torrent or CCS. Bundled in SMRT Analysis from v1.3.3
 * [MIRA](http://sourceforge.net/apps/mediawiki/mira-assembler/index.php?title=Main_Page): _de novo_ assembler
 * [ALLPATHS-LG](http://www.broadinstitute.org/software/allpaths-lg/blog/): hybrid assembler for PacBio long reads plus Illumina mate pairs plus Illumina jumping libraries
-* [AHA](https://github.com/PacificBiosciences/Bioinformatics-Training/wiki/AHA): a hybrid assembler to scaffold existing contigs and fill gaps. Available only in SMRT Analysis. Since v1.0
 * [ALLORA](https://github.com/PacificBiosciences/Bioinformatics-Training/wiki/ALLORA): a long read assembler for PacBio long reads alone. Available only in SMRT Analysis. Since v1.0.
 * [Celera® Assembler](http://sourceforge.net/projects/wgs-assembler/): Celera® Assembler 8.1 now offers a way to directly assemble subreads
-* [SPAdes](http://bioinf.spbau.ru/spades) True hybrid assembler, PacBio with Illumina or Ion Torrent; small(er) genomes only
 * [Sprai](http://zombie.cb.k.u-tokyo.ac.jp/sprai/index.html): A preassembly-based assembler that aims to generate longer contigs
+* [PBcR self-correction]( http://sourceforge.net/projects/wgs-assembler/#Self-Correction_With_C2_Sequences_.28or_newer.29): A mode within PBcR (aka pacBioToCA) to do self-correction in the same style as HGAP. Celera® Assembler 8.2 uses the MHAP algorithm for faster overlap calculation during the self-correction phase.
+* [pacBioToCA + Celera&reg; Assembler](https://github.com/PacificBiosciences/Bioinformatics-Training/wiki/pacBioToCA): A scalable hybrid assembly to combine PacBio long reads with Illumina&reg;, 454, Sanger, Ion Torrent or CCS. Bundled in SMRT Analysis from v1.3.3
+* [ECTools]( https://github.com/jgurtowski/ectools): A set of tools for hybrid assembly. It that contigs instead of short reads for correction.
+* [SPAdes](http://bioinf.spbau.ru/spades): True hybrid assembler, PacBio with Illumina or Ion Torrent; small(er) genomes only
+* [Cerulean]( http://sourceforge.net/projects/ceruleanassembler/): Ceruleanis a hybrid assembly. It starts with an assembly graph from Abyss and extends contigs by resolving bubbles in the graph using PacBio long reads. Was successfully run on genomes <100 Mb.
+* [dbg2olc]( https://sites.google.com/site/dbg2olc/): dbg2olc is a hybrid assembly which uses Illumina contigs as anchors to build an overlap graph with PacBio reads, allowing very fast performance
+* [AHA](https://github.com/PacificBiosciences/Bioinformatics-Training/wiki/AHA): A hybrid assembler to scaffold existing contigs and fill gaps. Available only in SMRT Analysis. Since v1.0
+* [PBJelly 2](http://sourceforge.net/projects/pb-jelly/): Gap filling and scaffolding for large genomes
+
 
 ### <a name="aligners"></a> Reference-based alignment
 * [BLASR](https://github.com/PacificBiosciences/blasr): bundled in SMRT Analysis from v1.0
