@@ -36,6 +36,11 @@ Detailed information on Large Genome Assembly with PacBio Long Reads is publishe
 * [PBJelly 2](http://sourceforge.net/projects/pb-jelly/): Gap filling and scaffolding for large genomes
 * [MIRA](http://sourceforge.net/apps/mediawiki/mira-assembler/index.php?title=Main_Page): _de novo_ assembler
 
+* [Parliament]( http://sourceforge.net/projects/parliamentsv/): A Structural Variation Tool. Why ask a single sv-detection approach to find every variant when you can have a parliament of tools deciding?
+
+Publication about the algorithm and “…the first long-read characterization of structural variation in a diploid human personal genome…” (HS1011)  Assessing structural variation in a personal genome—towards a human reference diploid genome
+  [here]( http://www.biomedcentral.com/1471-2164/16/286)
+
 
 ### <a name="aligners"></a> Reference-based alignment
 * [BLASR](https://github.com/PacificBiosciences/blasr): bundled in SMRT Analysis from v1.0
