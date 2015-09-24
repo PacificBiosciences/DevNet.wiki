@@ -4,6 +4,7 @@ Know of any other open source software for PacBio data? [Email us](mailto:devnet
 
 Software categories:
 * [De novo assembly](#denovo)
+* [Structural Variations Detection](#svdetection)
 * [Reference-based alignment](#aligners)
 * [Consensus and variant calling](#variants)
 * [RNA analysis](#RNA)
