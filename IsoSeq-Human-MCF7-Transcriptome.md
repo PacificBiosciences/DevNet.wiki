@@ -19,9 +19,9 @@ redundant transcripts were collapsed to create the polished dataset below. Addit
 processing was done to identify fusion gene candidates. For a schematic of the 
 bioinformatics process, see [here](https://github.com/PacificBiosciences/cDNA_primer/wiki/Understanding-PacBio-transcriptome-data#isoseq). 
 
-The 2013 release dataset can be downloaded [here](http://datasets.pacb.com/2013/IsoSeqHumanMCF7Transcriptome/index.html). It contains the raw movie files for the 119 SMRT Cells as well as the final output of non-redundant, high-quality, unique transcript sequences.
+The 2013 release dataset can be downloaded [here](http://datasets.pacb.com.s3.amazonaws.com/2013/IsoSeqHumanMCF7Transcriptome/list.html). It contains the raw movie files for the 119 SMRT Cells as well as the final output of non-redundant, high-quality, unique transcript sequences.
 
-The 2015 release dataset can be downloaded [here](http://datasets.pacb.com/2014/IsoSeqHumanMCF7Transcriptome/index.html). It contains the raw movie files for the additional 28 SMRT Cells. The final output files (file name starting with ``IsoSeq_MCF7_2015edition_polished``), however, is the combined output of both releases.
+The 2015 release dataset can be downloaded [here](http://datasets.pacb.com.s3.amazonaws.com/2015/IsoSeqHumanMCF7Transcriptome/list.html). It contains the raw movie files for the additional 28 SMRT Cells. The final output files (file name starting with ``IsoSeq_MCF7_2015edition_polished``), however, is the combined output of both releases.
 
 
 A public UCSC browser track containing the GFF files from below is available:
