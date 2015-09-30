@@ -32,7 +32,12 @@ Symmetric barcodes appended via barcoded SMRTbell adapters to amplicons generate
 Symmetric barcodes appended using GenDx primers with PacBio barcode tails.
 
 * [SMRT Cell with 8 samples x 3 (Class I) amplicons pooled together (7.5Gb)](https://s3.amazonaws.com/files.pacb.com/datasets/secondary-analysis/HLA/Mixed_ClassI_ClassII_Pool/Symm_ABC-8_180_1.tar.gz)
+* [8 samples x 3 (Class I) demultiplexed FASTQ raw reads* (338Mb)](https://s3.amazonaws.com/files.pacb.com/datasets/secondary-analysis/HLA/Mixed_ClassI_ClassII_Pool/Symm_ABC-8_180_1.rawFastq.tar.gz)
 * [SMRT Cell with 8 samples x 2 (Class II) amplicons pooled together (5.8Gb)](https://s3.amazonaws.com/files.pacb.com/datasets/secondary-analysis/HLA/Mixed_ClassI_ClassII_Pool/Symm_DRDQ-8_180_2.tar.gz)
+* [8 samples x 2 (Class II) demultiplexed FASTQ raw reads* (254Mb)](https://s3.amazonaws.com/files.pacb.com/datasets/secondary-analysis/HLA/Mixed_ClassI_ClassII_Pool/Symm_DRDQ-8_180_2.rawFastq.tar.gz)
 * [SMRT Cell with 8 samples x 5 (Class I/II) amplicons pooled together (7.1Gb)](https://s3.amazonaws.com/files.pacb.com/datasets/secondary-analysis/HLA/Mixed_ClassI_ClassII_Pool/Symm_ABCDRDQ-8_180_1.tar.gz)
+* [8 samples x 5 (Class I/II) demultiplexed FASTQ raw reads* (286Mb)](https://s3.amazonaws.com/files.pacb.com/datasets/secondary-analysis/HLA/Mixed_ClassI_ClassII_Pool/Symm_ABCDRDQ-8_180_1.rawFastq.tar.gz)
 * [Barcode FASTA](https://s3.amazonaws.com/files.pacb.com/datasets/secondary-analysis/HLA/Mixed_ClassI_ClassII_Pool/barcodes.fasta)
 * [Expected HLA Types](https://s3.amazonaws.com/files.pacb.com/datasets/secondary-analysis/HLA/Mixed_ClassI_ClassII_Pool/mixed_ClassI-II_tailed_types.txt)
+
+\* Recommended HLA workflow for PacBio data uses the Long Amplicon Analysis to properly handle rich QV metrics contained in PacBio native format.
