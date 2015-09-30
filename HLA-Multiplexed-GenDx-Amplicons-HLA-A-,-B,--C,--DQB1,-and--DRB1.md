@@ -25,6 +25,7 @@ More information on GenDx amplicons and the NGSgo reagent kit can be found via t
 Symmetric barcodes appended via barcoded SMRTbell adapters to amplicons generated using GenDx NGSgo reagents. 
 
 * [SMRT Cell with 8 samples x 5 (Class I/II) amplicons pooled together (7.2Gb)](https://s3.amazonaws.com/files.pacb.com/datasets/secondary-analysis/HLA/Mixed_ClassI_ClassII_Pool/NGSgo_AmpX__ABCDRDQ_Pool_180_2.tar.gz)
+* [8 samples x 5 (Class I/II) demultiplexed FASTQ raw reads* (267Mb)](https://s3.amazonaws.com/files.pacb.com/datasets/secondary-analysis/HLA/Mixed_ClassI_ClassII_Pool/NGSgo_AmpX__ABCDRDQ_Pool_180_2.rawFastq.tar.gz)
 * [Barcode FASTA](https://s3.amazonaws.com/files.pacb.com/datasets/secondary-analysis/HLA/Mixed_ClassI_ClassII_Pool/barcodes.fasta)
 * [Expected HLA Types](https://s3.amazonaws.com/files.pacb.com/datasets/secondary-analysis/HLA/Mixed_ClassI_ClassII_Pool/mixed_ClassI-II_adapter_types.txt)
 
