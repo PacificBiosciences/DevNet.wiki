@@ -5,7 +5,7 @@ Enzyme: C2
 ```
 
 ### Summary
-These data are intended for use with the Technical Note, [Detecting DNA Base Modifications: SMRT® Analysis of Microbial Methylomes](http://pacb.com/pdf/TN_Detecting_DNA_Base_Modifications.pdf).
+These data are intended for use with the Technical Note, [Detecting DNA Base Modifications: SMRT® Analysis of Microbial Methylomes](https://github.com/PacificBiosciences/Bioinformatics-Training/wiki/Methylome-Analysis-Technical-Note).
 
 The examples include:
 * The appropriate reference sequence FASTA file
@@ -14,7 +14,7 @@ The examples include:
 * An analysis of the native sequence data using the WGA as an amplified control (Native vs WGA Analysis)
 
 ### Related Topics
-[Technical Note: Detecting DNA Base Modifications: SMRT® Analysis of Microbial Methylomes](http://pacb.com/pdf/TN_Detecting_DNA_Base_Modifications.pdf).
+[Technical Note: Detecting DNA Base Modifications: SMRT® Analysis of Microbial Methylomes](https://github.com/PacificBiosciences/Bioinformatics-Training/wiki/Methylome-Analysis-Technical-Note).
 
 
 ### Download Datasets
