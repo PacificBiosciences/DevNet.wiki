@@ -54,6 +54,8 @@ And thus contains the final polished output from both 2013 and 2014 datasets.
 
 [2] [Iso-Seq GitHub Wiki](https://github.com/PacificBiosciences/cDNA_primer/wiki)
 
+[3] [MCF-7 dataset release PacBio blogpost](http://www.pacb.com/blog/data-release-human-mcf-7-transcriptome/)
+
 ***
 
 For Research Use Only. Not for use in diagnostic procedures. © Copyright 2013 - 2015, Pacific Biosciences of California, Inc. All rights reserved. These data are provided as-is and without any warranty, and Pacific Biosciences assumes no responsibility for any errors or omissions in the data provided. Use of this data is offered to individuals who understand and accept the associated terms and conditions. The data being provided is subject to change without notice. Certain notices, terms, conditions and/or use restrictions may pertain to your use of Pacific Biosciences data, products and/or third party products. Please refer to the applicable Pacific Biosciences Terms and Conditions of Sale and to the applicable license terms at http://www.pacificbiosciences.com/licenses.html. Pacific Biosciences, the Pacific Biosciences logo, PacBio, SMRT, SMRTbell, and Iso-Seq are trademarks of Pacific Biosciences. BluePippin and SageELF are trademarks of Sage Science, Inc. NGS-go and NGSengine are trademarks of GenDx. All other trademarks are the sole property of their respective owners.
