@@ -1,3 +1,5 @@
+[PacBio BlogPost: Updated! Data Release: Human MCF-7 Transcriptome](http://www.pacb.com/blog/data-release-human-mcf-7-transcriptome/)
+
 The dataset linked from this page contains the polished results of transcriptome 
 sequencing for the human MCF7 breast cancer cell line using PacBio® SMRT® Sequencing and Iso-Seq™ Analysis. 
 The libraries were prepared using the full-length cDNA protocol [1]. 
