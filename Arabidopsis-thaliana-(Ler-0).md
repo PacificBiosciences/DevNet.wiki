@@ -6,25 +6,29 @@ Purified Arabidopsis (Ler-0) genomic DNA was sheared to an average size of 32 kb
 Results of Sequel System Arabidopsis genome assembly 
 
 Sequencing metrics:
-	PacBio RS II 
-P4-C2 Chemistry	PacBio RS II 
-P5-C3 Chemistry	Sequel System
-Release date	Sept 2013	Jan 2014	Sept 2016
-Number of SMRT Cells	85	46	2
-Run Time (hrs)	255	138	12
-Number of Bases (Gb)	11.0	15.9	10.8
-Number of Reads (M)	4.25	2.30	1.14
-Read Length N50 (bp)	7,700	11,900	16,400
+Raw Data combined 2 SMRT Cells:
+Number of Reads	1,135,065
+Number of Bases	10.8 Gb
+Average Read Length	9,474 bp
+Read N50	15,377 bp
+Mapped Read Length N50	16,411 bp
+Mapped Subread Length N50	14,852 bp
+Mapped Read Length Max	53,610 bp
+Mapped Concordance (Mode)	0.88
+Mapped Concordance (Mean)	0.84
 
-Assembly statistics:
-	PacBio RS II 
-P4-C2 Chemistry	PacBio RS II 
-P5-C3 Chemistry	Sequel System
-Release date	Sept 2013	Jan 2014	Sept 2016
-Assembly Size (Mb)	121.7	124.5	122.9
-Polished Contigs	331	239	238
-Contig N50 (Mb)	6.2	6.7	10.4
-Max Contig Length (Mb)	13.0	13.2	15.0
+
+Assembly:
+Data were processed using HGAP4 with a development version of SMRT Link v3.2, using a seed read cutoff of 6,000 bp for preassemble reads. Assembly was polished using the Arrow consensus caller. Post assembly processing included the following filtering: Contigs were filtered out if greater than 10% of contig bases are not polished due to low coverage.
+
+Assembly size				122.9 Mb
+Polished Contigs				238
+Contig N50				10.4 Mb
+Max Contig Length			15.0 Mb
+Busco Complete Single copy genes	97.7%
+Busco Fragmented genes			0.6%
+Busco Missing genes			1.7%
+
 
 The raw and assembled data is publicly available for [download](https://downloads.pacbcloud.com/public/SequelData/ArabidopsisDemoData/).
 De novo assembly of an Arabidopsis genome with SMRT Sequencing is not as groundbreaking as it was three years ago.   However, this model organism data release demonstrates that, with these latest improvements, the Sequel System allows for the routine generation of high-quality assemblies of large, complex eukaryotic genomes. The modified chemistry is currently in testing and will be made available broadly once testing completes.
