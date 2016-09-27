@@ -18,6 +18,7 @@ Results of Sequel System Arabidopsis genome assembly
 * Mapped Concordance (Mean)	0.84
 
 
+
 **Assembly**
 
 Data were processed using HGAP4 with a development version of SMRT Link v3.2, using a seed read cutoff of 6,000 bp for preassemble reads. Assembly was polished using the Arrow consensus caller. Post assembly processing included the following filtering: Contigs were filtered out if greater than 10% of contig bases are not polished due to low coverage.
