@@ -6,28 +6,28 @@ Purified Arabidopsis (Ler-0) genomic DNA was sheared to an average size of 32 kb
 Results of Sequel System Arabidopsis genome assembly 
 
 Sequencing metrics:
-Raw Data combined 2 SMRT Cells:
-Number of Reads	1,135,065
-Number of Bases	10.8 Gb
-Average Read Length	9,474 bp
-Read N50	15,377 bp
-Mapped Read Length N50	16,411 bp
-Mapped Subread Length N50	14,852 bp
-Mapped Read Length Max	53,610 bp
-Mapped Concordance (Mode)	0.88
-Mapped Concordance (Mean)	0.84
+* Raw Data combined 2 SMRT Cells
+* Number of Reads	1,135,065
+* Number of Bases	10.8 Gb
+* Average Read Length	9,474 bp
+* Read N50	15,377 bp
+* Mapped Read Length N50	16,411 bp
+* Mapped Subread Length N50	14,852 bp
+* Mapped Read Length Max	53,610 bp
+* Mapped Concordance (Mode)	0.88
+* Mapped Concordance (Mean)	0.84
 
 
 Assembly:
 Data were processed using HGAP4 with a development version of SMRT Link v3.2, using a seed read cutoff of 6,000 bp for preassemble reads. Assembly was polished using the Arrow consensus caller. Post assembly processing included the following filtering: Contigs were filtered out if greater than 10% of contig bases are not polished due to low coverage.
 
-Assembly size				122.9 Mb
-Polished Contigs				238
-Contig N50				10.4 Mb
-Max Contig Length			15.0 Mb
-Busco Complete Single copy genes	97.7%
-Busco Fragmented genes			0.6%
-Busco Missing genes			1.7%
+* Assembly size				122.9 Mb
+* Polished Contigs				238
+* Contig N50				10.4 Mb
+* Max Contig Length			15.0 Mb
+* Busco Complete Single copy genes	97.7%
+* Busco Fragmented genes			0.6%
+* Busco Missing genes			1.7%
 
 
 The raw and assembled data is publicly available for [download](https://downloads.pacbcloud.com/public/SequelData/ArabidopsisDemoData/).
