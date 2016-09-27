@@ -5,7 +5,9 @@ We produced this Sequel dataset using our latest chemistry enhancements which si
 **Details of the Library Protocol, Data Generation, and Assembly Process**
 
 Purified Arabidopsis (Ler-0) genomic DNA was sheared to an average size of 32 kb and converted to SMRTbell templates, followed by a 20 kb size selection performed on a BluePippin system (Sage Science).  Each SMRT Cell was loaded at an on-plate concentration of 144 pM of library and run for 6 hours on the Sequel System using the modified chemistry. Collectively, the two SMRT Cells produced 10.8 Gb of data, contained in 1.1 million reads, with half of the data in reads greater than 16,400 bp in length. The data were assembled with HGAP4 in SMRT Link.
-Results of Sequel System Arabidopsis genome assembly 
+
+
+**Results of Sequel System Arabidopsis genome assembly **
 
 Sequencing metrics
 * Raw Data combined 2 SMRT Cells
