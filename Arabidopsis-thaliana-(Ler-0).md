@@ -32,6 +32,7 @@ Data were processed using HGAP4 with a development version of SMRT Link v3.2, us
 
 
 The raw and assembled data is publicly available for [download](https://downloads.pacbcloud.com/public/SequelData/ArabidopsisDemoData/).
-De novo assembly of an Arabidopsis genome with SMRT Sequencing is not as groundbreaking as it was three years ago.   However, this model organism data release demonstrates that, with these latest improvements, the Sequel System allows for the routine generation of high-quality assemblies of large, complex eukaryotic genomes. The modified chemistry is currently in testing and will be made available broadly once testing completes.
+
+
 References:
 1. Kim, K. E. et al. (2014) Long-read, whole-genome shotgun sequence data for five model organisms. Scientific Data. 1, 140045. 
