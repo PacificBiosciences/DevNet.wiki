@@ -16,7 +16,7 @@ Number of SMRT Cells: 42
 Number of Instrument Runs: 6
 ```
 
-### Download Dataset
+### Download Raw Dataset
 Preliminary analyses and step-by-step instructions for downloading, mapping, and visualizing the raw data are described on the [Bergman lab blog](http://bergmanlab.genetics.uga.edu/?p=2176).  The raw data can be downloaded in 6 tarballs from the PacBio AWS site:
 
 ```
@@ -29,6 +29,11 @@ https://s3.amazonaws.com/datasets.pacb.com/2014/Drosophila/raw/Dro6_1DEC2013_403
 ```
 Alternatively, you can download the raw data from the NCBI Short Read Archive under accession [SRX499318](https://www.ncbi.nlm.nih.gov/sra/SRX499318[accn]).
 
+Please cite the following publication is you use this raw dataset in your research: 
+
+Kim, K., P. Peluso, P. Baybayan, P.J. Yeadon, C. Yu, W. Fisher, C.-S. Chin, N.A. Rapicavoli, D.R. Rank, J. Li, D. Catcheside, S.E. Celniker, A.M. Phillippy, C.M. Bergman & J.M. Landolin (2014) Long-read, whole genome shotgun sequence data for five model organisms. Scientific Data. 1: 140045. http://www.nature.com/articles/sdata201445
+
+### Download Assemblies
 You can download the preassembled reads as well as the final diploid assembly contigs file from the FALCON diploid assembler here: 
 ```
 https://s3.amazonaws.com/datasets.pacb.com/2014/Drosophila/reads/dmel_FALCON_diploid_assembly.tgz
