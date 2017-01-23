@@ -17,7 +17,7 @@ Number of Instrument Runs: 6
 ```
 
 ### Download Dataset
-Preliminary analyses and step-by-step instructions for downloading, mapping, and visualizing the raw data are described on the [Bergman lab blog](http://bergmanlab.genetics.uga.edu/?p=2176).  The raw data can be downloaded in 6 tarballs.  Please register :
+Preliminary analyses and step-by-step instructions for downloading, mapping, and visualizing the raw data are described on the [Bergman lab blog](http://bergmanlab.genetics.uga.edu/?p=2176).  The raw data can be downloaded in 6 tarballs from the PacBio AWS site:
 
 ```
 https://s3.amazonaws.com/datasets.pacb.com/2014/Drosophila/raw/Dro1_24NOV2013_398.tgz
@@ -27,6 +27,7 @@ https://s3.amazonaws.com/datasets.pacb.com/2014/Drosophila/raw/Dro4_28NOV2013_40
 https://s3.amazonaws.com/datasets.pacb.com/2014/Drosophila/raw/Dro5_29NOV2013_402.tgz
 https://s3.amazonaws.com/datasets.pacb.com/2014/Drosophila/raw/Dro6_1DEC2013_403.tgz
 ```
+Alternatively, you can download the raw data from the NCBI Short Read Archive under accession [SRX499318](https://www.ncbi.nlm.nih.gov/sra/SRX499318[accn]).
 
 You can download the preassembled reads as well as the final diploid assembly contigs file from the FALCON diploid assembler here: 
 ```
