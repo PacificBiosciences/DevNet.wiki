@@ -3,6 +3,7 @@ Here are some sample datasets so that you can explore PacBio&reg; sequence data 
 
 _PacBio Sequel Data_
 * [[Arabidopsis Sequence and Assembly (_Arabidopsis thaliana_ Ler-0)]]
+* [Multiplexed Microbial Assembly (8-plex E. coli)](https://github.com/PacificBiosciences/DevNet/wiki/8-plex-Ecoli-Multiplexed-Microbial-Assembly)
 
 _PacBio RS II P6/C4 Sequencing Chemistry_
 * [[Genome in a Bottle Ashkenazim Trio]]
