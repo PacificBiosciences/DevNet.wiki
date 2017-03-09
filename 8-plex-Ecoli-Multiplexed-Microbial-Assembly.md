@@ -6,7 +6,7 @@ Template preparation for these samples followed the [procedure checklist found h
 
 ## Sequencing
 * Sequel System
-* ICS v1.3.1 / SMRT Link v1.3.1
+  * ICS v1.3.1 / SMRT Link v1.3.1
 * Chemistry 1.2.1 / Polymerase 1.0
 * Movie Time 6 hours
 
