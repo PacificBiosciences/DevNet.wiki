@@ -4,7 +4,7 @@ This dataset was generated for testing multiplexed microbial assembly applicatio
 ## Template Preparation
 Template preparation for these samples followed the [procedure checklist found here](http://www.pacb.com/wp-content/uploads/Procedure-Checklist-Preparing-SMRTbell-Libraries-PacBio-Barcoded-Adapters-Multiplex-SMRT-Sequencing.pdf).
 
-## Details of Sequencing
+## Sequencing
 * Sequel System
 * Chemistry 3.1.1 ("Flea")
 * Movie Time 6hours
