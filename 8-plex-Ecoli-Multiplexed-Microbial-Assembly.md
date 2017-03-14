@@ -14,10 +14,10 @@ Template preparation for these samples followed the [procedure checklist found h
 
 ### Sequencing Metrics
 * Raw Data from 1 SMRT Cell
-* Total Number of Reads 1,192,955
+* Total Number of Reads 494,807
 * Total Number of Bases 5.3 Gb
-* Average Read Length 4,413 bp
-* N50 Read Length 5,692 bp
+* Average Read Length 10.6 kbp
+* N50 Read Length 18.6 kbp
 * Mean Coverage for 8 samples 110X
 * Coverage Range 95X - 135X
 
