@@ -7,7 +7,7 @@ _PacBio Sequel Data_
 
 _PacBio RS II P6/C4 Sequencing Chemistry_
 * [[Genome in a Bottle Ashkenazim Trio]]
-* [Caenorhabditis elegans 40x Sequence Coverage] (https://github.com/PacificBiosciences/DevNet/wiki/C.-elegans-data-set)
+* [Caenorhabditis elegans 40x Sequence Coverage](https://github.com/PacificBiosciences/DevNet/wiki/C.-elegans-data-set)
 * [HLA Multiplexed GenDx Amplicons HLA-A, -B, -C, -DQB1, and -DRB1](https://github.com/PacificBiosciences/DevNet/wiki/HLA-Multiplexed-GenDx-Amplicons-HLA-A-,-B,--C,--DQB1,-and--DRB1)
 * [_E. coli_ library](https://github.com/PacificBiosciences/DevNet/wiki/E.-coli-Bacterial-Assembly)
 
