@@ -47,7 +47,7 @@ CLEAR, Part II (PDF)](http://files.figshare.com/1075533/P3D7_CLEAR_NOTE_P2.pdf),
 * [FLT3 Internal Tandem Duplication (ITD)](https://github.com/PacificBiosciences/DevNet/wiki/FLT3-Internal-Tandem-Duplication)
 * Murray et al, [The Methylomes of Six Bacteria](https://github.com/PacificBiosciences/DevNet/wiki/The-Methylomes-of-Six-Bacteria) Nucleic Acids Res. 2012 Dec
 * Schadt et al, [Modeling kinetic rate variation in third generation DNA sequencing data to detect putative modifications to DNA bases](https://github.com/PacificBiosciences/DevNet/wiki/CRF-for-Base-Modification) Genome Res. 2012
-* [_E. coli_, _M. ruber_ and _P. heparinus_](http://files.pacb.com/software/hgap/index.html) with assemblies using [HGAP](Hierarchical-Genome-Assembly-Process-(HGAP\)) beta implementation
+* [_E. coli_, _M. ruber_ and _P. heparinus_](http://files.pacb.com/software/hgap/index.html) with assemblies using HGAP beta implementation
 
 
 ## Bacterial Methylome Summaries on REBASE
