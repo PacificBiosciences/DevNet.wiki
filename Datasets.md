@@ -15,7 +15,7 @@ _PacBio RS II P5/C3 Sequencing Chemistry_
 * [Human 54x Sequence Coverage](https://github.com/PacificBiosciences/DevNet/wiki/H_sapiens_54x_release)
 * [Human 10x Sequence Coverage](https://github.com/PacificBiosciences/DevNet/wiki/H.-sapiens-10x-Sequence-Coverage-with-PacBio-data)
 * [Human microbiome mock community shotgun sequencing data](https://github.com/PacificBiosciences/DevNet/wiki/Human_Microbiome_Project_MockB_Shotgun)
-* [Arabidopsis Sequence and Assembly (_Arabidopsis thaliana_ Ler-0)https://github.com/PacificBiosciences/DevNet/wiki/Arabidopsis-P5C3)
+* [Arabidopsis Sequence and Assembly (_Arabidopsis thaliana_ Ler-0](https://github.com/PacificBiosciences/DevNet/wiki/Arabidopsis-P5C3)
 * [ Arabidopsis Sequence and Assembly (_Arabidopsis lyrata_)](https://github.com/PacificBiosciences/DevNet/wiki/Arabidopsis-lyrata)
 * [[ Drosophila Sequence and Assembly ]]
 * [[Neurospora Crassa (Fungus) Genome, Epigenome, and Transcriptome]]
@@ -27,30 +27,29 @@ _PacBio RS II P4/C2 Sequencing Chemistry_
 * [_Saccharomyces cerevisiae_ W303](https://github.com/PacificBiosciences/DevNet/wiki/Saccharomyces-cerevisiae-W303-Assembly-Contigs)  
 * [Full-length 16S Amplicons from Chunlab collaboration](https://github.com/PacificBiosciences/DevNet/wiki/Full-length-16S-amplicons-from-Chunlab-collaboration)
 * [EGFR MET Barcoded Amplicons Validation](https://github.com/PacificBiosciences/DevNet/wiki/EGFR-MET-Barcoded-Amplicons-Validation) sequenced with C2 & P4 polymerase and C2 chemistry on PacBio RS
-*  [P4-C2 384-barcoded dataset](https://github.com/PacificBiosciences/DevNet/wiki/P4-C2 384-barcoded dataset) of 384 mutated constructs of the Phi29 DNA Polymerase
+* [P4-C2 384-barcoded dataset](https://github.com/PacificBiosciences/DevNet/wiki/P4-C2-384-barcoded-dataset) of 384 mutated constructs of the Phi29 DNA Polymerase
 
 _Earlier Chemistries:_
 * [[HBV Amplicon Sequencing]] minor variant detection sequenced with C2 polymerase and C2 chemistry on PacBio RS
-* [_E. coli_ K12 MG1655 Methylome](E coli K12 MG1655 Methylome) 
-* [Human cDNA demo data](Human cDNA Demo Data)
-* [_E. coli_ K12 MG1655 Hybrid Assembly](E coli K12 MG1655 Hybrid Assembly) with Celera Assembler pacBioToCA
-* [_E. coli K12_ MG1655 Resequencing](E coli K12 MG1655 Resequencing)
-* [Plasmodium 3D7 (23Mb, 80% AT) Assembly Data, Code and Example] (http://figshare.com/articles/Plasmodium_3D7_Genome_Assembly_With_PacBio_Data_and_CLEAR_/712587)
+* [_E. coli_ K12 MG1655 Methylome](https://github.com/PacificBiosciences/DevNet/wiki/E-coli-K12-MG1655-Methylome) 
+* [Human cDNA demo data](https://github.com/PacificBiosciences/DevNet/wiki/Human-cDNA-Demo-Data)
+* [_E. coli_ K12 MG1655 Hybrid Assembly](https://github.com/PacificBiosciences/DevNet/wiki/E-coli-K12-MG1655-Hybrid-Assembly) with Celera Assembler pacBioToCA
+* [_E. coli K12_ MG1655 Resequencing](https://github.com/PacificBiosciences/DevNet/wiki/E-coli-K12-MG1655-Resequencing)
+* [Plasmodium 3D7 (23Mb, 80% AT) Assembly Data, Code and Example](http://figshare.com/articles/Plasmodium_3D7_Genome_Assembly_With_PacBio_Data_and_CLEAR_/712587)
   - [A Computation Note for Assembling Plasmodium 3D7 with
-CLEAR, Part I (PDF)](http://files.figshare.com/1075538/P3D7_CLEAR_NOTE.pdf), [(IPython Notebook web view)] (http://nbviewer.ipython.org/url/files.figshare.com/1075540/P3D7_CLEAR_NOTE.ipynb)
+CLEAR, Part I (PDF)](http://files.figshare.com/1075538/P3D7_CLEAR_NOTE.pdf), [IPython Notebook web view](http://nbviewer.ipython.org/url/files.figshare.com/1075540/P3D7_CLEAR_NOTE.ipynb)
   - [A Computation Note for Assembling Plasmodium 3D7 with
-CLEAR, Part II (PDF)](http://files.figshare.com/1075533/P3D7_CLEAR_NOTE_P2.pdf), [ (IPython Notebook web view)] (http://nbviewer.ipython.org/url/files.figshare.com/1075534/P3D7_CLEAR_NOTE_P2.ipynb)
+CLEAR, Part II (PDF)](http://files.figshare.com/1075533/P3D7_CLEAR_NOTE_P2.pdf), [IPython Notebook web view](http://nbviewer.ipython.org/url/files.figshare.com/1075534/P3D7_CLEAR_NOTE_P2.ipynb)
 
 
 
 ## Data supporting publications
-* [FLT3 Internal Tandem Duplication (ITD)](FLT3 Internal Tandem Duplication)
-* Murray et al, [The Methylomes of Six Bacteria](The Methylomes of Six Bacteria) Nucleic Acids Res. 2012 Dec
-* Schadt et al, [Modeling kinetic rate variation in third generation DNA sequencing data to detect putative modifications to DNA bases](CRF for Base Modification) Genome Res. 2012
+* [FLT3 Internal Tandem Duplication (ITD)](https://github.com/PacificBiosciences/DevNet/wiki/FLT3-Internal-Tandem-Duplication)
+* Murray et al, [The Methylomes of Six Bacteria](https://github.com/PacificBiosciences/DevNet/wiki/The-Methylomes-of-Six-Bacteria) Nucleic Acids Res. 2012 Dec
+* Schadt et al, [Modeling kinetic rate variation in third generation DNA sequencing data to detect putative modifications to DNA bases](https://github.com/PacificBiosciences/DevNet/wiki/CRF-for-Base-Modification) Genome Res. 2012
 * [_E. coli_, _M. ruber_ and _P. heparinus_](http://files.pacb.com/software/hgap/index.html) with assemblies using [HGAP](Hierarchical-Genome-Assembly-Process-(HGAP\)) beta implementation
 
 
 ## Bacterial Methylome Summaries on REBASE
 * [PacBio list](http://rebase.neb.com/cgi-bin/pacbiolist) of methylomes at [REBASE](http://rebase.neb.com/rebase/rebase.html)
 
-See also: [Bioinformatics Training] (https://github.com/PacificBiosciences/Bioinformatics-Training/wiki)
