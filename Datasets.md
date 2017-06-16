@@ -15,7 +15,7 @@ _PacBio RS II P5/C3 Sequencing Chemistry_
 * [Human 54x Sequence Coverage](https://github.com/PacificBiosciences/DevNet/wiki/H_sapiens_54x_release)
 * [Human 10x Sequence Coverage](https://github.com/PacificBiosciences/DevNet/wiki/H.-sapiens-10x-Sequence-Coverage-with-PacBio-data)
 * [Human microbiome mock community shotgun sequencing data](https://github.com/PacificBiosciences/DevNet/wiki/Human_Microbiome_Project_MockB_Shotgun)
-* [Arabidopsis Sequence and Assembly (_Arabidopsis thaliana_ Ler-0)]https://github.com/PacificBiosciences/DevNet/wiki/Arabidopsis-P5C3)
+* [Arabidopsis Sequence and Assembly (_Arabidopsis thaliana_ Ler-0)https://github.com/PacificBiosciences/DevNet/wiki/Arabidopsis-P5C3)
 * [ Arabidopsis Sequence and Assembly (_Arabidopsis lyrata_)](https://github.com/PacificBiosciences/DevNet/wiki/Arabidopsis-lyrata)
 * [[ Drosophila Sequence and Assembly ]]
 * [[Neurospora Crassa (Fungus) Genome, Epigenome, and Transcriptome]]
