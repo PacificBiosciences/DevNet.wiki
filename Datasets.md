@@ -3,7 +3,7 @@ Here are some sample datasets so that you can explore PacBio&reg; sequence data 
 _PacBio Sequel Data v2 Chemistry, SMRT Link v5.0.1 Analysis_
 * [Sequel System Data Release: Iso-Seq Results for Hummingbird and Zebra Finch Brain Tissue](http://www.pacb.com/blog/sequel-system-data-release-iso-seq-results-hummingbird-zebra-finch-brain-tissue/)
 
-_Alzheimer’s Disease Capture Panel  - Data Release_
+_Alzheimer’s Disease Capture Panel_
 * [Alzheimer’s Disease Capture Panel Data Release](https://github.com/PacificBiosciences/DevNet/wiki/Alzheimer%E2%80%99s-Disease-Capture-Panel-Data-Release)
 
 _PacBio Sequel Data_
