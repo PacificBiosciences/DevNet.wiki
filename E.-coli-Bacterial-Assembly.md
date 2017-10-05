@@ -5,7 +5,7 @@ Enzyme: P6
 ```
 
 ### Summary
-This dataset includes one SMRT Cell of data gathered with a PacBio RS II System and P6-C4 chemistry on a size selected 20kb library of E. coli K12. Assembling this SMRT Cell results in a single contig at >Q50 accuracy using SMRT Analysis 2.0 or higher. 
+This dataset includes one SMRT Cell of data gathered with a PacBio RS II System and P6-C4 chemistry on a size selected 20kb library of E. coli K12 substrain MG1655. Assembling this SMRT Cell results in a single contig at >Q50 accuracy using SMRT Analysis 2.0 or higher. 
 
 ### Download Datasets
 
