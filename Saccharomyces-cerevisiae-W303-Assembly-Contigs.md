@@ -14,11 +14,11 @@ Contig N50 = 777,787 bp
 Max contig length = 1.54 Mb
 ```
 
-[Quiver Polished Assembly] (http://datasets.pacb.com.s3.amazonaws.com/2013/Yeast/HGAP_Assembly/polished_assembly.fasta)
+[Quiver Polished Assembly](http://datasets.pacb.com.s3.amazonaws.com/2013/Yeast/HGAP_Assembly/polished_assembly.fasta)
 
 ### Download Dataset
 
-[Listing of files for data download] (https://gist.github.com/pb-jchin/6359919)
+[Listing of files for data download](https://gist.github.com/pb-jchin/6359919)
 
 You can use ``wget`` with the ``--force-directories`` option to go through the list of data files and download in their proper directory structure. For example, to download every file with ``bash`` in a Linux system, save the list as file ``file_list`` and you can use a simple loop to download the files:
 
