@@ -1,11 +1,11 @@
-This is SMRT Sequencing data for a 10-plex multiplexed dataset using the Barcoded Adapter 8A and Barcoded Adapter 8B kits.  The pooled library contains a total of 42.4 Mb microbial genomes from different samples and has been sequenced on a single SMRT Cell.  The libraries include duplicates of two PacBio control microbes and customer samples.  Sequencing was performed using Binding/Sequencing Chemistry v2.1 and analyzed with HGAP4 in SMRT Link v5.1.0.  Assembled genomes have been circularized using the Cirlator tool (http://sanger-pathogens.github.io/circlator/) and polished through the Resequencing analysis on SMRT Link.
+This is SMRT Sequencing data for a 10-plex multiplexed data set using the Barcoded Adapter 8A and Barcoded Adapter 8B kits.  The pooled library contains a total of 42.4 Mb microbial genomes from different samples and has been sequenced on a single SMRT Cell.  The libraries include duplicates of two PacBio control microbes and customer samples.  Sequencing was performed using Binding/Sequencing Chemistry v2.1 and analyzed with HGAP4 in SMRT Link v5.1.0.  Assembled genomes have been circularized using the Cirlator tool (http://sanger-pathogens.github.io/circlator/) and polished through the Resequencing analysis on SMRT Link.
 
-This dataset accompanies 'Application Note: Microbial Multiplexing Workflow on the Sequel System' which details key considerations for experimental design and practices on the Sequel System. (PROVIDE LINK HERE)
+This data set accompanies 'Application Note: Microbial Multiplexing Workflow on the Sequel System' which details key considerations for experimental design and practices on the Sequel System. (PROVIDE LINK HERE)
 
 Download Data: https://downloads.pacbcloud.com/public/dataset/microbial_multiplex_dataset_release_SMRT_Link_v5.1.0/
 
 
-DATASETS and supporting files (11 files):
+DATA SETS and supporting files (11 files):
 
 1.  MM_10Plex_43MB_SEQUENCING_DATA.tar.gz - Compressed gzipped file containing BAM file for original sequencing data and supporting .pbi and .xml files for importing into SMRT Link.
 2.  BC1002-Ecoli-control1-polished-assembly.fastq - Final polished genome assembly for E.coli multiplexed using barcoded adapter BC1002.
