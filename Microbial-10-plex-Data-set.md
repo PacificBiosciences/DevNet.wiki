@@ -2,6 +2,8 @@ This is SMRT Sequencing data for a 10-plex multiplexed dataset using the Barcode
 
 This dataset accompanies 'Application Note: Microbial Multiplexing Workflow on the Sequel System' which details key considerations for experimental design and practices on the Sequel System. (PROVIDE LINK HERE)
 
+Download Data: https://downloads.pacbcloud.com/public/dataset/microbial_multiplex_dataset_release_SMRT_Link_v5.1.0/
+
 
 DATASETS and supporting files (11 files):
 
