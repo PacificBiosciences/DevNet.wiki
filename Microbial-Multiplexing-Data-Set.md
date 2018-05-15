@@ -19,7 +19,7 @@ This data set accompanies Application Note: [Microbial Multiplexing Workflow](ht
 11.	BC1022-Listeria-2-polished-assembly.fastq - Final polished genome assembly for Listeria multiplexed using barcoded adapter BC1022.
 
 The following references on NCBI can be used for comparison with the respective microbes: 
-CFSAN030807 Shigella sonnei
+CFSAN030807 Shigella sonnei, 
 CFSAN001178 Listeria monocytogenes
 
 DNA was extracted using the Circulomics Nanobind CBB Big DNA Kit for BC1009, BC1012, BC1014, BC1018, BC1020, BC1022. The Lucigen MasterPure Complete DNA and RNA Purification Kit was used to extract the PacBio Controls (BC1002, BC1004, BC1015, BC1016).
