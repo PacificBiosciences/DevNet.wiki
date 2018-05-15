@@ -2,7 +2,7 @@ This is SMRT Sequencing data for a 10-plex multiplexed data set using the Barcod
 This data set accompanies Application Note: Microbial Multiplexing Workflow on the Sequel System, which details key considerations for experimental design and practices on the Sequel System. (https://www.pacb.com/wp-content/uploads/Application-Note-Microbial-Multiplexing-Workflow-on-the-Sequel-System.pdf)
 Download Data: https://downloads.pacbcloud.com/public/dataset/microbial_multiplex_dataset_release_SMRT_Link_v5.1.0/
 
-DATA SETS and supporting files (11 files):
+**DATA SETS and supporting files** (11 files):
 
 1.	MM_10Plex_43MB_SEQUENCING_DATA.tar.gz - Compressed gzipped file containing BAM file for original sequencing data and supporting .pbi and .xml files for importing into SMRT Link.
 2.	BC1002-Ecoli-control1-polished-assembly.fastq - Final polished genome assembly for E. coli multiplexed using barcoded adapter BC1002.
@@ -17,7 +17,8 @@ DATA SETS and supporting files (11 files):
 11.	BC1022-Listeria-2-polished-assembly.fastq - Final polished genome assembly for Listeria multiplexed using barcoded adapter BC1022.
 
 The following references on NCBI can be used for comparison with the respective microbes: 
-CFSAN030807 Shigella sonnei 
+CFSAN030807 Shigella sonnei
+ 
 CFSAN001178 Listeria monocytogenes
 
 DNA was extracted using the Circulomics Nanobind CBB Big DNA Kit for BC1009, BC1012, BC1014, BC1018, BC1020, BC1022. The Lucigen MasterPure Complete DNA and RNA Purification Kit was used to extract the PacBio Controls (BC1002, BC1004, BC1015, BC1016).
