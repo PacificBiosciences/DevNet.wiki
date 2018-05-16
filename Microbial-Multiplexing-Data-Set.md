@@ -7,16 +7,16 @@ This data set accompanies Application Note: [Microbial Multiplexing Workflow](ht
 **DATA SETS and supporting files** (11 files):
 
 1.	MM_10Plex_43MB_SEQUENCING_DATA.tar.gz - Compressed gzipped file containing BAM file for original sequencing data and supporting .pbi and .xml files for importing into SMRT Link.
-2.	BC1002-Ecoli-control1-polished-assembly.fastq - Final polished genome assembly for E. coli multiplexed using barcoded adapter BC1002.
-3.	BC1004-Bsub-control1-polished-assembly.fastq - Final polished genome assembly for B. subtilis multiplexed using barcoded adapter BC1004.
-4.	BC1009-Ecoli-1-polished-assembly.fastq - Final polished genome assembly for E. coli multiplexed using barcoded adapter BC1009.
-5.	BC1012-Shigella-1-polished-assembly.fastq - Final polished genome assembly for Shigella multiplexed using barcoded adapter BC1012.
-6.	BC1014-Listeria-1-polished-assembly.fastq - Final polished genome assembly for Listeria multiplexed using barcoded adapter BC1014.
-7.	BC1015-Ecoli-control2-polished-assembly.fastq - Final polished genome assembly for E. coli multiplexed using barcoded adapter BC1015.
-8.	BC1016-Bsub-control2-polished-assembly.fastq - Final polished genome assembly for B. subtilis multiplexed using barcoded adapter BC1016.
-9.	BC1018-Ecoli-2-polished-assembly.fastq - Final polished genome assembly for E. coli multiplexed using barcoded adapter BC1018.
-10.	BC1020-Shigella-2-polished-assembly.fastq - Final polished genome assembly for Shigella multiplexed using barcoded adapter BC1020.
-11.	BC1022-Listeria-2-polished-assembly.fastq - Final polished genome assembly for Listeria multiplexed using barcoded adapter BC1022.
+2.	BC1002-Ecoli-control1-polished-assembly.fastq - Final polished genome assembly for _E. coli_ multiplexed using barcoded adapter BC1002.
+3.	BC1004-Bsub-control1-polished-assembly.fastq - Final polished genome assembly for _B. subtilis_ multiplexed using barcoded adapter BC1004.
+4.	BC1009-Ecoli-1-polished-assembly.fastq - Final polished genome assembly for _E. coli_ multiplexed using barcoded adapter BC1009.
+5.	BC1012-Shigella-1-polished-assembly.fastq - Final polished genome assembly for _Shigella _multiplexed using barcoded adapter BC1012.
+6.	BC1014-Listeria-1-polished-assembly.fastq - Final polished genome assembly for _Listeria _multiplexed using barcoded adapter BC1014.
+7.	BC1015-Ecoli-control2-polished-assembly.fastq - Final polished genome assembly for _E. coli_ multiplexed using barcoded adapter BC1015.
+8.	BC1016-Bsub-control2-polished-assembly.fastq - Final polished genome assembly for _B. subtilis_ multiplexed using barcoded adapter BC1016.
+9.	BC1018-Ecoli-2-polished-assembly.fastq - Final polished genome assembly for _E. coli_ multiplexed using barcoded adapter BC1018.
+10.	BC1020-Shigella-2-polished-assembly.fastq - Final polished genome assembly for _Shigella _multiplexed using barcoded adapter BC1020.
+11.	BC1022-Listeria-2-polished-assembly.fastq - Final polished genome assembly for _Listeria_ multiplexed using barcoded adapter BC1022.
 
 The following references on NCBI can be used for comparison with the respective microbes: 
 CFSAN030807 Shigella sonnei, 
