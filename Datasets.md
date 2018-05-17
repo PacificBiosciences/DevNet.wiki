@@ -11,7 +11,7 @@ _Alzheimer’s Disease Capture Panel_
 * [Alzheimer’s Disease Capture Panel Data Release](https://github.com/PacificBiosciences/DevNet/wiki/Alzheimer%E2%80%99s-Disease-Capture-Panel-Data-Release)
 
 _PacBio Sequel Data_
-* [[Arabidopsis Sequence and Assembly (_Arabidopsis thaliana_ Ler-0)]]
+* Arabidopsis Sequence and Assembly (_Arabidopsis thaliana_ Ler-0)
 * [Multiplexed Microbial Assembly (8-plex E. coli)](https://github.com/PacificBiosciences/DevNet/wiki/8-plex-Ecoli-Multiplexed-Microbial-Assembly)
 
 _PacBio RS II P6/C4 Sequencing Chemistry_
