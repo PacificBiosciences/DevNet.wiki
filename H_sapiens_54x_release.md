@@ -38,5 +38,9 @@ To download, you can use wget or curl to go through the list of the file. For ex
 ```
 for f in `cat file_list`;do wget $f;done.
 ```
+A more powerful download command is:
+```
+cat file_list | xargs -n 1 -P 4 wget --continue -P data/ #Download four files at once. Continue downloads if they are interrupted.
+```
 
 Please contact us via twitter @PacBio. We appreciate if you could follow us on twitter so that we can direct message in response. 
