@@ -41,11 +41,9 @@ Detailed information on Large Genome Assembly with PacBio Long Reads is publishe
 
 * [Parliament]( http://sourceforge.net/projects/parliamentsv/): A Structural Variation Tool. Why ask a single sv-detection approach to find every variant when you can have a parliament of tools deciding?
 
-*[Sniffles](https://github.com/fritzsedlazeck/Sniffles/): Calls all types of structural variants using evidence from split-read alignments, high-mismatch regions, and coverage analysis.
-*[SMRT-SV](https://github.com/EichlerLab/pacbio_variant_caller/): Calls insertions, deletions, and inversions using a local assembly approach.
+* [Sniffles](https://github.com/fritzsedlazeck/Sniffles/): Calls all types of structural variants using evidence from split-read alignments, high-mismatch regions, and coverage analysis.
 
-
-Publication about the algorithm and “…the first long-read characterization of structural variation in a diploid human personal genome…” (HS1011)  - [“Assessing structural variation in a personal genome—towards a human reference diploid genome”]( http://www.biomedcentral.com/1471-2164/16/286)
+* [SMRT-SV](https://github.com/EichlerLab/pacbio_variant_caller/): Calls insertions, deletions, and inversions using a local assembly approach.
 
 
 
