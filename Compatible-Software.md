@@ -39,8 +39,6 @@ Detailed information on Large Genome Assembly with PacBio Long Reads is publishe
 
 ### <a name="svdetection"></a> Structural Variations Calling
 
-* [Parliament]( http://sourceforge.net/projects/parliamentsv/): A Structural Variation Tool. Why ask a single sv-detection approach to find every variant when you can have a parliament of tools deciding?
-
 * [Sniffles](https://github.com/fritzsedlazeck/Sniffles/): Calls all types of structural variants using evidence from split-read alignments, high-mismatch regions, and coverage analysis.
 
 * [SMRT-SV](https://github.com/EichlerLab/pacbio_variant_caller/): Calls insertions, deletions, and inversions using a local assembly approach.
