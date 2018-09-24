@@ -45,17 +45,6 @@ Detailed information on Large Genome Assembly with PacBio Long Reads is publishe
 
 
 
-### <a name="aligners"></a> Reference-based alignment
-* [BLASR](https://github.com/PacificBiosciences/blasr): bundled in SMRT Analysis from v1.0
-* [bwa-sw](http://bio-bwa.sourceforge.net/): Burrows-Wheeler aligner with Smith-Waterman 
-
-### <a name="variants"></a> Consensus and variant calling
-* [Quiver](https://github.com/PacificBiosciences/GenomicConsensus): bundled in SMRT Analysis from v1.4
-* [GATK Haplotype Caller](http://www.broadinstitute.org/gatk/gatkdocs/org_broadinstitute_sting_gatk_walkers_haplotypecaller_HaplotypeCaller.html): may require some parameter tweaking
-* [GATK Unified Genotyper](http://www.broadinstitute.org/gatk/gatkdocs/org_broadinstitute_sting_gatk_walkers_genotyper_UnifiedGenotyper.html): bundled in SMRT Analysis since v1.3.0
-* [LoFreq](http://csb5.github.io/lofreq/): Low frequency variant caller. Recommended to switch off BAQ computation with -B. Calls all known mutations in
-[the HBV amplicons data-set](https://github.com/PacificBiosciences/DevNet/wiki/HBV-amplicon-sequencing) without false positives starting from 1.15% AF.
-
 ### <a name="RNA"></a> RNA Analysis
 * [Iso-Con](https://github.com/ksahlin/IsoCon): for targeted Iso-Seq only. IsoCon is a tool for deriving finished transcripts from Iso-Seq reads. Input is a set of full-length-non-chimeric reads in fasta format and the CCS base call values as a bam file. The output is a set of predicted transcripts.
 
@@ -76,6 +65,19 @@ Detailed information on Large Genome Assembly with PacBio Long Reads is publishe
 * [SpliceMap-LSC-IDP pipeline](https://www.healthcare.uiowa.edu/labs/au/IDP/): developed by Kin Fai Au's lab, a hybrid (long + short read) error correction and quantification software for transcriptome data.
 
 * [IDP-fusion](https://github.com/jason-weirather/IDP-fusion-release-1): a fusion detection finder using both long & short reads (hybrid).
+
+
+
+### <a name="aligners"></a> Reference-based alignment
+* [BLASR](https://github.com/PacificBiosciences/blasr): bundled in SMRT Analysis from v1.0
+* [bwa-sw](http://bio-bwa.sourceforge.net/): Burrows-Wheeler aligner with Smith-Waterman 
+
+### <a name="variants"></a> Consensus and variant calling
+* [Quiver](https://github.com/PacificBiosciences/GenomicConsensus): bundled in SMRT Analysis from v1.4
+* [GATK Haplotype Caller](http://www.broadinstitute.org/gatk/gatkdocs/org_broadinstitute_sting_gatk_walkers_haplotypecaller_HaplotypeCaller.html): may require some parameter tweaking
+* [GATK Unified Genotyper](http://www.broadinstitute.org/gatk/gatkdocs/org_broadinstitute_sting_gatk_walkers_genotyper_UnifiedGenotyper.html): bundled in SMRT Analysis since v1.3.0
+* [LoFreq](http://csb5.github.io/lofreq/): Low frequency variant caller. Recommended to switch off BAQ computation with -B. Calls all known mutations in
+[the HBV amplicons data-set](https://github.com/PacificBiosciences/DevNet/wiki/HBV-amplicon-sequencing) without false positives starting from 1.15% AF.
 
 ### <a name="basemods"></a> Epigenetic base modifications and methylation
 * [R-kinetics](https://github.com/PacificBiosciences/R-kinetics): R package for kinetic analysis
