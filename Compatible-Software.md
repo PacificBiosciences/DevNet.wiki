@@ -57,10 +57,25 @@ Detailed information on Large Genome Assembly with PacBio Long Reads is publishe
 [the HBV amplicons data-set](https://github.com/PacificBiosciences/DevNet/wiki/HBV-amplicon-sequencing) without false positives starting from 1.15% AF.
 
 ### <a name="RNA"></a> RNA Analysis
-* [LSC](http://www.stanford.edu/~kinfai/LSC/LSC.html): long read error correction, demonstrated for cDNA analysis
-* [GMAP](https://github.com/julian-gehring/GMAP-GSNAP): Genomic Mapping and Alignment Program for mRNA and EST Sequences; bundled in SMRT Analysis from v1.4.0
-* [BLAT](http://genome.ucsc.edu/FAQ/FAQblat.html): UCSC mapping tool, available online and for download
-* [SIMsim4](http://sibsim4.sourceforge.net/): scaled up version of [sim4](http://www.genome.org/cgi/content/full/8/9/967), a transcript aligner
+* [Iso-Con](https://github.com/ksahlin/IsoCon): for targeted Iso-Seq only. IsoCon is a tool for deriving finished transcripts from Iso-Seq reads. Input is a set of full-length-non-chimeric reads in fasta format and the CCS base call values as a bam file. The output is a set of predicted transcripts.
+
+* [Cupcake](https://github.com/Magdoll/cDNA_Cupcake): accompanying scripts for official Iso-Seq1, 2, and 3 output analysis.
+
+* [TAMA](https://github.com/GenomeRIK/tama): suite of downstream analysis scripts, including collapsing and merging transcript data. See [TAMA wiki](https://github.com/GenomeRIK/tama/wiki) for more details.
+
+* [SQANTI, a Iso-Seq QC and analysis software](https://bitbucket.org/ConesaLab/sqanti) that can take long read output from either Iso-Seq, IDP, TAPIS, etc, and combine with short read, reference genome, annotations, to give a comprehensive description of the dataset. [preprint](http://biorxiv.org/content/early/2017/03/18/118083)
+
+* [TAPPAS for isoform analysis and visualization](http://www.tappas.org), to be used after data has been cleaned up with SQANTI.
+
+* [lncRNA Discovery Pipeline](https://bitbucket.org/arrigonialberto/lncrnas-pipeline): Python scripts for using two ncRNA classifiers (CPAT and PLEK) for discovering long ncRNAs in Iso-Seq data.
+
+* [ANGEL](https://github.com/PacificBiosciences/ANGEL): Python library for doing both error-free and error-tolerant Open Reading Frame prediction
+
+* [Cogent](https://github.com/Magdoll/Cogent): Genome Reconstruction using Iso-Seq data only, without a reference genome.
+
+* [SpliceMap-LSC-IDP pipeline](https://www.healthcare.uiowa.edu/labs/au/IDP/): developed by Kin Fai Au's lab, a hybrid (long + short read) error correction and quantification software for transcriptome data.
+
+* [IDP-fusion](https://github.com/jason-weirather/IDP-fusion-release-1): a fusion detection finder using both long & short reads (hybrid).
 
 ### <a name="basemods"></a> Epigenetic base modifications and methylation
 * [R-kinetics](https://github.com/PacificBiosciences/R-kinetics): R package for kinetic analysis
