@@ -1,5 +1,5 @@
 **SAMPLE**
-    * GIAB HG002 extracted DNA
+GIAB HG002 extracted DNA
 
 **METHODS**
 * Shearing         15 kb with g-TUBE
@@ -11,6 +11,6 @@
 * Variant Calling  Structural Variant Calling analysis in SMRT Link 6.0
 
 **DOWNLOAD**
-    * URLs and md5 checksums are listed in URLs.txt
+URLs and md5 checksums are listed in URLs.txt
 
 Download Data: https://downloads.pacbcloud.com/public/SequelData/ArabidopsisDemoData/
