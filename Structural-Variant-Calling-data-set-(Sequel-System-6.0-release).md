@@ -15,4 +15,4 @@ GIAB HG002 extracted DNA
 
 URLs and md5 checksums are listed in URLs.txt
 
-Download Data: https://downloads.pacbcloud.com/public/SequelData/ArabidopsisDemoData/
+Download Data: https://downloads.pacbcloud.com/public/dataset/HG002/Sequel-201810/
