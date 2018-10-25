@@ -74,7 +74,7 @@ Detailed information on Large Genome Assembly with PacBio Long Reads is publishe
 
 ### <a name="variants"></a> Consensus and variant calling
 * [GATK](https://software.broadinstitute.org/gatk/): Developed in the Data Sciences Platform at the Broad Institute, the toolkit offers a wide variety of tools with a primary focus on variant discovery and genotyping 
-* [DeepVariant](https://cloud.google.com/genomics/docs/tutorials/deepvariant): DeepVariant is an analysis pipeline developped by Google that uses a deep neural network to call genetic variants from next-generation DNA sequencing data
+* [DeepVariant](https://cloud.google.com/genomics/docs/tutorials/deepvariant): DeepVariant is an analysis pipeline developed by Google that uses a deep neural network to call genetic variants from next-generation DNA sequencing data
 * [LoFreq](http://csb5.github.io/lofreq/): Low frequency variant caller. Recommended to switch off BAQ computation with -B. Calls all known mutations in
 [the HBV amplicons data-set](https://github.com/PacificBiosciences/DevNet/wiki/HBV-amplicon-sequencing) without false positives starting from 1.15% AF.
 
