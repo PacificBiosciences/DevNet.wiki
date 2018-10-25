@@ -74,8 +74,7 @@ Detailed information on Large Genome Assembly with PacBio Long Reads is publishe
 
 ### <a name="variants"></a> Consensus and variant calling
 * [Quiver](https://github.com/PacificBiosciences/GenomicConsensus): bundled in SMRT Analysis from v1.4
-* [GATK Haplotype Caller](http://www.broadinstitute.org/gatk/gatkdocs/org_broadinstitute_sting_gatk_walkers_haplotypecaller_HaplotypeCaller.html): may require some parameter tweaking
-* [GATK Unified Genotyper](http://www.broadinstitute.org/gatk/gatkdocs/org_broadinstitute_sting_gatk_walkers_genotyper_UnifiedGenotyper.html): bundled in SMRT Analysis since v1.3.0
+* [GATK Haplotype Caller](hhttps://software.broadinstitute.org/gatk/): may require some parameter tweaking
 * [LoFreq](http://csb5.github.io/lofreq/): Low frequency variant caller. Recommended to switch off BAQ computation with -B. Calls all known mutations in
 [the HBV amplicons data-set](https://github.com/PacificBiosciences/DevNet/wiki/HBV-amplicon-sequencing) without false positives starting from 1.15% AF.
 
