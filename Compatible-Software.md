@@ -73,8 +73,7 @@ Detailed information on Large Genome Assembly with PacBio Long Reads is publishe
 * [bwa-sw](http://bio-bwa.sourceforge.net/): Burrows-Wheeler aligner with Smith-Waterman 
 
 ### <a name="variants"></a> Consensus and variant calling
-* [Quiver](https://github.com/PacificBiosciences/GenomicConsensus): bundled in SMRT Analysis from v1.4
-* [GATK Haplotype Caller](hhttps://software.broadinstitute.org/gatk/): may require some parameter tweaking
+* [GATK](hhttps://software.broadinstitute.org/gatk/) 
 * [LoFreq](http://csb5.github.io/lofreq/): Low frequency variant caller. Recommended to switch off BAQ computation with -B. Calls all known mutations in
 [the HBV amplicons data-set](https://github.com/PacificBiosciences/DevNet/wiki/HBV-amplicon-sequencing) without false positives starting from 1.15% AF.
 
