@@ -5,7 +5,7 @@ _Structural Variant Calling Data Set - PacBio Sequel System,Chemistry v3.0, SMRT
 
 
 _Genome In A Bottle (GIAB)_
-* [Human Genomes sequenced on PacBio Platforms](https://github.com/PacificBiosciences/DevNet/wiki/Genome-In-A-Bottle-(GIAB)-Human-Genomes-sequenced-on-PacBio-Platforms))
+* [Human Genomes sequenced on PacBio Platforms](https://github.com/PacificBiosciences/DevNet/wiki/Genome-In-A-Bottle-(GIAB)-Human-Genomes-sequenced-on-PacBio-Platforms)
 
 
 _Microbial Multiplexing Data Set - PacBio Sequel System,Chemistry v2.1, SMRT Link v5.1.0 Analysis_
