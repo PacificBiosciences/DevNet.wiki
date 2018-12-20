@@ -4,6 +4,10 @@ _Structural Variant Calling Data Set - PacBio Sequel System,Chemistry v3.0, SMRT
 * [Sequel System Data Release: Structural Variant Calling in SMRT Link v6.0.0](https://github.com/PacificBiosciences/DevNet/wiki/Structural-Variant-Calling-data-set-(Sequel-System-6.0-release))
 
 
+_Genome In A Bottle (GIAB) Human Genomes sequenced on PacBio Platforms_
+* [Sequel System Data Release:0](https://github.com/PacificBiosciences/DevNet/wiki/Structural-Variant-Calling-data-set-(Sequel-System-6.0-release))
+https://github.com/PacificBiosciences/DevNet/wiki/Genome-In-A-Bottle-(GIAB)-Human-Genomes-sequenced-on-PacBio-Platforms
+
 _Microbial Multiplexing Data Set - PacBio Sequel System,Chemistry v2.1, SMRT Link v5.1.0 Analysis_
 * [Sequel System Data Release: Sequencing and analysis data for a 10-plex microbial data set](https://github.com/PacificBiosciences/DevNet/wiki/microbial-multiplexing-data-set/)
 
