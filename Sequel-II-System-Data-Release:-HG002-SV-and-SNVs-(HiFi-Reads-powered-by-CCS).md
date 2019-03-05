@@ -21,4 +21,4 @@ URLs and md5 checksums are listed in URLs.txt
 
 **Note:** ****subreads** directory is 1.2 TB** and contains the basecalled Sequel II data (unaligned BAM file format)
 
-Download Data: https://downloads.pacbcloud.com/public/dataset/HG002_SV_and_SNV/
+Download Data: https://downloads.pacbcloud.com/public/dataset/HG002-SV-and-SNV-CCS/
