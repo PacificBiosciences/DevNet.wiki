@@ -1,6 +1,6 @@
 This is SMRT Sequencing data for a 10-plex multiplexed data set using the Barcoded Overhang Adapter 8A and Barcoded Overhang Adapter 8B kits complementing the SMRTbell Express Template Prep Kit 2.0. The pooled library contains a total of 42.4 Mb microbial genomes from different samples and has been sequenced on a single SMRT Cell.  
 
-The libraries include two PacBio control microbes and customer samples. Sequencing was performed on the Sequel System using Binding/Sequencing Chemistry v3.0 and analyzed with HGAP4 in SMRT Link v6.0.0. Assembled genomes have been circularized using the _Circlator_ tool and polished through the Resequencing analysis on SMRT Link. 
+The libraries include two PacBio control microbes and customer samples. Sequencing was performed on the Sequel System using Binding/Sequencing Chemistry v3.0 and analyzed with HGAP4 in SMRT Link v6.0.0. Assembled genomes have been circularized using the _[Circlator tool](http://sanger-pathogens.github.io/circlator/) and polished through the Resequencing analysis on SMRT Link. 
 
 This data set accompanies Application Note: [Microbial Multiplexing Workflow](https://www.pacb.com/wp-content/uploads/Application-Note-Microbial-Multiplexing-Workflow-on-the-Sequel-System.pdf) on the Sequel System using the SMRTbell Express Template Prep Kit 2.0, which details key considerations for experimental design and practices on the Sequel System. 
 
