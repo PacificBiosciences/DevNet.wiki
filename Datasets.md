@@ -21,7 +21,7 @@ _Microbial Multiplexing Data Set - PacBio Sequel System, Chemistry - v3.0, Analy
 * [Sequel System Data Release: Sequencing and analysis data for a 10-plex microbial data set, Chemistry - v3.0, Analysis - SMRT Link v6.0.0](https://github.com/PacificBiosciences/DevNet/wiki/Microbial-Multiplexing:-PacBio-Sequel-System,-Chemistry---v3.0,-Analysis---SMRT-Link-v6.0.0/)
 
 
-_Microbial Multiplexing Data Set - PacBio Sequel System, Chemistry - v2.1, Analysis - SMRT Link v5.1.0 _
+_Microbial Multiplexing Data Set - PacBio Sequel System, Chemistry - v2.1, Analysis - SMRT Link v5.1.0_
 * [Sequel System Data Release: Sequencing and analysis data for a 10-plex microbial data set, Chemistry - v2.1, Analysis - SMRT Link v5.1.0](https://github.com/PacificBiosciences/DevNet/wiki/Microbial-Multiplexing-Data-Set/31af86c0bfafaa5a9b1e0490c5374c560c3ce928/)
 
 
