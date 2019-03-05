@@ -4,9 +4,7 @@ Here are some sample datasets so that you can explore PacBio&reg; sequence data 
 
 _HG002 SV and SNVs (HiFi Reads powered by CCS)_
 
-*[HG002 SV and SNVs (HiFi Reads powered by CCS)]
-
-(https://github.com/PacificBiosciences/DevNet/wiki/Sequel-II-System-Data-Release:-HG002-SV-and-SNVs-(HiFi-Reads-powered-by-CCS))
+*[HG002 SV and SNVs (HiFi Reads powered by CCS)](https://github.com/PacificBiosciences/DevNet/wiki/Sequel-II-System-Data-Release:-HG002-SV-and-SNVs-(HiFi-Reads-powered-by-CCS))
 
 
 **Sequel Data Sets**
