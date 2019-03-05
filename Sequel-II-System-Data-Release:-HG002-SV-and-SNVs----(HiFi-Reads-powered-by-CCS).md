@@ -1,4 +1,4 @@
-**SAMPLE**
+__**SAMPLE**
 
 GIAB HG002 extracted DNA
 
@@ -18,5 +18,6 @@ GIAB HG002 extracted DNA
 **DOWNLOAD**
 
 URLs and md5 checksums are listed in URLs.txt
+**Note:** ****subreads** directory is 1.2 TB** and contains the basecalled Sequel II data (Inaligned BAM file format)
 
 Download Data: https://downloads.pacbcloud.com/public/dataset/HG002_SV_and_SNV/
