@@ -1,4 +1,4 @@
-__**SAMPLE**
+_**SAMPLE**
 
 GIAB HG002 extracted DNA
 
