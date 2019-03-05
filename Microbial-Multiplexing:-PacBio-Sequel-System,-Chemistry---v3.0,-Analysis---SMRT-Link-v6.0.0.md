@@ -5,7 +5,7 @@ The libraries include two PacBio control microbes and customer samples. Sequenci
 This data set accompanies Application Note: Microbial Multiplexing Workflow on the Sequel System using the SMRTbell Express Template Prep Kit 2.0, which details key considerations for experimental design and practices on the Sequel System. 
 
 **Download**  
-(https://downloads.pacbcloud.com/public/dataset/microbial_multiplex_dataset_release_SMRT_Link_v6.0.0_with_Express_2.0/)
+https://downloads.pacbcloud.com/public/dataset/microbial_multiplex_dataset_release_SMRT_Link_v6.0.0_with_Express_2.0/
 
 
 **DATA SETS and supporting files **(11 files): 
