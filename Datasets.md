@@ -17,8 +17,13 @@ _Genome In A Bottle (GIAB)_
 * [Human Genomes sequenced on PacBio Platforms](https://github.com/PacificBiosciences/DevNet/wiki/Genome-In-A-Bottle-(GIAB)-Human-Genomes-sequenced-on-PacBio-Platforms)
 
 
-_Microbial Multiplexing Data Set - PacBio Sequel System,Chemistry v2.1, SMRT Link v5.1.0 Analysis_
+Microbial Multiplexing Data Set - PacBio Sequel System,Chemistry v3.0, SMRT Link v6.0.0 Analysis_
 * [Sequel System Data Release: Sequencing and analysis data for a 10-plex microbial data set](https://github.com/PacificBiosciences/DevNet/wiki/microbial-multiplexing-data-set/)
+
+
+
+_Microbial Multiplexing Data Set - PacBio Sequel System,Chemistry v2.1, SMRT Link v5.1.0 Analysis_
+* [Sequel System Data Release: Sequencing and analysis data for a 10-plex microbial data set](https://github.com/PacificBiosciences/DevNet/wiki/Microbial-Multiplexing-Data-Set/)
 
 
 _PacBio Sequel Data v2 Chemistry, SMRT Link v5.0.1 Analysis_
