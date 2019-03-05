@@ -2,7 +2,7 @@ This is SMRT Sequencing data for a 10-plex multiplexed data set using the Barcod
 
 The libraries include two PacBio control microbes and customer samples. Sequencing was performed on the Sequel System using Binding/Sequencing Chemistry v3.0 and analyzed with HGAP4 in SMRT Link v6.0.0. Assembled genomes have been circularized using the Circlator tool and polished through the Resequencing analysis on SMRT Link. 
 
-This data set accompanies Application Note: Microbial Multiplexing Workflow on the Sequel System using the SMRTbell Express Template Prep Kit 2.0, which details key considerations for experimental design and practices on the Sequel System. 
+This data set accompanies Application Note: [Microbial Multiplexing Workflow](https://www.pacb.com/wp-content/uploads/Application-Note-Microbial-Multiplexing-Workflow-on-the-Sequel-System.pdf) on the Sequel System using the SMRTbell Express Template Prep Kit 2.0, which details key considerations for experimental design and practices on the Sequel System. 
 
 **Download**  
 https://downloads.pacbcloud.com/public/dataset/microbial_multiplex_dataset_release_SMRT_Link_v6.0.0_with_Express_2.0/
