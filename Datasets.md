@@ -5,7 +5,10 @@ Here are some sample datasets so that you can explore PacBio&reg; sequence data 
 _Sequel II System Data Release_
 
 * [HG002 SV and SNVs (with HiFi Reads powered by CCS)](https://github.com/PacificBiosciences/DevNet/wiki/Sequel-II-System-Data-Release:-HG002-SV-and-SNVs-(HiFi-Reads-powered-by-CCS))
-* [HG002 Structural Variant Analysis with CLR data](https://github.com/PacificBiosciences/DevNet/wiki/HG002-Structural-Variant-Analysis-with-CLR-data)
+
+
+_Structural Variant Calling Data Set with CLR data- PacBio Sequel II System,Chemistry 1.0, SMRT Link Early Access v6.1.0 Analysis_
+* [HG002 SV Analysis (CLR data)](https://github.com/PacificBiosciences/DevNet/wiki/HG002-Structural-Variant-Analysis-with-CLR-data)
 
 
 **Sequel Data Sets**
