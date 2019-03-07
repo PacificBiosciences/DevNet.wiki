@@ -7,7 +7,7 @@ _Sequel II System Data Release_
 * [HG002 SV and SNVs (with HiFi Reads powered by CCS)](https://github.com/PacificBiosciences/DevNet/wiki/Sequel-II-System-Data-Release:-HG002-SV-and-SNVs-(HiFi-Reads-powered-by-CCS))
 
 
-_Structural Variant Calling Data Set with CLR (Continuous Long Reads) - PacBio Sequel II System,Chemistry 1.0, SMRT Link Early Access v6.1.0 Analysis_
+_Structural Variant Calling Data Set with CLR (Continuous Long Reads) - PacBio Sequel II System, Chemistry 1.0, SMRT Link Early Access v6.1.0 Analysis_
 * [HG002 SV Analysis (CLR)](https://github.com/PacificBiosciences/DevNet/wiki/HG002-Structural-Variant-Analysis-with-CLR-data)
 
 
