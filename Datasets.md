@@ -6,7 +6,7 @@ _Sequel II System Data Release_
 
 _SNVs and SVs Calling Data Set with HiFi reads (HiFi reads powered by CCS) - PacBio Sequel II System, Chemistry 1.0, SMRT Link Early Access v6.1.0 Analysis_
 
-**_Note**: SV analysis in progress. Results will be uploaded as soon as ready._
+**Note**: SV analysis in progress. Results will be uploaded as soon as ready.
 * [HG002 SV and SNVs Analysis (CCS)](https://github.com/PacificBiosciences/DevNet/wiki/Sequel-II-System-Data-Release:-HG002-SV-and-SNVs-(HiFi-Reads-powered-by-CCS))
 
 
