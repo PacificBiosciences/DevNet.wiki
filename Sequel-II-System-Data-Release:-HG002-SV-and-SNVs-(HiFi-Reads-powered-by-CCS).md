@@ -14,6 +14,8 @@ GIAB HG002 extracted DNA
 * Alignment		pbmm2 --preset CCS
 * Variant Calling	GATK v4.0.10.1 HaplotypeCaller
 * Variant Phasing	WhatsHap v0.17
+* SV Calling            SMRT Link v6.1.0 Structural Variant Calling (powered by pbsv)
+    
 
 **FOLDERS**
 
@@ -25,6 +27,7 @@ GIAB HG002 extracted DNA
 /GIAB_phasing_benchmark               Benchmarked against 10X/Trio phased variant set.
 * pbsv - Structural variants called with SMRT Link Structural Variant Calling (powered by pbsv)
 /truvari-giab-v0.6                    Benchmarked against GIAB structural variant v0.6 with Truvar
+
 
 **DOWNLOAD**
 
