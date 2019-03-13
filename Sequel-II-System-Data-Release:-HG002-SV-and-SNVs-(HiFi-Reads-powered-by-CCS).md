@@ -15,6 +15,17 @@ GIAB HG002 extracted DNA
 * Variant Calling	GATK v4.0.10.1 HaplotypeCaller
 * Variant Phasing	WhatsHap v0.17
 
+**FOLDERS**
+
+* subreads Basecalled reads and metadata for three Sequel II SMRTCells 8M loaded with 11kb HG002 libraries
+* consensusreads Circular Consensus reads and metadata for runs above
+* consensusalignments CCS reads above, aligned to hs37d5 with pbmm2.
+* gatk4hc Small variants called with GATK4 HaplotypeCaller and phased with WhatsHap
+*         /GIAB_small_variant_v3.3.2_benchmark  Benchmarked against GIAB small variant v3.3.2 with hap.py
+*         /GIAB_phasing_benchmark               Benchmarked against 10X/Trio phased variant set.
+* pbsv Structural variants called with SMRT Link Structural Variant Calling (powered by pbsv)
+*         /truvari-giab-v0.6                    Benchmarked against GIAB structural variant v0.6 with Truvar
+
 **DOWNLOAD**
 
 URLs and md5 checksums are listed in URLs.txt
