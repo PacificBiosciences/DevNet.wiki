@@ -13,19 +13,19 @@ Universal Human Reference RNA (Agilent) + SIRV Isoform Mix E0 (Lexogen)
 
 Users are encouraged to work with the mapped, unique transcripts in GFF and FASTQ format provided in the "PolishedMappedTranscripts" subfolder. The two raw movie files are in "subreads" subfolder. The intermediate data, full-length reads, are available in "FullLengthReads" folder.
 
-# PolishedMappedTranscripts/
-## out.abundance.txt
-## out.fastq
-## out.gff
+* * PolishedMappedTranscripts/
+* * * out.abundance.txt
+* * * out.fastq
+* * * out.gff
 
-FullLengthReads/
-             flnc.bam
+* * FullLengthReads/
+* * * flnc.bam
 
-subreads/
-             m64012_181221_231243.subreads.bam
-             m64012_181221_231243.subreads.bam.pbi
-             m64012_181222_192540.subreads.bam
-             m64012_181222_192540.subreads.bam.pbi
+* * subreads/
+* * * m64012_181221_231243.subreads.bam
+* * * m64012_181221_231243.subreads.bam.pbi
+* * * m64012_181222_192540.subreads.bam
+* * * m64012_181222_192540.subreads.bam.pbi
 
 
 **DOWNLOAD**
