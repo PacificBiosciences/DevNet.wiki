@@ -9,11 +9,7 @@ Software categories:
 * [Consensus and variant calling](#variants)
 * [RNA analysis](#RNA)
 * [Epigenetic base modifications and methylation](#basemods)
-* [Barcoding](#barcoding)
 * [Genome Browsers](#browsers)
-* [Run QC](#qc)
-* [Frameworks and APIs](#frameworks)
-
 
 ### <a name="denovo"></a> _De novo_ assembly
 Detailed information on Large Genome Assembly with PacBio Long Reads is published [here]( https://github.com/PacificBiosciences/Bioinformatics-Training/wiki/Large-Genome-Assembly-with-PacBio-Long-Reads)
@@ -84,20 +80,7 @@ Detailed information on Large Genome Assembly with PacBio Long Reads is publishe
 * [motif-finding](https://github.com/PacificBiosciences/motif-finding): R code for motif analysis
 * [kineticsTools](https://github.com/PacificBiosciences/kineticsTools): Python code for kinetic analysis
 
-### <a name="barcoding"></a> Barcoding
-* [PBBarcode](https://github.com/PacificBiosciences/DevNet/wiki/Find-Barcodes-in-CCS-Reads): Barcode sequences and Python scripts. Replaced by barcode scripts in SMRT Analysis v1.4.
-
 ### <a name="browsers"></a> Genome Browsers
 * [SMRT View](SMRT-View): PacBio's Genome Browser for SMRT Sequencing data. Explore and interact with Resequencing, _De novo_, Base Modification and Identification, Motif Analysis, cDNA, Single Molecule and Barcoding experiment results
 * [IGV](http://www.broadinstitute.org/igv/): Integrative Genome Viewer from the Broad Institute
 * [Tablet](http://bioinf.scri.ac.uk/tablet/): Next Generation Sequence Assembly Visualization
-
-### <a name="qc"></a> Run QC
-* [PacBioEDA](https://github.com/TomSkelly/PacBioEDA): QC tools and scripts
-* [FastQC](http://www.bioinformatics.bbsrc.ac.uk/projects/fastqc/): from the Celera Assembler team
-* [stsPlots.R](https://github.com/PacificBiosciences/stsPlots): R package to generate plots for troubleshooting
-
-### <a name="frameworks"></a> Frameworks and APIs
-* [pbh5tools](https://github.com/PacificBiosciences/PacBioFx/tree/master/tools/pbh5tools): Python file APIs and scripts for accessing PacBio base files (bas.h5) and alignment files (cmp.h5)
-* [R-pbh5](https://github.com/PacificBiosciences/R-pbh5): R API for accessing PacBio alignment files (cmp.h5)
-* [bas.h5 Java API](http://pacificbiosciences.com/devnet/files/software/hdf-java-api/1.2.2.1/com.pacbio.hdf5api-1.2.2.1.zip) ([user guide](http://pacificbiosciences.com/devnet/files/software/hdf-java-api/1.2.2.1/HDF5%20Java%20API%20User%20Guide.pdf)): Java file API for accessing base files (bas.h5); not maintained recently
