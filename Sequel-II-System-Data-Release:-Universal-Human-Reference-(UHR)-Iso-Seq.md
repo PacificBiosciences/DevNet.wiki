@@ -21,13 +21,13 @@ Users are encouraged to work with the mapped, unique transcripts in GFF and FAST
       FullLengthReads/
                            - flnc.bam
 
-      subreads/
+      Subreads/
                            - m64012_181221_231243.subreads.bam
                            - m64012_181221_231243.subreads.bam.pbi
                            - m64012_181222_192540.subreads.bam
                            - m64012_181222_192540.subreads.bam.pbi
 
 
-**DOWNLOAD**
+[Download](https://downloads.pacbcloud.com/public/dataset/UHR_IsoSeq/)
 
 URLs and md5 checksums are listed in URLs.txt
