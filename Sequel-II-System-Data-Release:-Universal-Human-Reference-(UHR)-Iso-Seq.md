@@ -5,7 +5,9 @@ Universal Human Reference RNA (Agilent) + SIRV Isoform Mix E0 (Lexogen)
 **METHODS**
 * Library prep     Iso-Seq Template Preparation for Sequel Systems (PN 101-070-200)
 * Sequencing       Sequel System II with "Early Access" binding kit (101-490-800) and chemistry (101-490-900)
-* Run time         4 hrs. pre-extension, 15 hrs. run time per SMRT Cell
+* Run time:
+* * 4 hrs. pre-extension
+* * 15 hrs. run time per SMRT Cell
 * Reference        hs37d5 (GRCh37 with decoy)
 * Analysis         SMRTlink 7.0 "IsoSeq With Mapping protocol" with hg38+SIRV combined reference genome
 
