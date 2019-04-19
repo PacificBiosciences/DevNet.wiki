@@ -16,4 +16,5 @@ GIAB HG002 extracted DNA
 URLs and md5 checksums are listed in URLs.txt
 
 Download Data: https://downloads.pacbcloud.com/public/dataset/SV-HG002-CLR/
+
 **Download from China**: https://downloads-ap.pacbcloud.com/public/dataset/SV-HG002-CLR/
