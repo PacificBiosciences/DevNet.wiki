@@ -32,4 +32,6 @@ Users are encouraged to work with the mapped, unique transcripts in GFF and FAST
 
 [Download](https://downloads.pacbcloud.com/public/dataset/UHR_IsoSeq/)
 
+**Download from China**: https://downloads-ap.pacbcloud.com/public/dataset/UHR_IsoSeq/
+
 URLs and md5 checksums are listed in URLs.txt
