@@ -18,10 +18,11 @@ _Iso-Seq Data Set - PacBio Sequel II System, Chemistry 1.0, Analysis SMRT Link v
 * [Universal Human Reference (UHR) Data Set - Iso-Seq ](https://github.com/PacificBiosciences/DevNet/wiki/Sequel-II-System-Data-Release:-Universal-Human-Reference-(UHR)-Iso-Seq)
 
 
+
 **Sequel Data Sets**
 
 _Melanoma  Cancer Cell Line Iso-Seq Data - PacBio Sequel System, Iso-Seq Express Template Preparation, Chemistry v3.0, SMRT Link v7.0 Analysis_
-* [Melanoma Cancer Cell Line Iso Seq Data](https://github.com/PacificBiosciences/DevNet/wiki/Sequel-System:---Melanoma--Cancer-Cell-Line-Iso-Seq-Data))
+* [Melanoma Cancer Cell Line Iso Seq Data](https://github.com/PacificBiosciences/DevNet/wiki/Sequel-System:---Melanoma--Cancer-Cell-Line-Iso-Seq-Data)
 
 _Structural Variant Calling Data Set - PacBio Sequel System,Chemistry v3.0, SMRT Link v6.0.0 Analysis_
 * [Sequel System Data Release: Structural Variant Calling in SMRT Link v6.0.0](https://github.com/PacificBiosciences/DevNet/wiki/Structural-Variant-Calling-data-set-(Sequel-System-6.0-release))
