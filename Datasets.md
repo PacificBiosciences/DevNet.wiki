@@ -2,6 +2,11 @@ Here are some sample datasets so that you can explore PacBio&reg; sequence data 
 
 **Sequel II Data Sets**
 
+_Sequel II System 2.0 Data Release _
+
+*[16S Data set](https://github.com/PacificBiosciences/DevNet/wiki/16S-Data-set-Sequel-II-System-2.0-Release)
+
+
 _Sequel II System Data Release_
 
 _SNVs and SVs Calling Data Set with HiFi reads (HiFi reads powered by CCS) - PacBio Sequel II System, Chemistry 1.0, Analysis SMRT Link Early Access v6.1.0_
