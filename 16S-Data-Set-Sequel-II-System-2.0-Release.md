@@ -1,5 +1,5 @@
 **SAMPLE**
-20 Strain Staggered Mix Genomic Material (ATCC® MSA-1003™) https://www.atcc.org/products/all/MSA-1003.aspx
+* 20 Strain Staggered Mix Genomic Material (ATCC® MSA-1003™) https://www.atcc.org/products/all/MSA-1003.aspx
 
 **METHODS**
 * 16S protocol with Barcoded Universal Primers
