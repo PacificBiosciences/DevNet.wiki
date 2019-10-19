@@ -11,5 +11,6 @@
 * CCS Analysis: SMRT Link v8.0 Circular Consensus Sequencing Application (ccs 4.0.0)
 
 **DOWNLOAD**
-* Download Data:
+
+Download Data:
 http://downloads.pacbcloud.com/public/dataset/atcc_msa/ATCC_MSA-1003_16S.Q30.fastq.gz 
