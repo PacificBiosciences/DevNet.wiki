@@ -2,9 +2,9 @@ Here are some sample datasets so that you can explore PacBio&reg; sequence data 
 
 **Sequel II Data Sets**
 
-_Sequel II System 2.0 Data Release _
+_Sequel II System 2.0 Data Release_
 
-*[16S Data set](https://github.com/PacificBiosciences/DevNet/wiki/16S-Data-set-Sequel-II-System-2.0-Release)
+* [16S Data set](https://github.com/PacificBiosciences/DevNet/wiki/16S-Data-set-Sequel-II-System-2.0-Release)
 
 
 _Sequel II System Data Release_
