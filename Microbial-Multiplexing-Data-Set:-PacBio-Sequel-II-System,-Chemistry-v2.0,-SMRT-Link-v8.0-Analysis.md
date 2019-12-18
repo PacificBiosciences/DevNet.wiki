@@ -1,5 +1,3 @@
-**NOTE**: Sequencing results differ significantly from published references of the named strains, indicating that these microbes are most likely mislabelled.  
-
 **SAMPLE**
 
 15 microbial isolates acquired from ATCC
@@ -19,6 +17,8 @@
 * Staphylococcus aureus*
 * Staphylococcus aureus subsp. aureus
 * Treponema denticola A
+
+*Sequencing results differ significantly from published references of the named strains, indicating that these microbes are most likely mislabelled.
 
 **METHODS**
 
