@@ -2,12 +2,13 @@ Here are some sample datasets so that you can explore PacBio&reg; sequence data 
 
 ****Sequel II Data Sets****
 
-_Sequel II System **2.0** Data Release_
+_**Sequel II System **2.0** Data Release**_ (Chemistry v2.0, SMRT Link v8.0)
 
 * [16S Data Set](https://github.com/PacificBiosciences/DevNet/wiki/16S-Data-Set-Sequel-II-System-2.0-Release)
+* [Microbial Multiplexing Data Set](https://github.com/PacificBiosciences/DevNet/wiki/Microbial-Multiplexing-Data-Set:-PacBio-Sequel-II-System,-Chemistry-v2.0,-SMRT-Link-v8.0-Analysis) (15 microbial isolates acquired from ATCC)
 
 
-_Sequel II System Data Release_
+_**Sequel II System Data Release**_ (Chemistry v1.0, SMRT Link v7.0)
 
 _SNVs and SVs Calling Data Set with HiFi reads (HiFi reads powered by CCS) - PacBio Sequel II System, Chemistry 1.0, Analysis SMRT Link Early Access v6.1.0_
 
