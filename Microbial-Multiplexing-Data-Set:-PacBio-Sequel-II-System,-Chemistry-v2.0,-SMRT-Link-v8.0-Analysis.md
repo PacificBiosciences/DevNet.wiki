@@ -18,7 +18,7 @@
 * Staphylococcus aureus subsp. aureus
 * Treponema denticola A
 
-*Sequencing results differ significantly from published references of the named strains, indicating that these microbes are most likely mislabelled.
+*Sequencing results differ significantly from published references of the named strains, indicating that these microbes are most likely mislabeled.
 
 **METHODS**
 
