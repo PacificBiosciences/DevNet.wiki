@@ -7,7 +7,7 @@
 * Library prep: SMRTbell Express Template Prep Kit 2.0
 * Sequencing: Sequel II System binding kit (101-820-500) and chemistry (101-826-100)
 * Run time: 0.5 hour pre-extension; 10 hour movie
-* CCS Analysis: SMRT Link v8.0 Circular Consensus Sequencing Application (ccs 4.0.0)
+* CCS Analysis: SMRT Link v10.0 Circular Consensus Sequencing Application (ccs 5.0.0)
 
 **DOWNLOAD**
 
