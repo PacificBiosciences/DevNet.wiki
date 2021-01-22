@@ -12,5 +12,7 @@
 **DOWNLOAD**
 
 Download Data:
-Complete 192 plex dataset: http://downloads.pacbcloud.com/public/dataset/atcc_msa/16S_192plex_HiFi.fastq.tar.gz 
+
+Complete 192 plex dataset: http://downloads.pacbcloud.com/public/dataset/atcc_msa/16S_192plex_HiFi.fastq.tar.gz
+
 Example of reads from a single sample: demultiplex.16S_For_bc1008--16S_Rev_bc1065.hifi_reads.fastq
