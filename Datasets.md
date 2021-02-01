@@ -56,7 +56,7 @@ _PacBio Sequel Data_
 * [Arabidopsis Sequence and Assembly](https://downloads.pacbcloud.com/public/SequelData/ArabidopsisDemoData/)
 * [Multiplexed Microbial Assembly (8-plex E. coli)](https://github.com/PacificBiosciences/DevNet/wiki/8-plex-Ecoli-Multiplexed-Microbial-Assembly)
 
-****RS II Data Sets - Note on 1st Match 2021 these links will be removed. Datasets will continue to be hosted and direct links will still function in support of publications. ****
+****RS II Data Sets - Note on 1st Match 2021 these links will be removed. Datasets will continue to be hosted and direct links will still function in support of publications.****
 
 _PacBio RS II P6/C4 Sequencing Chemistry_
 * [[Genome in a Bottle Ashkenazim Trio]]
